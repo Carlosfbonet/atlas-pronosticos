@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ATLAS AI · Pronósticos con más probabilidad</title>
+<style>
+:root{--bg:#101318;--s1:#191F28;--s2:#222A35;--s3:#2b3441;--pos:#21C58E;--neg:#EF6262;--info:#5B9CF6;--tx:#F5F7FA;--tx2:#9BA6B5;--warn:#E3B341}
+*{box-sizing:border-box}html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--tx);font:14px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{position:sticky;top:0;z-index:20;background:var(--s1);border-bottom:1px solid var(--s2)}
+.top{display:flex;gap:16px;align-items:center;flex-wrap:wrap;padding:10px 20px}
+.logo{font-weight:700;letter-spacing:.16em;font-size:15px}.logo i{color:var(--info);font-style:normal}
+.chip{background:var(--s2);border-radius:12px;padding:3px 10px;font-size:12px;color:var(--tx2)}.chip b{color:var(--tx);font-weight:600}
+.chip.ok b{color:var(--pos)}.chip.bad b{color:var(--warn)}
+nav{display:flex;gap:2px;padding:0 14px;overflow-x:auto}
+nav button{background:none;border:0;border-bottom:2px solid transparent;color:var(--tx2);padding:9px 14px;cursor:pointer;font:inherit;white-space:nowrap}
+nav button:hover{color:var(--tx)}nav button.on{color:var(--tx);border-bottom-color:var(--info)}
+main{padding:20px;max-width:1360px;margin:auto}
+h1{font-size:19px;margin:0 0 4px}h2{font-size:15px;margin:26px 0 10px}h3{font-size:13px;margin:0 0 8px;color:var(--tx2);font-weight:600;text-transform:uppercase;letter-spacing:.05em}
+p.sub{color:var(--tx2);margin:0 0 18px}
+.grid{display:grid;gap:12px}.g5{grid-template-columns:repeat(auto-fit,minmax(165px,1fr))}.g2{grid-template-columns:repeat(auto-fit,minmax(340px,1fr))}
+.card{background:var(--s1);border:1px solid var(--s2);border-radius:8px;padding:14px}
+.kpi span{color:var(--tx2);font-size:12px}.kpi b{display:block;font-size:24px;margin-top:2px}
+.note{background:var(--s1);border-left:3px solid var(--info);padding:10px 14px;border-radius:4px;margin:12px 0;color:var(--tx2)}
+.note.warn{border-left-color:var(--warn)}.note.bad{border-left-color:var(--neg)}.note.good{border-left-color:var(--pos)}
+.wrap{overflow-x:auto;border-radius:8px;border:1px solid var(--s2)}
+table{width:100%;border-collapse:collapse;background:var(--s1)}
+th,td{padding:8px 10px;text-align:left;border-bottom:1px solid var(--s2);white-space:nowrap}
+th{background:var(--s2);color:var(--tx2);font-size:12px;font-weight:600}
+tr.click{cursor:pointer}tr.click:hover td{background:var(--s2)}
+.pos{color:var(--pos)}.neg{color:var(--neg)}.info{color:var(--info)}.warnc{color:var(--warn)}.muted{color:var(--tx2)}
+.tag{padding:2px 8px;border-radius:10px;background:var(--s2);font-size:12px}
+.tag.bajo{color:var(--pos)}.tag.alto{color:var(--neg)}.tag.medio{color:var(--warn)}
+.bar{display:inline-block;height:6px;border-radius:3px;background:var(--info);vertical-align:middle;margin-right:6px}
+.bar.p{background:var(--pos)}.bar.n{background:var(--neg)}
+button.btn{background:var(--info);color:#06101f;border:0;border-radius:6px;padding:8px 16px;font:inherit;font-weight:600;cursor:pointer}
+button.btn:hover{filter:brightness(1.1)}button.btn.sec{background:var(--s3);color:var(--tx)}button.btn.sm{padding:4px 10px;font-size:12px}
+button.btn:disabled{opacity:.45;cursor:not-allowed}
+input,select{background:var(--s2);border:1px solid var(--s3);color:var(--tx);border-radius:6px;padding:7px 10px;font:inherit;max-width:100%}
+input[type=checkbox]{width:auto}label{display:block;color:var(--tx2);font-size:12px;margin-bottom:3px}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end;margin:10px 0}.row>div{min-width:120px}
+.tip{border-bottom:1px dotted var(--tx2);cursor:help;position:relative}
+.tip:hover::after,.tip:focus::after{content:attr(data-tip);position:absolute;left:0;top:130%;z-index:50;width:260px;white-space:normal;background:#000;color:var(--tx);border:1px solid var(--s3);border-radius:6px;padding:8px 10px;font-size:12px;font-weight:400;text-transform:none;letter-spacing:0;line-height:1.4}
+.modal{position:fixed;inset:0;background:rgba(5,8,12,.78);z-index:60;overflow:auto;padding:24px 12px}
+.modal>div{max-width:1100px;margin:auto;background:var(--bg);border:1px solid var(--s3);border-radius:10px;padding:20px}
+.progress{height:8px;background:var(--s2);border-radius:4px;overflow:hidden}.progress>div{height:100%;background:var(--info);width:0}
+.toast{position:fixed;bottom:18px;right:18px;background:var(--s3);border:1px solid var(--info);border-radius:8px;padding:10px 16px;z-index:80;max-width:380px}
+.drop{border:1px dashed var(--s3);border-radius:8px;padding:22px;text-align:center;background:var(--s1)}
+a{color:var(--info)}ul.l{margin:6px 0 6px 18px;padding:0}ul.l li{margin:3px 0}
+dt{font-weight:600;margin-top:12px}dd{margin:2px 0 0;color:var(--tx2)}
+@media(max-width:640px){main{padding:12px}.top{padding:8px 12px}.kpi b{font-size:20px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="top"><span class="logo">ATLAS <i>AI</i></span><span class="chip" id="clock"></span><span id="chips" style="display:flex;gap:8px;flex-wrap:wrap"></span></div>
+  <nav id="nav"></nav>
+</header>
+<main id="main"></main>
+<div id="modal" class="modal" style="display:none"></div>
+<script>
+/*CORE*/
+</script>
+<script>
+/*PK*/
+</script>
+<script>
+/*DATA*/
+</script>
+<script>
+/*UI*/
+</script>
+</body>
+</html>
