@@ -1,0 +1,31 @@
+name: Actualizar pronósticos ATLAS AI
+
+on:
+  schedule:
+    - cron: '0 7 * * *'      # cada día a las 07:00 UTC (08:00 o 09:00 en España)
+  workflow_dispatch:          # permite ejecutarlo a mano
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atlas
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Descargar datos, validar el modelo, analizar y generar la web
+        run: node build_picks.js
+      - name: Guardar resultados e historial
+        run: |
+          git config user.name "atlas-bot"
+          git config user.email "atlas-bot@users.noreply.github.com"
+          git add docs state
+          git diff --cached --quiet || git commit -m "Actualización $(date -u +%F)"
+          git push
