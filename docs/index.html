@@ -1,0 +1,923 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ATLAS AI · Pronósticos con más probabilidad</title>
+<style>
+:root{--bg:#101318;--s1:#191F28;--s2:#222A35;--s3:#2b3441;--pos:#21C58E;--neg:#EF6262;--info:#5B9CF6;--tx:#F5F7FA;--tx2:#9BA6B5;--warn:#E3B341}
+*{box-sizing:border-box}html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--tx);font:14px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{position:sticky;top:0;z-index:20;background:var(--s1);border-bottom:1px solid var(--s2)}
+.top{display:flex;gap:16px;align-items:center;flex-wrap:wrap;padding:10px 20px}
+.logo{font-weight:700;letter-spacing:.16em;font-size:15px}.logo i{color:var(--info);font-style:normal}
+.chip{background:var(--s2);border-radius:12px;padding:3px 10px;font-size:12px;color:var(--tx2)}.chip b{color:var(--tx);font-weight:600}
+.chip.ok b{color:var(--pos)}.chip.bad b{color:var(--warn)}
+nav{display:flex;gap:2px;padding:0 14px;overflow-x:auto}
+nav button{background:none;border:0;border-bottom:2px solid transparent;color:var(--tx2);padding:9px 14px;cursor:pointer;font:inherit;white-space:nowrap}
+nav button:hover{color:var(--tx)}nav button.on{color:var(--tx);border-bottom-color:var(--info)}
+main{padding:20px;max-width:1360px;margin:auto}
+h1{font-size:19px;margin:0 0 4px}h2{font-size:15px;margin:26px 0 10px}h3{font-size:13px;margin:0 0 8px;color:var(--tx2);font-weight:600;text-transform:uppercase;letter-spacing:.05em}
+p.sub{color:var(--tx2);margin:0 0 18px}
+.grid{display:grid;gap:12px}.g5{grid-template-columns:repeat(auto-fit,minmax(165px,1fr))}.g2{grid-template-columns:repeat(auto-fit,minmax(340px,1fr))}
+.card{background:var(--s1);border:1px solid var(--s2);border-radius:8px;padding:14px}
+.kpi span{color:var(--tx2);font-size:12px}.kpi b{display:block;font-size:24px;margin-top:2px}
+.note{background:var(--s1);border-left:3px solid var(--info);padding:10px 14px;border-radius:4px;margin:12px 0;color:var(--tx2)}
+.note.warn{border-left-color:var(--warn)}.note.bad{border-left-color:var(--neg)}.note.good{border-left-color:var(--pos)}
+.wrap{overflow-x:auto;border-radius:8px;border:1px solid var(--s2)}
+table{width:100%;border-collapse:collapse;background:var(--s1)}
+th,td{padding:8px 10px;text-align:left;border-bottom:1px solid var(--s2);white-space:nowrap}
+th{background:var(--s2);color:var(--tx2);font-size:12px;font-weight:600}
+tr.click{cursor:pointer}tr.click:hover td{background:var(--s2)}
+.pos{color:var(--pos)}.neg{color:var(--neg)}.info{color:var(--info)}.warnc{color:var(--warn)}.muted{color:var(--tx2)}
+.tag{padding:2px 8px;border-radius:10px;background:var(--s2);font-size:12px}
+.tag.bajo{color:var(--pos)}.tag.alto{color:var(--neg)}.tag.medio{color:var(--warn)}
+.bar{display:inline-block;height:6px;border-radius:3px;background:var(--info);vertical-align:middle;margin-right:6px}
+.bar.p{background:var(--pos)}.bar.n{background:var(--neg)}
+button.btn{background:var(--info);color:#06101f;border:0;border-radius:6px;padding:8px 16px;font:inherit;font-weight:600;cursor:pointer}
+button.btn:hover{filter:brightness(1.1)}button.btn.sec{background:var(--s3);color:var(--tx)}button.btn.sm{padding:4px 10px;font-size:12px}
+button.btn:disabled{opacity:.45;cursor:not-allowed}
+input,select{background:var(--s2);border:1px solid var(--s3);color:var(--tx);border-radius:6px;padding:7px 10px;font:inherit;max-width:100%}
+input[type=checkbox]{width:auto}label{display:block;color:var(--tx2);font-size:12px;margin-bottom:3px}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end;margin:10px 0}.row>div{min-width:120px}
+.tip{border-bottom:1px dotted var(--tx2);cursor:help;position:relative}
+.tip:hover::after,.tip:focus::after{content:attr(data-tip);position:absolute;left:0;top:130%;z-index:50;width:260px;white-space:normal;background:#000;color:var(--tx);border:1px solid var(--s3);border-radius:6px;padding:8px 10px;font-size:12px;font-weight:400;text-transform:none;letter-spacing:0;line-height:1.4}
+.modal{position:fixed;inset:0;background:rgba(5,8,12,.78);z-index:60;overflow:auto;padding:24px 12px}
+.modal>div{max-width:1100px;margin:auto;background:var(--bg);border:1px solid var(--s3);border-radius:10px;padding:20px}
+.progress{height:8px;background:var(--s2);border-radius:4px;overflow:hidden}.progress>div{height:100%;background:var(--info);width:0}
+.toast{position:fixed;bottom:18px;right:18px;background:var(--s3);border:1px solid var(--info);border-radius:8px;padding:10px 16px;z-index:80;max-width:380px}
+.drop{border:1px dashed var(--s3);border-radius:8px;padding:22px;text-align:center;background:var(--s1)}
+a{color:var(--info)}ul.l{margin:6px 0 6px 18px;padding:0}ul.l li{margin:3px 0}
+dt{font-weight:600;margin-top:12px}dd{margin:2px 0 0;color:var(--tx2)}
+@media(max-width:640px){main{padding:12px}.top{padding:8px 12px}.kpi b{font-size:20px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="top"><span class="logo">ATLAS <i>AI</i></span><span class="chip" id="clock"></span><span id="chips" style="display:flex;gap:8px;flex-wrap:wrap"></span></div>
+  <nav id="nav"></nav>
+</header>
+<main id="main"></main>
+<div id="modal" class="modal" style="display:none"></div>
+<script>
+/* ATLAS AI · núcleo de cálculo (sin dependencias). Todo se ejecuta en el navegador. */
+const ATLAS = (() => {
+'use strict';
+
+/* ---------- utilidades ---------- */
+const LOGF = [0]; for (let i = 1; i <= 40; i++) LOGF[i] = LOGF[i - 1] + Math.log(i);
+const pois = (k, l) => Math.exp(-l + k * Math.log(l) - LOGF[k]);
+class InsufficientData extends Error {}
+const sum = a => a.reduce((x, y) => x + y, 0);
+const clamp = (x, a, b) => Math.min(b, Math.max(a, x));
+
+/* ---------- fórmulas de valor ---------- */
+const implied = o => { if (!(o > 1)) throw new Error('La cuota decimal debe ser mayor que 1'); return 1 / o; };
+const ev = (p, o) => p * (o - 1) - (1 - p);
+const fairOdds = p => 1 / p;
+const minOdds = (p, minEv = 0) => (1 + minEv) / p;
+const overround = odds => sum(odds.map(implied)) - 1;
+function removeMargin(odds, method = 'power') {
+  const raw = odds.map(implied), tot = sum(raw);
+  if (method === 'proportional' || tot <= 1) return raw.map(p => p / tot);   // margen nulo o negativo (cuota errónea): se normaliza
+  let lo = 1, hi = 10;
+  for (let i = 0; i < 100; i++) { const k = (lo + hi) / 2; if (sum(raw.map(p => Math.pow(p, k))) > 1) lo = k; else hi = k; }
+  const k = (lo + hi) / 2; return raw.map(p => Math.pow(p, k));
+}
+const kelly = (p, o, frac = 0.25) => Math.max(0, (p * (o - 1) - (1 - p)) / (o - 1)) * frac;
+
+/* ---------- matriz de marcadores (Poisson / Dixon-Coles) ---------- */
+function tau(i, j, lam, mu, rho) {
+  if (i === 0 && j === 0) return 1 - lam * mu * rho;
+  if (i === 0 && j === 1) return 1 + lam * rho;
+  if (i === 1 && j === 0) return 1 + mu * rho;
+  if (i === 1 && j === 1) return 1 - rho;
+  return 1;
+}
+function scoreMatrix(lam, mu, rho = 0, maxG = 10) {
+  if (!(lam > 0) || !(mu > 0)) throw new Error('Goles esperados deben ser positivos');
+  const m = []; let tot = 0;
+  for (let i = 0; i <= maxG; i++) { m.push([]); for (let j = 0; j <= maxG; j++) { const p = pois(i, lam) * pois(j, mu) * Math.max(tau(i, j, lam, mu, rho), 1e-10); m[i].push(p); tot += p; } }
+  return m.map(r => r.map(p => p / tot));
+}
+const LINES = [0.5, 1.5, 2.5, 3.5, 4.5];
+function marketProbs(m) {
+  const o = { home: 0, draw: 0, away: 0, btts_yes: 0 }; const over = {}; LINES.forEach(l => over[l] = 0);
+  for (let i = 0; i < m.length; i++) for (let j = 0; j < m.length; j++) {
+    const p = m[i][j];
+    if (i > j) o.home += p; else if (i === j) o.draw += p; else o.away += p;
+    if (i > 0 && j > 0) o.btts_yes += p;
+    for (const l of LINES) if (i + j > l) over[l] += p;
+  }
+  o.btts_no = 1 - o.btts_yes;
+  for (const l of LINES) { o['over_' + l] = over[l]; o['under_' + l] = 1 - over[l]; }
+  return o;
+}
+const MARKET_LABELS = { home: ['1X2', 'Victoria local'], draw: ['1X2', 'Empate'], away: ['1X2', 'Victoria visitante'],
+  btts_yes: ['Ambos marcan', 'Sí'], btts_no: ['Ambos marcan', 'No'] };
+for (const l of LINES) { const lc = String(l).replace('.', ','); MARKET_LABELS['over_' + l] = ['Goles', 'Más de ' + lc]; MARKET_LABELS['under_' + l] = ['Goles', 'Menos de ' + lc]; }
+
+/* ---------- optimizador L-BFGS ---------- */
+function lbfgs(fg, x0, o = {}) {
+  const maxIter = o.maxIter || 300, M = 8;
+  const dot = (a, b) => { let s = 0; for (let i = 0; i < a.length; i++) s += a[i] * b[i]; return s; };
+  let x = Float64Array.from(x0), [f, g] = fg(x); const S = [], Y = [];
+  for (let it = 0; it < maxIter; it++) {
+    let gmax = 0; for (const v of g) gmax = Math.max(gmax, Math.abs(v));
+    if (gmax < 1e-6 * (1 + Math.abs(f))) break;
+    const q = Float64Array.from(g), al = [];
+    for (let i = S.length - 1; i >= 0; i--) { const r = 1 / dot(Y[i], S[i]); const a = r * dot(S[i], q); al[i] = a; for (let k = 0; k < q.length; k++) q[k] -= a * Y[i][k]; }
+    const gamma = S.length ? dot(S[S.length - 1], Y[S.length - 1]) / dot(Y[S.length - 1], Y[S.length - 1]) : 1 / (Math.sqrt(dot(g, g)) + 1e-12);
+    for (let k = 0; k < q.length; k++) q[k] *= gamma;
+    for (let i = 0; i < S.length; i++) { const r = 1 / dot(Y[i], S[i]); const b = r * dot(Y[i], q); for (let k = 0; k < q.length; k++) q[k] += S[i][k] * (al[i] - b); }
+    let d = q.map(v => -v); if (dot(d, g) >= 0) { d = g.map(v => -v / (Math.sqrt(dot(g, g)) + 1e-12)); S.length = 0; Y.length = 0; }
+    let t = 1, xn, fn, gn, ok = false; const gd = dot(g, d);
+    for (let ls = 0; ls < 40; ls++) {
+      xn = x.map((v, i) => v + t * d[i]); [fn, gn] = fg(xn);
+      if (isFinite(fn) && fn <= f + 1e-4 * t * gd) { ok = true; break; } t *= 0.5;
+    }
+    if (!ok) break;
+    const s = xn.map((v, i) => v - x[i]), y = gn.map((v, i) => v - g[i]);
+    if (dot(s, y) > 1e-10) { S.push(s); Y.push(y); if (S.length > M) { S.shift(); Y.shift(); } }
+    const df = Math.abs(f - fn); x = xn; f = fn; g = gn;
+    if (df < 1e-12 * (1 + Math.abs(f))) break;
+  }
+  return { x, f };
+}
+
+/* ---------- Dixon-Coles con ponderación temporal ---------- */
+class DixonColes {
+  constructor(o = {}) { this.xi = o.xi ?? 0.0019; this.reg = o.reg ?? 1; this.maxGoals = 10; this.minMatches = o.minMatches ?? 60; this.fitted = false; this.name = 'dixon_coles'; }
+  fit(matches, asOfT = null) {
+    const use = matches.filter(m => asOfT == null || m.t < asOfT);
+    if (use.length < this.minMatches) throw new InsufficientData(`Se necesitan al menos ${this.minMatches} partidos; hay ${use.length}`);
+    let mx = -Infinity; for (const m of use) if (m.t > mx) mx = m.t;
+    const ref = asOfT ?? (mx + 1);
+    const teams = [...new Set(use.flatMap(m => [m.h, m.a]))].sort(); const idx = {}; teams.forEach((t, i) => idx[t] = i);
+    const n = teams.length, N = use.length;
+    const H = Int32Array.from(use, m => idx[m.h]), A = Int32Array.from(use, m => idx[m.a]);
+    const HG = Int32Array.from(use, m => m.hg), AG = Int32Array.from(use, m => m.ag);
+    const W = Float64Array.from(use, m => Math.exp(-this.xi * (ref - m.t)));
+    const CONST = Float64Array.from(use, m => LOGF[Math.min(m.hg, 40)] + LOGF[Math.min(m.ag, 40)]);
+    const reg = this.reg;
+    const fg = th => {
+      let ma = 0, md = 0; for (let i = 0; i < n; i++) { ma += th[i]; md += th[n + i]; } ma /= n; md /= n;
+      const att = new Float64Array(n), dfn = new Float64Array(n);
+      for (let i = 0; i < n; i++) { att[i] = th[i] - ma; dfn[i] = th[n + i] - md; }
+      const c = th[2 * n], ha = th[2 * n + 1], tt = Math.tanh(th[2 * n + 2]), rho = 0.3 * tt;
+      const ga = new Float64Array(n), gd = new Float64Array(n); let gc = 0, gha = 0, grho = 0, f = 0;
+      for (let k = 0; k < N; k++) {
+        const hI = H[k], aI = A[k], x = HG[k], y = AG[k], w = W[k];
+        const l1 = c + ha + att[hI] - dfn[aI], l2 = c + att[aI] - dfn[hI], lam = Math.exp(l1), mu = Math.exp(l2);
+        let ll = x * l1 - lam + y * l2 - mu - CONST[k], Aa = x - lam, Bb = y - mu, dr = 0;
+        if (x <= 1 && y <= 1) {
+          let t;
+          if (x === 0 && y === 0) { t = 1 - lam * mu * rho; if (t > 1e-10) { const e = -lam * mu * rho / t; Aa += e; Bb += e; dr = -lam * mu / t; } }
+          else if (x === 0 && y === 1) { t = 1 + lam * rho; if (t > 1e-10) { Aa += lam * rho / t; dr = lam / t; } }
+          else if (x === 1 && y === 0) { t = 1 + mu * rho; if (t > 1e-10) { Bb += mu * rho / t; dr = mu / t; } }
+          else { t = 1 - rho; dr = -1 / t; }
+          ll += Math.log(Math.max(t, 1e-10));
+        }
+        f -= w * ll; ga[hI] -= w * Aa; ga[aI] -= w * Bb; gd[aI] += w * Aa; gd[hI] += w * Bb;
+        gc -= w * (Aa + Bb); gha -= w * Aa; grho -= w * dr;
+      }
+      let sa = 0, sd = 0;
+      for (let i = 0; i < n; i++) { f += reg * (att[i] * att[i] + dfn[i] * dfn[i]); ga[i] += 2 * reg * att[i]; gd[i] += 2 * reg * dfn[i]; sa += ga[i]; sd += gd[i]; }
+      sa /= n; sd /= n;
+      const g = new Float64Array(2 * n + 3);
+      for (let i = 0; i < n; i++) { g[i] = ga[i] - sa; g[n + i] = gd[i] - sd; }
+      g[2 * n] = gc; g[2 * n + 1] = gha; g[2 * n + 2] = grho * 0.3 * (1 - tt * tt);
+      return [f, g];
+    };
+    this._fg = fg; this._n = n;
+    const x0 = new Float64Array(2 * n + 3); x0[2 * n] = 0.2; x0[2 * n + 1] = 0.2; x0[2 * n + 2] = Math.atanh(-0.05 / 0.3);
+    const res = lbfgs(fg, x0);
+    const th = res.x; let ma = 0, md = 0; for (let i = 0; i < n; i++) { ma += th[i]; md += th[n + i]; } ma /= n; md /= n;
+    this.teams = idx; this.attack = {}; this.defense = {};
+    teams.forEach((t, i) => { this.attack[t] = th[i] - ma; this.defense[t] = th[n + i] - md; });
+    this.intercept = th[2 * n]; this.homeAdv = th[2 * n + 1]; this.rho = 0.3 * Math.tanh(th[2 * n + 2]);
+    this.nTrain = N; this.effectiveN = sum(Array.from(W)); this.trainEnd = mx; this.fitted = true; return this;
+  }
+  expectedGoals(h, a) {
+    if (!this.fitted) throw new Error('Modelo sin ajustar');
+    if (!(h in this.teams) || !(a in this.teams)) throw new InsufficientData('Equipo sin historial: ' + (h in this.teams ? a : h));
+    return [Math.exp(this.intercept + this.homeAdv + this.attack[h] - this.defense[a]), Math.exp(this.intercept + this.attack[a] - this.defense[h])];
+  }
+  matrix(h, a) { const [l, m] = this.expectedGoals(h, a); return scoreMatrix(l, m, this.rho, this.maxGoals); }
+  markets(h, a) { return marketProbs(this.matrix(h, a)); }
+  predict1x2(h, a) { const p = this.markets(h, a); return [p.home, p.draw, p.away]; }
+  fit_(m, t) { return this.fit(m, t); }
+}
+
+/* ---------- Elo y referencia ---------- */
+class Elo {
+  constructor(o = {}) { this.k = o.k ?? 20; this.ha = o.ha ?? 60; this.nu = o.nu ?? 0.7; this.base = 1500; this.r = {}; this.name = 'elo'; }
+  fit(matches, asOfT = null) {
+    this.r = {};
+    for (const m of matches.filter(m => asOfT == null || m.t < asOfT).sort((x, y) => x.t - y.t)) {
+      const rh = this.r[m.h] ?? this.base, ra = this.r[m.a] ?? this.base;
+      const e = 1 / (1 + Math.pow(10, -(rh + this.ha - ra) / 400)), s = m.hg > m.ag ? 1 : m.hg === m.ag ? 0.5 : 0;
+      const gd = Math.abs(m.hg - m.ag), mult = gd <= 1 ? 1 : (11 + gd) / 8, d = this.k * mult * (s - e);
+      this.r[m.h] = rh + d; this.r[m.a] = ra - d;
+    }
+    return this;
+  }
+  predict1x2(h, a) {
+    if (!(h in this.r) || !(a in this.r)) throw new InsufficientData('Equipo sin historial');
+    const dr = this.r[h] + this.ha - this.r[a], gh = Math.pow(10, dr / 800), ga = Math.pow(10, -dr / 800), d = gh + ga + this.nu;
+    return [gh / d, this.nu / d, ga / d];
+  }
+}
+class Baseline {
+  constructor() { this.name = 'baseline'; }
+  fit(matches, asOfT = null) {
+    const u = matches.filter(m => asOfT == null || m.t < asOfT); if (!u.length) throw new InsufficientData('Sin datos');
+    const c = [0, 0, 0]; u.forEach(m => c[m.hg > m.ag ? 0 : m.hg === m.ag ? 1 : 2]++);
+    this.p = c.map(x => (x + 1) / (u.length + 3)); return this;
+  }
+  predict1x2() { return this.p; }
+}
+const outcome = m => m.hg > m.ag ? 0 : m.hg === m.ag ? 1 : 2;
+
+/* ---------- métricas ---------- */
+const logLoss = (P, Y) => -sum(P.map((p, i) => Math.log(Math.max(p[Y[i]], 1e-12)))) / P.length;
+const brier = (P, Y) => sum(P.map((p, i) => sum(p.map((v, k) => (v - (k === Y[i] ? 1 : 0)) ** 2)))) / P.length;
+function ece(p, y, bins = 10) {
+  const B = Array.from({ length: bins }, () => ({ n: 0, sp: 0, sy: 0 }));
+  p.forEach((v, i) => { const b = B[clamp(Math.floor(v * bins), 0, bins - 1)]; b.n++; b.sp += v; b.sy += y[i]; });
+  return sum(B.filter(b => b.n).map(b => (b.n / p.length) * Math.abs(b.sy / b.n - b.sp / b.n)));
+}
+const clv = (taken, closing) => taken / closing - 1;
+function maxDrawdown(eq) { let pk = -Infinity, md = 0; for (const e of eq) { pk = Math.max(pk, e); md = Math.max(md, (pk - e) / pk); } return md; }
+
+/* ---------- backtesting walk-forward SIN fuga de información ---------- */
+async function walkForward(matches, factories, o = {}, onProgress = () => {}) {
+  const minTrain = o.minTrain ?? 150, step = o.stepDays ?? 30;
+  const ms = [...matches].sort((a, b) => a.t - b.t);
+  if (ms.length <= minTrain) throw new InsufficientData('Pocos partidos para backtesting');
+  const start = ms[minTrain].t, end = ms[ms.length - 1].t, names = Object.keys(factories);
+  const R = {}; names.forEach(n => R[n] = { P: [], Y: [], K: [] });
+  const total = Math.ceil((end - start + 1) / step); let done = 0;
+  for (let d = start; d <= end; d += step) {
+    const block = ms.filter(m => m.t >= d && m.t < d + step), train = ms.filter(m => m.t < d);
+    if (train.some(m => m.t >= d)) throw new Error('Fuga de información detectada');
+    if (block.length && train.length >= minTrain) for (const n of names) {
+      let model; try { model = factories[n]().fit(train, d); } catch (e) { if (e instanceof InsufficientData) continue; throw e; }
+      for (const m of block) { try { R[n].P.push(model.predict1x2(m.h, m.a)); R[n].Y.push(outcome(m)); R[n].K.push(`${m.d}|${m.h}|${m.a}`); } catch (e) { if (!(e instanceof InsufficientData)) throw e; } }
+    }
+    done++; onProgress(done / total); await new Promise(r => setTimeout(r, 0));
+  }
+  let common = null; for (const n of names) { const s = new Set(R[n].K); common = common ? new Set([...common].filter(k => s.has(k))) : s; }
+  const report = {};
+  for (const n of names) {
+    const idx = R[n].K.map((k, i) => common.has(k) ? i : -1).filter(i => i >= 0); if (!idx.length) continue;
+    const P = idx.map(i => R[n].P[i]), Y = idx.map(i => R[n].Y[i]);
+    report[n] = { n: idx.length, brier: brier(P, Y), logLoss: logLoss(P, Y), eceHome: ece(P.map(p => p[0]), Y.map(y => y === 0 ? 1 : 0)) };
+  }
+  return { report, raw: R };
+}
+function evaluateVsMarket(raw, odds, minEv = 0.03) {
+  const mp = [], mk = [], yy = [], profit = [], clvs = [];
+  raw.P.forEach((p, i) => {
+    const ho = odds[raw.K[i]]; if (!ho || !ho.closing) return;
+    mp.push(p); mk.push(removeMargin(ho.closing)); yy.push(raw.Y[i]);
+    if (ho.taken) for (let k = 0; k < 3; k++) if (ev(p[k], ho.taken[k]) >= minEv) { profit.push(raw.Y[i] === k ? ho.taken[k] - 1 : -1); clvs.push(clv(ho.taken[k], ho.closing[k])); }
+  });
+  if (!yy.length) return { n: 0, nota: 'Los CSV no traen cuotas de cierre: no se puede comparar con el mercado.' };
+  const o = { n: yy.length, logLossModelo: logLoss(mp, yy), logLossMercado: logLoss(mk, yy), apuestas: profit.length };
+  o.modeloMejorQueMercado = o.logLossModelo < o.logLossMercado;
+  if (profit.length) { o.yieldSimulado = sum(profit) / profit.length; o.clvMedio = sum(clvs) / clvs.length; }
+  return o;
+}
+
+/* ---------- Monte Carlo reproducible ---------- */
+function mulberry32(a) { return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+function wilson(k, n, z = 1.96) { if (!n) return [0, 1]; const p = k / n, d = 1 + z * z / n, c = (p + z * z / (2 * n)) / d, h = z * Math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / d; return [Math.max(0, c - h), Math.min(1, c + h)]; }
+function simulate(lam, mu, rho = 0, n = 10000, seed = 42, maxG = 10) {
+  const m = scoreMatrix(lam, mu, rho, maxG), sz = m.length, cdf = []; let acc = 0;
+  for (let i = 0; i < sz; i++) for (let j = 0; j < sz; j++) { acc += m[i][j]; cdf.push(acc); }
+  const rnd = mulberry32(seed), cnt = {}, c = { home: 0, draw: 0, away: 0, btts_yes: 0 }; LINES.forEach(l => c['over_' + l] = 0); const sc = new Map();
+  for (let s = 0; s < n; s++) {
+    const u = rnd() * acc; let lo = 0, hi = cdf.length - 1; while (lo < hi) { const mid = (lo + hi) >> 1; if (cdf[mid] < u) lo = mid + 1; else hi = mid; }
+    const i = Math.floor(lo / sz), j = lo % sz;
+    if (i > j) c.home++; else if (i === j) c.draw++; else c.away++; if (i > 0 && j > 0) c.btts_yes++;
+    for (const l of LINES) if (i + j > l) c['over_' + l]++; const key = i + '-' + j; sc.set(key, (sc.get(key) || 0) + 1);
+  }
+  const out = { n, seed };
+  const put = (k, v) => { const [lo, hi] = wilson(v, n); out[k] = { p: v / n, lo, hi }; };
+  for (const k of ['home', 'draw', 'away', 'btts_yes']) put(k, c[k]); put('btts_no', n - c.btts_yes);
+  for (const l of LINES) { put('over_' + l, c['over_' + l]); put('under_' + l, n - c['over_' + l]); }
+  out.topScores = [...sc.entries()].sort((a, b) => b[1] - a[1]).slice(0, 10).map(([s, v]) => ({ score: s, freq: v / n }));
+  return out;
+}
+
+/* ---------- calidad y detector de valor ---------- */
+const WEIGHTS = { source_quality: .15, data_availability: .15, sample_size: .15, calibration: .15, stability: .10, model_consensus: .15, uncertainty: .10, context: .05 };
+function qualityScore(c) {
+  const missing = Object.keys(WEIGHTS).filter(k => !(k in c)); let t = 0;
+  for (const [k, w] of Object.entries(WEIGHTS)) t += w * clamp(c[k] ?? 0, 0, 1);
+  const score = Math.round(t * 1000) / 10;
+  return { score, category: score >= 90 ? 'evidencia excelente' : score >= 75 ? 'evidencia sólida' : score >= 60 ? 'evidencia moderada' : 'evidencia insuficiente', missing };
+}
+const DEFAULT_CFG = { minEv: .03, minOdds: 1.3, maxOdds: 10, minProb: .05, minQuality: 60, z: 1, maxOddsAgeMin: 60 };
+function probSd(p, effN, modelProbs) {
+  let v = p * (1 - p) / Math.max(effN, 1);
+  if (modelProbs && modelProbs.length > 1) { const mean = sum(modelProbs) / modelProbs.length; v += sum(modelProbs.map(x => (x - mean) ** 2)) / modelProbs.length; }
+  return Math.sqrt(v);
+}
+function riskLevel(p, sd, o) { const rel = p > 0 ? sd / p : 1; return rel < .10 && o < 3 ? 'bajo' : rel < .20 && o < 6 ? 'medio' : 'alto'; }
+function evaluate(market, selection, p, sd, quality, quotes, cfg = DEFAULT_CFG, nowMs = Date.now()) {
+  if (!quotes || !quotes.length) return null;
+  const rk = [...quotes].sort((a, b) => b.odds - a.odds), best = rk[0];
+  const noVig = best.full && best.idx != null ? removeMargin(best.full)[best.idx] : null;
+  const imp = implied(best.odds), e = ev(p, best.odds), pc = clamp(p - cfg.z * sd, 1e-4, 1), ec = ev(pc, best.odds), why = [];
+  if (e < cfg.minEv) why.push(`EV ${(e * 100).toFixed(1)}% inferior al mínimo ${(cfg.minEv * 100).toFixed(1)}%`);
+  if (ec <= 0) why.push('el EV deja de ser positivo al tener en cuenta la incertidumbre');
+  if (best.odds < cfg.minOdds || best.odds > cfg.maxOdds) why.push('cuota fuera del rango configurado');
+  if (p < cfg.minProb) why.push('probabilidad estimada demasiado baja');
+  if (quality < cfg.minQuality) why.push(`calidad de datos ${quality.toFixed(0)} inferior a ${cfg.minQuality}`);
+  if (nowMs - best.at > cfg.maxOddsAgeMin * 60000) why.push('cuota desactualizada');
+  return { market, selection, modelProb: p, probSd: sd, quality, bestBook: best.book, bestAt: best.at, bestOdds: best.odds, secondOdds: rk[1] ? rk[1].odds : null,
+    meanOdds: sum(quotes.map(q => q.odds)) / quotes.length, nBooks: quotes.length, impliedProb: imp, noVigProb: noVig, probDiff: p - (noVig ?? imp), fairOdds: fairOdds(p),
+    minAcceptable: minOdds(p, cfg.minEv), ev: e, evCons: ec, risk: riskLevel(p, sd, best.odds), rank: ec * quality / 100, recommended: !why.length, why, key: '' };
+}
+
+/* ---------- análisis de un partido ---------- */
+const QUALITY_DEFAULTS = { source_quality: .7, data_availability: .6, context: 0 };
+function analyzeFixture(h, a, dc, elo, quotes, ctx, cfg = DEFAULT_CFG, nowMs = Date.now()) {
+  let lam, mu; try { [lam, mu] = dc.expectedGoals(h, a); } catch (e) { if (e instanceof InsufficientData) return { home: h, away: a, status: 'sin_datos', reason: e.message, opps: [] }; throw e; }
+  const probs = dc.markets(h, a); let eloP = null; try { eloP = elo ? elo.predict1x2(h, a) : null; } catch (e) { eloP = null; }
+  const dcP = [probs.home, probs.draw, probs.away], gap = eloP ? Math.max(...dcP.map((v, i) => Math.abs(v - eloP[i]))) : null;
+  const consensus = gap == null ? .5 : Math.max(0, 1 - 4 * gap);
+  const shifts = [.95, 1.05].map(f => { const pm = marketProbs(scoreMatrix(lam * f, mu / f, dc.rho, dc.maxGoals)); return Math.max(...['home', 'draw', 'away'].map(k => Math.abs(pm[k] - probs[k]))); });
+  const stability = Math.max(0, 1 - Math.max(...shifts) / .05), sdRef = probSd(probs.home, dc.effectiveN / 4);
+  const comps = Object.assign({}, ctx, { sample_size: Math.min(1, dc.effectiveN / 600), model_consensus: consensus, stability, uncertainty: Math.max(0, 1 - sdRef / .10) });
+  const q = qualityScore(comps), opps = [];
+  for (const [key, qs] of Object.entries(quotes || {})) {
+    if (!(key in probs) || !MARKET_LABELS[key]) continue; const p = probs[key], set = [p];
+    if (eloP && ['home', 'draw', 'away'].includes(key)) set.push(eloP[['home', 'draw', 'away'].indexOf(key)]);
+    const sd = probSd(p, dc.effectiveN / 4, set), [mk, sel] = MARKET_LABELS[key];
+    const o = evaluate(mk, sel, p, sd, q.score, qs, cfg, nowMs); if (o) { o.key = key; opps.push(o); }
+  }
+  return { home: h, away: a, status: 'ok', expectedGoals: [lam, mu], probs, quality: q, opps, eloP, gap, rho: dc.rho };
+}
+const rankOpps = o => o.filter(x => x.recommended).sort((a, b) => b.rank - a.rank);
+
+/* ---------- texto explicativo basado SOLO en datos calculados ---------- */
+function narrative(r) {
+  if (r.status !== 'ok') return [`No se puede analizar: ${r.reason}.`];
+  const p = r.probs, pc = x => (x * 100).toFixed(0) + '%', L = [];
+  const c2 = x => x.toFixed(2).replace('.', ',');
+  L.push(`El modelo espera ${c2(r.expectedGoals[0])} goles de ${r.home} y ${c2(r.expectedGoals[1])} de ${r.away}.`);
+  L.push(`Probabilidades estimadas: ${r.home} ${pc(p.home)}, empate ${pc(p.draw)}, ${r.away} ${pc(p.away)}. Más de 2,5 goles: ${pc(p['over_2.5'])}. Ambos marcan: ${pc(p.btts_yes)}.`);
+  if (r.eloP) L.push(`El modelo Elo, independiente, estima ${pc(r.eloP[0])} / ${pc(r.eloP[1])} / ${pc(r.eloP[2])}: ${r.gap <= .05 ? 'ambos modelos coinciden (diferencia máxima ' + (r.gap * 100).toFixed(0) + ' puntos), lo que aumenta la fiabilidad de la estimación' : r.gap <= .10 ? 'hay un acuerdo razonable (diferencia máxima ' + (r.gap * 100).toFixed(0) + ' puntos)' : 'hay una discrepancia relevante entre modelos (' + (r.gap * 100).toFixed(0) + ' puntos): conviene desconfiar de este análisis'}.`);
+  const rec = rankOpps(r.opps), dis = r.opps.filter(o => !o.recommended);
+  if (rec.length) L.push(`Mercados que superan los filtros: ${rec.map(o => `${o.market} ${o.selection} a ${o.bestOdds.toFixed(2).replace('.', ',')} (${o.bestBook}, EV ${(o.ev * 100).toFixed(1).replace('.', ',')}%)`).join('; ')}.`);
+  else L.push('Ningún mercado supera los filtros configurados en este partido.');
+  if (dis.length) { const cnt = {}; dis.forEach(o => o.why.forEach(w => { const k = w.replace(/[\d.,]+%?/g, '#'); cnt[k] = (cnt[k] || 0) + 1; })); const top = Object.entries(cnt).sort((a, b) => b[1] - a[1])[0]; L.push(`${dis.length} mercados descartados; motivo más frecuente: ${top[0].replace(/#/g, 'X')}.`); }
+  L.push(`Calidad de datos ${r.quality.score.toFixed(0)}/100 (${r.quality.category}). No se han usado lesiones, alineaciones ni xG: el modelo solo conoce resultados históricos.`);
+  L.push('Una estimación con EV positivo no es una predicción segura: el resultado de un partido es incierto y las cuotas ya incorporan mucha información.');
+  return L;
+}
+
+/* ---------- emparejado prudente de nombres ---------- */
+const ALIASES = { 'man united': 'manchester united', 'man city': 'manchester city', wolves: 'wolverhampton wanderers', spurs: 'tottenham hotspur', tottenham: 'tottenham hotspur', newcastle: 'newcastle united', "nott'm forest": 'nottingham forest', 'notts forest': 'nottingham forest', 'west ham': 'west ham united', brighton: 'brighton and hove albion', leeds: 'leeds united', leicester: 'leicester city', 'ath madrid': 'atletico madrid', 'ath bilbao': 'athletic club', 'athletic bilbao': 'athletic club', betis: 'real betis', sociedad: 'real sociedad', celta: 'celta vigo', vallecano: 'rayo vallecano', espanol: 'espanyol', inter: 'inter milan', internazionale: 'inter milan', milan: 'ac milan', verona: 'hellas verona', roma: 'as roma', "m'gladbach": 'borussia monchengladbach', leverkusen: 'bayer leverkusen', dortmund: 'borussia dortmund', 'ein frankfurt': 'eintracht frankfurt', 'paris sg': 'paris saint germain', psg: 'paris saint germain', 'st etienne': 'saint etienne', marseille: 'olympique marseille', lyon: 'olympique lyonnais', 'sp lisbon': 'sporting cp', 'sporting lisbon': 'sporting cp', porto: 'fc porto', benfica: 'sl benfica' };
+const NOISE = new Set(['fc', 'cf', 'cd', 'ud', 'sd', 'rcd', 'afc', 'sc', 'ac', 'as', 'ss', 'ssc', '1899', '04', '05', 'fk']);
+function normName(s) { s = s.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9' ]+/g, ' ').trim().replace(/\s+/g, ' '); return ALIASES[s] || s; }
+const core = s => normName(s).split(' ').filter(t => !NOISE.has(t)).join(' ');
+function dice(a, b) { if (a === b) return 1; const bg = s => { const m = new Map(); for (let i = 0; i < s.length - 1; i++) { const g = s.slice(i, i + 2); m.set(g, (m.get(g) || 0) + 1); } return m; }; const A = bg(a), B = bg(b); let inter = 0; for (const [g, c] of A) inter += Math.min(c, B.get(g) || 0); return (a.length < 2 || b.length < 2) ? 0 : 2 * inter / (a.length + b.length - 2); }
+function matchTeam(name, known, cutoff = .8) {
+  const t = core(name), cs = known.map(k => [k, core(k)]), ex = cs.filter(([, c]) => c === t); if (ex.length === 1) return ex[0][0];
+  const sc = cs.map(([k, c]) => [dice(t, c), k]).sort((x, y) => y[0] - x[0]);
+  return sc.length && sc[0][0] >= cutoff && (sc.length === 1 || sc[0][0] - sc[1][0] > .05) ? sc[0][1] : null;
+}
+
+/* ---------- CSV de football-data.co.uk ---------- */
+const LEAGUES = { SP1: 'LaLiga EA Sports', SP2: 'LaLiga Hypermotion', E0: 'Premier League', E1: 'Championship', E2: 'League One', E3: 'League Two', SC0: 'Escocia Premiership', SC1: 'Escocia Championship',
+  I1: 'Serie A', I2: 'Serie B', D1: 'Bundesliga', D2: '2. Bundesliga', F1: 'Ligue 1', F2: 'Ligue 2', N1: 'Eredivisie', B1: 'Bélgica Pro League', P1: 'Primeira Liga', T1: 'Turquía Süper Lig', G1: 'Grecia Super League',
+  ARG: 'Argentina Primera', BRA: 'Brasil Série A', CHN: 'China Super League', JPN: 'Japón J1 League', MEX: 'México Liga MX', USA: 'EE. UU. MLS', SWE: 'Suecia Allsvenskan', NOR: 'Noruega Eliteserien',
+  DNK: 'Dinamarca Superliga', FIN: 'Finlandia Veikkausliiga', POL: 'Polonia Ekstraklasa', AUT: 'Austria Bundesliga', SWZ: 'Suiza Super League', IRL: 'Irlanda Premier Division', ROU: 'Rumanía Liga 1', RUS: 'Rusia Premier Liga' };
+/* ficheros de football-data.co.uk: por temporada (mmz4281/AAAA/CÓDIGO.csv) o uno solo con todas las temporadas (new/CÓDIGO.csv) */
+const FD_NEW = new Set(['ARG', 'AUT', 'BRA', 'CHN', 'DNK', 'FIN', 'IRL', 'JPN', 'MEX', 'NOR', 'POL', 'ROU', 'RUS', 'SWE', 'SWZ', 'USA']);
+const ODDS_KEYS = { SP1: 'soccer_spain_la_liga', SP2: 'soccer_spain_segunda_division', E0: 'soccer_epl', E1: 'soccer_efl_champ', E2: 'soccer_england_league1', E3: 'soccer_england_league2', SC0: 'soccer_spl',
+  I1: 'soccer_italy_serie_a', I2: 'soccer_italy_serie_b', D1: 'soccer_germany_bundesliga', D2: 'soccer_germany_bundesliga2', F1: 'soccer_france_ligue_one', F2: 'soccer_france_ligue_two', N1: 'soccer_netherlands_eredivisie',
+  B1: 'soccer_belgium_first_div', P1: 'soccer_portugal_primeira_liga', T1: 'soccer_turkey_super_league', G1: 'soccer_greece_super_league', ARG: 'soccer_argentina_primera_division', BRA: 'soccer_brazil_campeonato',
+  CHN: 'soccer_china_superleague', JPN: 'soccer_japan_j_league', MEX: 'soccer_mexico_ligamx', USA: 'soccer_usa_mls', SWE: 'soccer_sweden_allsvenskan', NOR: 'soccer_norway_eliteserien', DNK: 'soccer_denmark_superliga',
+  FIN: 'soccer_finland_veikkausliiga', POL: 'soccer_poland_ekstraklasa', AUT: 'soccer_austria_bundesliga', SWZ: 'soccer_switzerland_superleague', IRL: 'soccer_league_of_ireland', ROU: 'soccer_romania_liga1', RUS: 'soccer_russia_premier_league' };
+const KEY_TO_DIV = Object.fromEntries(Object.entries(ODDS_KEYS).map(([d, k]) => [k, d]));
+function parseCSV(text) {
+  text = text.replace(/^\uFEFF/, ''); const rows = []; let row = [], f = '', q = false;
+  for (let i = 0; i < text.length; i++) { const c = text[i];
+    if (q) { if (c === '"') { if (text[i + 1] === '"') { f += '"'; i++; } else q = false; } else f += c; }
+    else if (c === '"') q = true; else if (c === ',') { row.push(f); f = ''; } else if (c === '\n') { row.push(f); rows.push(row); row = []; f = ''; } else if (c !== '\r') f += c; }
+  if (f.length || row.length) { row.push(f); rows.push(row); }
+  const head = rows.shift() || []; return rows.filter(r => r.length > 3).map(r => Object.fromEntries(head.map((h, i) => [h.trim(), (r[i] ?? '').trim()])));
+}
+function parseDate(s) { const m = /^(\d{1,2})\/(\d{1,2})\/(\d{2,4})$/.exec(s || ''); if (!m) return null; let y = +m[3]; if (y < 100) y += 2000; const t = Date.UTC(y, +m[2] - 1, +m[1]) / 86400000; return { t, d: new Date(t * 86400000).toISOString().slice(0, 10) }; }
+const trio = (r, ...c) => { const v = c.map(k => parseFloat(r[k])); return v.every(x => x > 1) ? v : null; };
+function loadFootballData(text, divHint) {
+  const out = {};
+  for (const r of parseCSV(text)) {
+    const home = r.HomeTeam || r.Home, away = r.AwayTeam || r.Away, dt = parseDate(r.Date), hg = parseInt(r.FTHG ?? r.HG), ag = parseInt(r.FTAG ?? r.AG);
+    if (!dt || isNaN(hg) || isNaN(ag) || !home || !away) continue;
+    const div = r.Div || divHint || 'XX'; const L = out[div] = out[div] || { matches: [], odds: {} };
+    const iv = k => { const v = parseInt(r[k]); return isNaN(v) ? null : v; };
+    const m = { d: dt.d, t: dt.t, h: home, a: away, hg, ag, hc: iv('HC'), ac: iv('AC'), hy: iv('HY'), ay: iv('AY') }; L.matches.push(m);
+    const taken = trio(r, 'B365H', 'B365D', 'B365A') || trio(r, 'AvgH', 'AvgD', 'AvgA'), closing = trio(r, 'PSCH', 'PSCD', 'PSCA') || trio(r, 'AvgCH', 'AvgCD', 'AvgCA') || trio(r, 'PH', 'PD', 'PA') || taken;
+    if (taken || closing) L.odds[`${m.d}|${m.h}|${m.a}`] = { taken, closing };
+  }
+  return out;
+}
+
+/* ---------- The Odds API ---------- */
+function parseEvents(payload) {
+  return payload.map(ev => {
+    const e = { id: ev.id, kickoff: Date.parse(ev.commence_time), home: ev.home_team, away: ev.away_team, quotes: {} };
+    const add = (k, q) => (e.quotes[k] = e.quotes[k] || []).push(q);
+    for (const bk of ev.bookmakers || []) { const at = Date.parse(bk.last_update);
+      for (const mk of bk.markets || []) {
+        if (mk.key === 'h2h') { const pr = {}; mk.outcomes.forEach(o => pr[o.name] = o.price); const names = [ev.home_team, 'Draw', ev.away_team]; if (!names.every(n => n in pr)) continue; const full = names.map(n => pr[n]); ['home', 'draw', 'away'].forEach((k, i) => add(k, { book: bk.title, odds: full[i], at, full, idx: i })); }
+        else if (mk.key === 'totals') { const by = {}; mk.outcomes.forEach(o => (by[o.point] = by[o.point] || {})[o.name] = o.price);
+          for (const [pt, d] of Object.entries(by)) { const l = parseFloat(pt); if (d.Over && d.Under && MARKET_LABELS['over_' + l]) { const full = [d.Over, d.Under]; add('over_' + l, { book: bk.title, odds: d.Over, at, full, idx: 0 }); add('under_' + l, { book: bk.title, odds: d.Under, at, full, idx: 1 }); } } }
+      } }
+    return e; });
+}
+
+/* ---------- track record (append-only) ---------- */
+function wonByKey(key, hg, ag) {
+  if (key === 'home') return hg > ag; if (key === 'draw') return hg === ag; if (key === 'away') return hg < ag;
+  if (key === 'btts_yes') return hg > 0 && ag > 0; if (key === 'btts_no') return !(hg > 0 && ag > 0);
+  const [k, l] = key.split('_'); return k === 'over' ? hg + ag > +l : hg + ag < +l;
+}
+class Store {
+  constructor(storage) { this.s = storage; }
+  _get(k, d) { try { return JSON.parse(this.s.getItem(k)) ?? d; } catch (e) { return d; } }
+  _set(k, v) { this.s.setItem(k, JSON.stringify(v)); }
+  preds() { return this._get('atlas_preds_v1', []); }
+  outcomes() { return this._get('atlas_outcomes_v1', {}); }
+  add(p) { const all = this.preds(), id = `${p.runDate}|${p.league || ''}|${p.home}|${p.away}|${p.key}`; if (all.some(x => x.id === id)) return false; all.push(Object.assign({ id, createdAt: new Date().toISOString(), kind: 'real' }, p)); this._set('atlas_preds_v1', all); return true; }
+  settle(results) {
+    const outs = this.outcomes(); let n = 0;
+    for (const p of this.preds()) { if (outs[p.id]) continue;
+      for (const r of results) if (r.h === p.home && r.a === p.away && Math.abs(r.t - p.matchT) <= 1) { const won = wonByKey(p.key, r.hg, r.ag); outs[p.id] = { won, profit: won ? p.odds - 1 : -1, hg: r.hg, ag: r.ag, at: new Date().toISOString() }; n++; break; } }
+    this._set('atlas_outcomes_v1', outs); return n;
+  }
+  performance(recOnly = true) {
+    const outs = this.outcomes(), all = this.preds().filter(p => p.kind === 'real');
+    const rows = all.filter(p => (!recOnly || p.recommended) && outs[p.id]).map(p => Object.assign({}, p, outs[p.id]));
+    const base = { saved: all.length, settled: rows.length }; if (!rows.length) return base;
+    const wins = rows.filter(r => r.won).length, profit = sum(rows.map(r => r.profit)); let acc = 0;
+    const curve = rows.sort((a, b) => a.createdAt < b.createdAt ? -1 : 1).map(r => acc += r.profit);
+    return Object.assign(base, { wins, losses: rows.length - wins, hit: wins / rows.length, profit, yield: profit / rows.length, brier: sum(rows.map(r => (r.modelProb - (r.won ? 1 : 0)) ** 2)) / rows.length, curve, rows });
+  }
+}
+
+/* ---------- bankroll virtual ---------- */
+function simulateBankroll(bets, o = {}) {
+  const { strategy = 'flat', initial = 1000, flat = 10, pct = .01, kellyMult = .25, maxPct = .05 } = o; let cap = initial; const curve = [cap]; let staked = 0;
+  for (const b of bets) { if (cap <= 0) break;
+    let s = strategy === 'flat' ? flat : strategy === 'percent' ? cap * pct : cap * kelly(b.p, b.odds, kellyMult);
+    s = Math.min(s, cap * maxPct, cap); if (s <= 0) { curve.push(cap); continue; } staked += s; cap += b.won ? s * (b.odds - 1) : -s; curve.push(cap); }
+  return { strategy, initial, final: cap, profit: cap - initial, staked, yield: staked ? (cap - initial) / staked : 0, maxDD: Math.min(...curve) > 0 ? maxDrawdown(curve) : 1, curve };
+}
+
+return { implied, ev, fairOdds, minOdds, overround, removeMargin, kelly, scoreMatrix, marketProbs, MARKET_LABELS, LINES, lbfgs, DixonColes, Elo, Baseline, InsufficientData,
+  outcome, logLoss, brier, ece, clv, maxDrawdown, walkForward, evaluateVsMarket, simulate, wilson, qualityScore, probSd, evaluate, analyzeFixture, rankOpps, narrative, DEFAULT_CFG,
+  QUALITY_DEFAULTS, normName, matchTeam, LEAGUES, ODDS_KEYS, KEY_TO_DIV, FD_NEW, parseCSV, loadFootballData, parseEvents, Store, wonByKey, simulateBankroll, mulberry32 };
+})();
+
+</script>
+<script>
+/* ATLAS AI · Pronósticos. Estudia cada partido (goles, córners, tarjetas) y propone los pronósticos con MÁS PROBABILIDAD de acierto.
+   Cada probabilidad se contrasta con un backtesting: "cuando el modelo dijo ~80%, ¿cuántas veces acertó de verdad?".
+   Funciones puras (sin red): se prueban con datos simulados. */
+const PK = (() => {
+'use strict';
+const A = ATLAS, sum = a => a.reduce((x, y) => x + y, 0), clamp = (x, a, b) => Math.min(b, Math.max(a, x)), lc = x => String(x).replace('.', ',');
+
+/* ---------- matemática ---------- */
+const LGC = [76.18009172947146, -86.50532032941677, 24.01409824083091, -1.231739572450155, 0.1208650973866179e-2, -0.5395239384953e-5];
+function lgamma(x) { let y = x, t = x + 5.5; t -= (x + 0.5) * Math.log(t); let s = 1.000000000190015; for (let j = 0; j < 6; j++) s += LGC[j] / ++y; return -t + Math.log(2.5066282746310005 * s / x); }
+/* distribución del total (córners, tarjetas): Poisson si no hay sobredispersión, binomial negativa si la hay */
+function totalDist(mean, phi, K = 45) {
+  const out = new Float64Array(K + 1);
+  if (phi < 1.03) for (let k = 0; k <= K; k++) out[k] = Math.exp(-mean + k * Math.log(mean) - lgamma(k + 1));
+  else { const r = mean / (phi - 1), p = r / (r + mean); for (let k = 0; k <= K; k++) out[k] = Math.exp(lgamma(k + r) - lgamma(k + 1) - lgamma(r) + r * Math.log(p) + k * Math.log(1 - p)); }
+  const t = sum(Array.from(out)); for (let k = 0; k <= K; k++) out[k] /= t; return out;
+}
+const pOver = (dist, line) => { let s = 0; for (let k = 0; k < dist.length; k++) if (k > line) s += dist[k]; return s; };
+
+/* ---------- modelo de tasas por equipo (Poisson con ataque/defensa/localía y peso temporal) ---------- */
+class RateModel {
+  constructor(o = {}) { this.xi = o.xi ?? 0.0019; this.reg = o.reg ?? 1; this.minMatches = o.minMatches ?? 80; this.fitted = false; }
+  fit(matches, getX, getY, asOfT = null) {
+    const use = matches.filter(m => (asOfT == null || m.t < asOfT) && getX(m) != null && getY(m) != null);
+    if (use.length < this.minMatches) throw new A.InsufficientData(`Se necesitan al menos ${this.minMatches} partidos con esa estadística; hay ${use.length}`);
+    let mx = -Infinity; for (const m of use) if (m.t > mx) mx = m.t; const ref = asOfT ?? (mx + 1);
+    const teams = [...new Set(use.flatMap(m => [m.h, m.a]))].sort(), idx = {}; teams.forEach((t, i) => idx[t] = i); const n = teams.length, N = use.length;
+    const H = Int32Array.from(use, m => idx[m.h]), Aw = Int32Array.from(use, m => idx[m.a]), X = Float64Array.from(use, getX), Y = Float64Array.from(use, getY);
+    const W = Float64Array.from(use, m => Math.exp(-this.xi * (ref - m.t))), CONST = Float64Array.from(use, (m, k) => lgamma(X[k] + 1) + lgamma(Y[k] + 1)), reg = this.reg;
+    const fg = th => {
+      let ma = 0, md = 0; for (let i = 0; i < n; i++) { ma += th[i]; md += th[n + i]; } ma /= n; md /= n;
+      const att = new Float64Array(n), dfn = new Float64Array(n); for (let i = 0; i < n; i++) { att[i] = th[i] - ma; dfn[i] = th[n + i] - md; }
+      const c = th[2 * n], ha = th[2 * n + 1], ga = new Float64Array(n), gd = new Float64Array(n); let gc = 0, gha = 0, f = 0;
+      for (let k = 0; k < N; k++) {
+        const hI = H[k], aI = Aw[k], x = X[k], y = Y[k], w = W[k], l1 = c + ha + att[hI] - dfn[aI], l2 = c + att[aI] - dfn[hI], lam = Math.exp(l1), mu = Math.exp(l2);
+        f -= w * (x * l1 - lam + y * l2 - mu - CONST[k]); const Aa = x - lam, Bb = y - mu;
+        ga[hI] -= w * Aa; ga[aI] -= w * Bb; gd[aI] += w * Aa; gd[hI] += w * Bb; gc -= w * (Aa + Bb); gha -= w * Aa;
+      }
+      let sa = 0, sd = 0; for (let i = 0; i < n; i++) { f += reg * (att[i] * att[i] + dfn[i] * dfn[i]); ga[i] += 2 * reg * att[i]; gd[i] += 2 * reg * dfn[i]; sa += ga[i]; sd += gd[i]; } sa /= n; sd /= n;
+      const g = new Float64Array(2 * n + 2); for (let i = 0; i < n; i++) { g[i] = ga[i] - sa; g[n + i] = gd[i] - sd; } g[2 * n] = gc; g[2 * n + 1] = gha; return [f, g];
+    };
+    const x0 = new Float64Array(2 * n + 2); x0[2 * n] = Math.log(Math.max(0.5, sum(Array.from(X)) / N)); x0[2 * n + 1] = 0.1;
+    const th = A.lbfgs(fg, x0).x; let ma = 0, md = 0; for (let i = 0; i < n; i++) { ma += th[i]; md += th[n + i]; } ma /= n; md /= n;
+    this.teams = idx; this.attack = {}; this.defense = {}; teams.forEach((t, i) => { this.attack[t] = th[i] - ma; this.defense[t] = th[n + i] - md; });
+    this.c = th[2 * n]; this.ha = th[2 * n + 1]; this.nTrain = N; this.effectiveN = sum(Array.from(W)); this.fitted = true;
+    let num = 0, den = 0; for (let k = 0; k < N; k++) { const lam = Math.exp(this.c + this.ha + this.attack[teams[H[k]]] - this.defense[teams[Aw[k]]]), mu = Math.exp(this.c + this.attack[teams[Aw[k]]] - this.defense[teams[H[k]]]), m = lam + mu; num += W[k] * (X[k] + Y[k] - m) ** 2; den += W[k] * m; }
+    this.phi = clamp(num / den, 1, 2.5); return this;
+  }
+  expected(h, a) {
+    if (!(h in this.teams) || !(a in this.teams)) throw new A.InsufficientData('Equipo sin historial: ' + (h in this.teams ? a : h));
+    return [Math.exp(this.c + this.ha + this.attack[h] - this.defense[a]), Math.exp(this.c + this.attack[a] - this.defense[h])];
+  }
+  dist(h, a) { const [l, m] = this.expected(h, a); return totalDist(l + m, this.phi); }
+}
+
+/* ---------- catálogo de pronósticos ---------- */
+const LINES = { goles: [1.5, 2.5, 3.5], corners: [7.5, 8.5, 9.5, 10.5, 11.5], tarjetas: [2.5, 3.5, 4.5, 5.5] };
+const FAMS = ['resultado', 'doble', 'btts', 'goles', 'corners', 'tarjetas'], FAM_NAME = { resultado: 'Resultado (1X2)', doble: 'Doble oportunidad', btts: 'Ambos marcan', goles: 'Goles', corners: 'Córners', tarjetas: 'Tarjetas' };
+const famOf = key => key === 'home' || key === 'draw' || key === 'away' ? 'resultado' : key.startsWith('dc_') ? 'doble' : key.startsWith('btts') ? 'btts' : key.startsWith('g_') ? 'goles' : key.startsWith('c_') ? 'corners' : 'tarjetas';
+function hitFn(key) {
+  const [a, b, c] = key.split('_'), line = parseFloat(c), tot = (x, y) => m => m[x] == null || m[y] == null ? null : (a === 'c' || a === 'y') && b === 'over' ? m[x] + m[y] > line : m[x] + m[y] < line;
+  switch (key) {
+    case 'home': return m => m.hg > m.ag; case 'draw': return m => m.hg === m.ag; case 'away': return m => m.hg < m.ag;
+    case 'dc_1x': return m => m.hg >= m.ag; case 'dc_x2': return m => m.hg <= m.ag; case 'dc_12': return m => m.hg !== m.ag;
+    case 'btts_yes': return m => m.hg > 0 && m.ag > 0; case 'btts_no': return m => !(m.hg > 0 && m.ag > 0);
+  }
+  if (a === 'g') return m => b === 'over' ? m.hg + m.ag > line : m.hg + m.ag < line;
+  if (a === 'c') return tot('hc', 'ac'); return tot('hy', 'ay');
+}
+function label(key, h, a) {
+  const m = { home: `Victoria de ${h}`, draw: 'Empate', away: `Victoria de ${a}`, dc_1x: `${h} o empate`, dc_x2: `${a} o empate`, dc_12: 'Gana alguno (sin empate)', btts_yes: 'Ambos equipos marcan: sí', btts_no: 'Ambos equipos marcan: no' }[key]; if (m) return m;
+  const [k, d, l] = key.split('_'); return `${{ g: 'Goles', c: 'Córners', y: 'Tarjetas' }[k]}: ${d === 'over' ? 'más' : 'menos'} de ${lc(l)}`;
+}
+function catalog(models, h, a) {
+  const out = [], P = models.dc.markets(h, a), add = (key, p) => out.push({ key, fam: famOf(key), p });
+  add('home', P.home); add('draw', P.draw); add('away', P.away); add('dc_1x', P.home + P.draw); add('dc_x2', P.draw + P.away); add('dc_12', P.home + P.away); add('btts_yes', P.btts_yes); add('btts_no', P.btts_no);
+  for (const l of LINES.goles) { add('g_over_' + l, P['over_' + l]); add('g_under_' + l, P['under_' + l]); }
+  for (const [mk, pre, ls] of [['cor', 'c', LINES.corners], ['car', 'y', LINES.tarjetas]]) if (models[mk]) { const d = models[mk].dist(h, a); for (const l of ls) { const o = pOver(d, l); add(`${pre}_over_${l}`, o); add(`${pre}_under_${l}`, 1 - o); } }
+  return out;
+}
+function fitModels(matches, asOfT = null) {
+  const models = { dc: new A.DixonColes().fit(matches, asOfT) };
+  try { models.cor = new RateModel().fit(matches, m => m.hc, m => m.ac, asOfT); } catch (e) { if (!(e instanceof A.InsufficientData)) throw e; }
+  try { models.car = new RateModel().fit(matches, m => m.hy, m => m.ay, asOfT); } catch (e) { if (!(e instanceof A.InsufficientData)) throw e; }
+  return models;
+}
+
+/* ---------- fiabilidad: cuando el modelo dijo X%, ¿acertó X%? (backtesting sin fuga de información) ---------- */
+const NB = 20, emptyRel = () => Object.fromEntries(FAMS.map(f => [f, { n: new Array(NB).fill(0), h: new Array(NB).fill(0), ps: new Array(NB).fill(0) }]));
+function addRel(rel, fam, p, hit) { const b = Math.min(NB - 1, Math.floor(p * NB)), r = rel[fam]; r.n[b]++; r.h[b] += hit; r.ps[b] += p; }
+function mergeRel(a, b) { const o = emptyRel(); for (const f of FAMS) for (let i = 0; i < NB; i++) for (const k of ['n', 'h', 'ps']) o[f][k][i] = (a && a[f] ? a[f][k][i] : 0) + (b && b[f] ? b[f][k][i] : 0); return o; }
+function lookupRel(rel, fam, p, minN = 40) {
+  if (!rel || !rel[fam]) return null; const r = rel[fam]; let lo = Math.min(NB - 1, Math.floor(p * NB)), hi = lo, n = r.n[lo], h = r.h[lo], ps = r.ps[lo];
+  while (n < minN && hi - lo < 4 && (lo > 0 || hi < NB - 1)) { if (lo > 0) { lo--; n += r.n[lo]; h += r.h[lo]; ps += r.ps[lo]; } if (n < minN && hi < NB - 1) { hi++; n += r.n[hi]; h += r.h[hi]; ps += r.ps[hi]; } }
+  return n < 30 ? null : { rate: h / n, n, pmean: ps / n };
+}
+async function backtest(matches, o = {}, onProgress = () => {}) {
+  const minTrain = o.minTrain ?? 300, step = o.stepDays ?? 45, ms = [...matches].sort((a, b) => a.t - b.t);
+  if (ms.length <= minTrain) throw new A.InsufficientData('Pocos partidos para validar el modelo (se necesitan más de ' + minTrain + ')');
+  const rel = emptyRel(), start = ms[minTrain].t, end = ms[ms.length - 1].t, total = Math.ceil((end - start + 1) / step); let done = 0, n = 0;
+  for (let d = start; d <= end; d += step) {
+    const block = ms.filter(m => m.t >= d && m.t < d + step), train = ms.filter(m => m.t < d);
+    if (train.some(m => m.t >= d)) throw new Error('Fuga de información detectada');
+    if (block.length) { let models = null; try { models = fitModels(train, d); } catch (e) { if (!(e instanceof A.InsufficientData)) throw e; }
+      if (models) for (const m of block) { let cat; try { cat = catalog(models, m.h, m.a); } catch (e) { if (e instanceof A.InsufficientData) continue; throw e; }
+        n++; for (const s of cat) { const hit = hitFn(s.key)(m); if (hit != null) addRel(rel, s.fam, s.p, hit ? 1 : 0); } } }
+    done++; onProgress(done / total); await new Promise(r => setTimeout(r, 0));
+  }
+  return { rel, matches: n };
+}
+
+/* ---------- rachas y perfil de equipos ---------- */
+const result_ = new Set(['resultado', 'doble']);
+function streak(history, team, key, venue, last = 10) {
+  const f = hitFn(key), rows = history.filter(m => (venue === 'any' ? (m.h === team || m.a === team) : venue === 'home' ? m.h === team : m.a === team)).sort((a, b) => b.t - a.t);
+  let k = 0, n = 0; for (const m of rows) { if (n >= last) break; const x = f(m); if (x == null) continue; n++; if (x) k++; } return { k, n };
+}
+function profile(history, team) {
+  const rows = history.filter(m => m.h === team || m.a === team).sort((a, b) => b.t - a.t).slice(0, 10), avg = (f) => { const v = rows.map(f).filter(x => x != null); return v.length ? sum(v) / v.length : null; };
+  return { n: rows.length, goals: avg(m => m.hg + m.ag), scored: avg(m => m.h === team ? m.hg : m.ag), conceded: avg(m => m.h === team ? m.ag : m.hg),
+    corners: avg(m => m.hc == null ? null : m.hc + m.ac), cornersFor: avg(m => m.hc == null ? null : (m.h === team ? m.hc : m.ac)), cards: avg(m => m.hy == null ? null : m.hy + m.ay), cardsFor: avg(m => m.hy == null ? null : (m.h === team ? m.hy : m.ay)),
+    btts: avg(m => m.hg > 0 && m.ag > 0 ? 1 : 0) };
+}
+
+/* ---------- análisis de un partido ---------- */
+const DEFAULT_CFG = { minP: 0.70, minGames: 10, topPerMatch: 3, relMinN: 40 };
+function analyzeMatch(h, a, div, models, history, rel, cfgIn) {
+  const cfg = Object.assign({}, DEFAULT_CFG, cfgIn), games = t => history.filter(m => m.h === t || m.a === t).length;
+  const eh = games(h), ea = games(a), cat = catalog(models, h, a), picks = [];
+  for (const s of cat) {
+    const lk = lookupRel(rel, s.fam, s.p, cfg.relMinN), why = [];
+    let rate = null, n = 0, se = 0, pCons = null; if (lk) { rate = lk.rate; n = lk.n; se = Math.sqrt(rate * (1 - rate) / n); pCons = Math.min(s.p, rate - se); }
+    if (!lk) why.push('sin validación histórica suficiente para esta probabilidad');
+    if (pCons != null && pCons < cfg.minP) why.push(`probabilidad prudente ${(pCons * 100).toFixed(0)}% inferior al mínimo ${(cfg.minP * 100).toFixed(0)}%`);
+    if (Math.min(eh, ea) < cfg.minGames) why.push(`poco historial (${Math.min(eh, ea)} partidos)`);
+    const venueH = result_.has(s.fam) ? 'home' : 'any', venueA = result_.has(s.fam) ? 'away' : 'any';
+    picks.push({ id: `${div}|${h}|${a}|${s.key}`, div, home: h, away: a, key: s.key, fam: s.fam, label: label(s.key, h, a), p: s.p, relRate: rate, relN: n, pCons, minOdds: pCons ? 1 / pCons : 1 / s.p,
+      streakH: streak(history, h, s.key, venueH), streakA: streak(history, a, s.key, venueA), recommended: !why.length, why });
+  }
+  picks.sort((x, y) => (y.recommended - x.recommended) || ((y.pCons ?? 0) - (x.pCons ?? 0)));
+  const exp = { goals: models.dc.expectedGoals(h, a), corners: models.cor ? models.cor.expected(h, a) : null, cards: models.car ? models.car.expected(h, a) : null };
+  return { home: h, away: a, div, picks, exp, profileH: profile(history, h), profileA: profile(history, a), dist: { corners: models.cor ? Array.from(models.cor.dist(h, a)).slice(0, 22) : null, cards: models.car ? Array.from(models.car.dist(h, a)).slice(0, 14) : null } };
+}
+function topPicks(an, cfgIn) {
+  const cfg = Object.assign({}, DEFAULT_CFG, cfgIn), out = [];
+  for (const m of an) { let c = 0; for (const p of m.picks) if (p.recommended) { if (c++ >= cfg.topPerMatch) break; out.push(Object.assign({ matchRef: m }, p)); } }
+  return out.sort((x, y) => y.pCons - x.pCons);
+}
+
+/* ---------- explicación basada SOLO en números ---------- */
+function explain(p, m, relAll) {
+  const pc = x => (x * 100).toFixed(0) + '%', f1 = x => x == null ? 'n/d' : x.toFixed(1).replace('.', ','), L = [], isC = p.fam === 'corners', isY = p.fam === 'tarjetas', isG = p.fam === 'goles' || p.fam === 'btts';
+  L.push(`El modelo estima un ${pc(p.p)} de probabilidad para «${p.label}».`);
+  if (p.relRate != null) L.push(`Lo contrastamos con el pasado: en ${p.relN} pronósticos de ${FAM_NAME[p.fam].toLowerCase()} en los que el modelo dijo en torno a ${pc(p.p)}, se acertó el ${pc(p.relRate)}. Por prudencia usamos ${pc(p.pCons)} (restando el margen de error de esa comprobación).`);
+  if (isC && m.exp.corners) L.push(`Se esperan unos ${f1(m.exp.corners[0] + m.exp.corners[1])} córners en total (${f1(m.exp.corners[0])} de ${m.home} y ${f1(m.exp.corners[1])} de ${m.away}). En sus últimos 10 partidos, ${m.home} promedia ${f1(m.profileH.corners)} córners por partido y ${m.away} ${f1(m.profileA.corners)}.`);
+  if (isY && m.exp.cards) L.push(`Se esperan unas ${f1(m.exp.cards[0] + m.exp.cards[1])} tarjetas amarillas en total. En sus últimos 10 partidos, ${m.home} promedia ${f1(m.profileH.cards)} por partido y ${m.away} ${f1(m.profileA.cards)}.`);
+  if (isG) L.push(`Se esperan ${f1(m.exp.goals[0])} goles de ${m.home} y ${f1(m.exp.goals[1])} de ${m.away}. Promedio de goles totales en sus últimos 10: ${f1(m.profileH.goals)} y ${f1(m.profileA.goals)}.`);
+  if (p.streakH.n) L.push(`Racha: este mismo pronóstico se cumplió en ${p.streakH.k} de los últimos ${p.streakH.n} partidos de ${m.home}${result_.has(p.fam) ? ' como local' : ''} y en ${p.streakA.k} de los últimos ${p.streakA.n} de ${m.away}${result_.has(p.fam) ? ' como visitante' : ''}.`);
+  L.push(`Cuota mínima para que merezca la pena: ${(p.minOdds).toFixed(2).replace('.', ',')}. Si tu casa paga menos, a largo plazo perderías dinero aunque aciertes mucho.`);
+  L.push('Qué no sabe el modelo: alineaciones, lesiones, sanciones, árbitro, clima ni motivación. Revísalos antes de decidir.');
+  return L;
+}
+
+/* ---------- seguimiento de pronósticos (solo se añade; se liquida solo con los resultados) ---------- */
+class Tracker {
+  constructor(storage, prefix = 'atlas_pk') { this.s = storage; this.kp = prefix + '_preds'; this.ko = prefix + '_outcomes'; }
+  _get(k, d) { try { return JSON.parse(this.s.getItem(k)) ?? d; } catch (e) { return d; } }
+  preds() { return this._get(this.kp, []); } outcomes() { return this._get(this.ko, {}); }
+  add(p) { const all = this.preds(), id = `${p.runDate}|${p.id}`; if (all.some(x => x.id === id)) return false; all.push({ id, createdAt: new Date().toISOString(), runDate: p.runDate, div: p.div, home: p.home, away: p.away, key: p.key, fam: p.fam, label: p.label, p: p.p, pCons: p.pCons, matchT: p.matchT, kickoff: p.kickoff }); this.s.setItem(this.kp, JSON.stringify(all)); return true; }
+  settle(results) {
+    const outs = this.outcomes(); let n = 0;
+    for (const p of this.preds()) { if (outs[p.id]) continue; for (const r of results) if (r.h === p.home && r.a === p.away && Math.abs(r.t - p.matchT) <= 1) { const x = hitFn(p.key)(r); if (x == null) break; outs[p.id] = { hit: x, hg: r.hg, ag: r.ag, hc: r.hc, ac: r.ac, hy: r.hy, ay: r.ay, at: new Date().toISOString() }; n++; break; } }
+    this.s.setItem(this.ko, JSON.stringify(outs)); return n;
+  }
+  performance() {
+    const outs = this.outcomes(), all = this.preds(), rows = all.filter(p => outs[p.id]).map(p => Object.assign({}, p, outs[p.id])); if (!rows.length) return { saved: all.length, settled: 0, byFam: {}, rows: [] };
+    const hits = rows.filter(r => r.hit).length, byFam = {}; for (const r of rows) { const b = byFam[r.fam] = byFam[r.fam] || { n: 0, hits: 0, ps: 0 }; b.n++; b.hits += r.hit ? 1 : 0; b.ps += r.pCons ?? r.p; }
+    return { saved: all.length, settled: rows.length, hits, hitRate: hits / rows.length, expected: sum(rows.map(r => r.pCons ?? r.p)) / rows.length, byFam, rows };
+  }
+}
+
+/* ---------- ficheros de football-data.co.uk ---------- */
+function ukToUtc(y, mo, d, hh, mm) { const guess = Date.UTC(y, mo - 1, d, hh, mm), f = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', hour12: false, year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' }), p = Object.fromEntries(f.formatToParts(new Date(guess)).map(x => [x.type, x.value])); return guess - (Date.UTC(+p.year, +p.month - 1, +p.day, +p.hour % 24, +p.minute) - guess); }
+function parseFixtureList(text) {
+  const rows = A.parseCSV(text); if (!rows.length || !('HomeTeam' in rows[0]) || !('AwayTeam' in rows[0])) throw new Error('faltan las columnas HomeTeam / AwayTeam'); const out = [];
+  for (const r of rows) { const m = /^(\d{1,2})\/(\d{1,2})\/(\d{2,4})$/.exec(r.Date || ''), tm = /^(\d{1,2}):(\d{2})$/.exec(r.Time || '00:00'); if (!m || !r.HomeTeam || !r.AwayTeam || (r.FTHG ?? '') !== '') continue; let y = +m[3]; if (y < 100) y += 2000;
+    out.push({ div: r.Div || 'XX', home: r.HomeTeam, away: r.AwayTeam, kickoff: ukToUtc(y, +m[2], +m[1], tm ? +tm[1] : 0, tm ? +tm[2] : 0) }); }
+  return out;
+}
+const isResultsFile = text => /(^|,)FTHG(,|$)/.test(text.slice(0, text.indexOf('\n') + 1));
+function seasonCodes(nowMs, n = 3) { const d = new Date(nowMs), start = d.getUTCMonth() >= 7 ? d.getUTCFullYear() : d.getUTCFullYear() - 1, yy = x => String(x % 100).padStart(2, '0'); return Array.from({ length: n }, (_, i) => yy(start - i) + yy(start - i + 1)); }
+const seasonUrl = (season, div) => `https://www.football-data.co.uk/mmz4281/${season}/${div}.csv`;
+const MAIN_DIVS = ['E0', 'E1', 'E2', 'E3', 'EC', 'SC0', 'SC1', 'SC2', 'SC3', 'D1', 'D2', 'I1', 'I2', 'SP1', 'SP2', 'F1', 'F2', 'N1', 'B1', 'P1', 'T1', 'G1'];
+
+return { RateModel, totalDist, pOver, lgamma, catalog, fitModels, backtest, emptyRel, mergeRel, addRel, lookupRel, streak, profile, analyzeMatch, topPicks, explain, Tracker, hitFn, label, famOf, FAMS, FAM_NAME, LINES, DEFAULT_CFG, parseFixtureList, isResultsFile, seasonCodes, seasonUrl, ukToUtc, MAIN_DIVS };
+})();
+
+</script>
+<script>
+window.ATLAS_PK={"R":{"generatedAt":1796071313820,"runDate":"2026-11-30","analyses":[],"rel":{"resultado":{"n":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"h":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"ps":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]},"doble":{"n":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"h":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"ps":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]},"btts":{"n":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"h":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"ps":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]},"goles":{"n":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"h":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"ps":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]},"corners":{"n":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"h":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"ps":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]},"tarjetas":{"n":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"h":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"ps":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]}},"errors":[],"leagues":[],"perf":{"saved":0,"settled":0,"byFam":{}},"preds":[]}};
+</script>
+<script>
+(() => {
+'use strict';
+const A = ATLAS, P = PK, EMB = window.ATLAS_PK || null;
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const nf = (x, d = 1) => x == null ? 'n/d' : Number(x).toFixed(d).replace('.', ','), pct = (x, d = 0) => nf(x * 100, d) + '%', num = s => parseFloat(String(s).replace(',', '.'));
+const tip = (l, t) => `<span class="tip" tabindex="0" data-tip="${esc(t)}">${l}</span>`;
+const DISCLAIMER = 'Herramienta de análisis estadístico para uso personal. Un pronóstico con alta probabilidad NO garantiza beneficio: las casas cobran un margen y las cuotas de los pronósticos más probables son bajas. Se puede perder dinero. Juega solo con lo que puedas permitirte perder; si sientes que pierdes el control, busca ayuda profesional (en España: jugarbien.es, 900 200 225). Solo para mayores de 18 años. ATLAS AI no apuesta por ti.';
+const TIPS = { p: 'Probabilidad que calcula el modelo estadístico de que se cumpla el pronóstico.', rel: 'Fiabilidad histórica: en el backtesting, cuando el modelo dijo una probabilidad parecida, ¿cuántas veces se acertó de verdad? Entre paréntesis, cuántos casos.', pc: 'Probabilidad prudente: la menor entre la del modelo y la acertada en el pasado, restando el margen de error. Es la que se usa para ordenar.', streak: 'Rachas: veces que este mismo pronóstico se cumplió en los últimos 10 partidos de cada equipo.', odds: 'Cuota mínima para que, con esa probabilidad prudente, no pierdas dinero a largo plazo (1 / probabilidad). Si tu casa paga menos, no compensa.' };
+const mem = {}, LS = (() => { try { localStorage.setItem('__t', '1'); localStorage.removeItem('__t'); return localStorage; } catch (e) { return { getItem: k => mem[k] ?? null, setItem: (k, v) => { mem[k] = v; }, removeItem: k => { delete mem[k]; } }; } })();
+const jget = (k, d) => { try { return JSON.parse(LS.getItem(k)) ?? d; } catch (e) { return d; } };
+const tracker = new P.Tracker(LS);
+const DEF = { minP: .70, topPerMatch: 3, horizonH: 48, minGames: 10, fams: { resultado: true, doble: true, btts: true, goles: true, corners: true, tarjetas: true } };
+const S = { tab: 'hoy', st: Object.assign({}, DEF, jget('atlas_pk_settings', {})), hist: {}, fixtures: jget('atlas_pk_fixtures', []), bt: jget('atlas_pk_bt', {}), R: EMB ? EMB.R : null, busy: false, err: null, manual: false, f: { div: '', fam: '', minP: '' }, loadedAt: jget('atlas_pk_loadedat', null) };
+S.st.fams = Object.assign({}, DEF.fams, S.st.fams);
+const toast = (m, ms = 4500) => { const t = document.createElement('div'); t.className = 'toast'; t.textContent = m; document.body.appendChild(t); setTimeout(() => t.remove(), ms); };
+const persist = (k, v) => { try { LS.setItem(k, JSON.stringify(v)); return true; } catch (e) { toast('El navegador no deja guardar más datos (' + k + '). Quita ligas en Datos.'); return false; } };
+const lname = d => A.LEAGUES[d] || d, dayKey = ms => new Date(ms).toLocaleDateString('sv'), hhmm = ms => new Date(ms).toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit' });
+const ago = ms => { const m = Math.max(0, Math.round((Date.now() - ms) / 60000)); return m < 60 ? `${m} min` : m < 2880 ? `${Math.round(m / 60)} h` : `${Math.round(m / 1440)} días`; };
+const dayLabel = k => k === dayKey(Date.now()) ? 'Hoy' : k === dayKey(Date.now() + 864e5) ? 'Mañana' : new Date(k + 'T12:00').toLocaleDateString('es-ES', { weekday: 'long', day: 'numeric', month: 'long' });
+const bar = (v, c = '') => `<span class="bar ${c}" style="width:${Math.round(v * 70)}px"></span>${pct(v)}`;
+
+/* ---------- historial local (compacto) ---------- */
+function saveHist() { const o = {}; for (const [d, ms] of Object.entries(S.hist)) { const T = [...new Set(ms.flatMap(m => [m.h, m.a]))], ix = Object.fromEntries(T.map((x, i) => [x, i])); o[d] = { T, m: ms.map(m => [m.t, ix[m.h], ix[m.a], m.hg, m.ag, m.hc, m.ac, m.hy, m.ay]) }; } return persist('atlas_pk_hist', o); }
+function loadHist() { const o = jget('atlas_pk_hist', {}); for (const [d, L] of Object.entries(o)) S.hist[d] = L.m.map(([t, h, a, hg, ag, hc, ac, hy, ay]) => ({ t, d: new Date(t * 864e5).toISOString().slice(0, 10), h: L.T[h], a: L.T[a], hg, ag, hc, ac, hy, ay })); }
+function mergeResults(text) {
+  let add = 0, divs = new Set(); const parsed = A.loadFootballData(text);
+  for (const [div, L] of Object.entries(parsed)) { const cur = S.hist[div] = S.hist[div] || [], have = new Set(cur.map(m => `${m.t}|${m.h}|${m.a}`)); for (const m of L.matches) { const k = `${m.t}|${m.h}|${m.a}`; if (!have.has(k)) { cur.push(m); have.add(k); add++; } } cur.sort((x, y) => x.t - y.t); divs.add(div); }
+  return { add, divs: [...divs] };
+}
+function settleAll() { const res = []; for (const ms of Object.values(S.hist)) for (const m of ms) res.push(m); return tracker.settle(res); }
+const seasonWindow = code => { const y = 2000 + +code.slice(0, 2); return [Date.UTC(y, 6, 1) / 864e5, Date.UTC(y + 1, 6, 31) / 864e5]; };
+const seasonLoaded = (div, code) => { const [a, b] = seasonWindow(code); return (S.hist[div] || []).filter(m => m.t >= a && m.t <= b).length >= 60; };
+const upcoming = () => { const now = Date.now(); return S.fixtures.filter(f => f.kickoff > now && f.kickoff <= now + S.st.horizonH * 36e5); };
+const needs = () => { const seasons = P.seasonCodes(Date.now(), 3), out = []; for (const div of [...new Set(upcoming().map(f => f.div))]) { const miss = seasons.filter(s => !seasonLoaded(div, s)); if (miss.length) out.push({ div, miss }); } return out; };
+
+/* ---------- cálculo ---------- */
+const setProg = t => { const e = $('#prog'); if (e) e.textContent = t; };
+async function compute() {
+  if (S.busy) return; S.busy = true; S.err = null; draw();
+  try {
+    const fx = upcoming(), divs = [...new Set(fx.map(f => f.div))], analyses = [], models = {}, lg = [];
+    for (const div of divs) {
+      const hist = S.hist[div] || []; if (hist.length < 150) continue;
+      let bt = S.bt[div]; if ((!bt || bt.n !== hist.length) && hist.length >= 350) { setProg(`Validando el modelo de ${lname(div)}...`); const r = await P.backtest(hist, { minTrain: 300, stepDays: 45 }, p => setProg(`Validando el modelo de ${lname(div)}... ${Math.round(p * 100)}%`)); S.bt[div] = bt = { n: hist.length, rel: r.rel, matches: r.matches, at: Date.now() }; persist('atlas_pk_bt', S.bt); }
+      try { models[div] = P.fitModels(hist); } catch (e) { if (!(e instanceof A.InsufficientData)) throw e; }
+    }
+    let rel = P.emptyRel(); Object.values(S.bt).forEach(b => { rel = P.mergeRel(rel, b.rel); });
+    for (const f of fx) {
+      const base = { div: f.div, league: lname(f.div), kickoff: f.kickoff, home: f.home, away: f.away }, hist = S.hist[f.div] || [], m = models[f.div];
+      if (!m) { analyses.push(Object.assign(base, { status: 'faltan_datos', reason: `faltan resultados de ${lname(f.div)} (carga sus temporadas en Datos)` })); continue; }
+      const known = Object.keys(m.dc.teams); const h = A.matchTeam(f.home, known), a = A.matchTeam(f.away, known);
+      if (!h || !a) { analyses.push(Object.assign(base, { status: 'faltan_datos', reason: `equipo sin historial (${!h ? f.home : f.away})` })); continue; }
+      try { analyses.push(Object.assign(base, { status: 'ok', analysis: P.analyzeMatch(h, a, f.div, m, hist, rel, { minP: S.st.minP, topPerMatch: S.st.topPerMatch, minGames: S.st.minGames }) })); } catch (e) { analyses.push(Object.assign(base, { status: 'faltan_datos', reason: e.message })); }
+    }
+    const ok = analyses.filter(x => x.status === 'ok'), top = P.topPicks(ok.map(x => x.analysis), S.st), runDate = new Date().toLocaleDateString('sv');
+    for (const p of top) { const fxm = ok.find(x => x.analysis === p.matchRef); tracker.add({ runDate, id: p.id, div: p.div, home: p.home, away: p.away, key: p.key, fam: p.fam, label: p.label, p: p.p, pCons: p.pCons, matchT: Math.floor(fxm.kickoff / 864e5), kickoff: fxm.kickoff }); }
+    settleAll();
+    S.R = { generatedAt: Date.now(), analyses, rel, leagues: Object.entries(S.bt).map(([d, b]) => ({ div: d, name: lname(d), matches: (S.hist[d] || []).length, bt: b.matches })) };
+  } catch (e) { S.err = e.message; console.error(e); }
+  S.busy = false; draw();
+}
+
+/* ---------- carga de datos ---------- */
+async function handleFiles(files) {
+  let log = [], newF = 0;
+  for (const f of files) {
+    try { const text = await f.text();
+      if (P.isResultsFile(text)) { const r = mergeResults(text); log.push(`${f.name}: ${r.add} partidos nuevos (${r.divs.join(', ') || 'ninguna liga reconocida'})`); }
+      else { const fl = P.parseFixtureList(text), divs = new Set(fl.map(x => x.div)), keep = S.fixtures.filter(x => !divs.has(x.div)); S.fixtures = keep.concat(fl); newF += fl.length; log.push(`${f.name}: calendario con ${fl.length} partidos`); }
+    } catch (e) { log.push(`${f.name}: no se pudo leer (${e.message})`); }
+  }
+  saveHist(); persist('atlas_pk_fixtures', S.fixtures); S.loadedAt = Date.now(); persist('atlas_pk_loadedat', S.loadedAt); toast(log.join(' · '), 7000); S.err = null; await compute();
+}
+async function autoLoad() {
+  if (S.busy) return; S.busy = true; S.err = null; S.manual = false; draw();
+  const get = async url => { const r = await fetch(url); if (!r.ok) throw new Error('HTTP ' + r.status); return r.text(); };
+  try {
+    setProg('Descargando calendario...'); const fl = P.parseFixtureList(await get('https://www.football-data.co.uk/fixtures.csv')); S.fixtures = fl; persist('atlas_pk_fixtures', fl);
+    const todo = needs(); let i = 0, tot = todo.reduce((s, n) => s + n.miss.length, 0);
+    for (const n of todo) for (const s of n.miss) { setProg(`Descargando ${lname(n.div)} ${s} (${++i}/${tot})...`); try { mergeResults(await get(P.seasonUrl(s, n.div))); } catch (e) { /* temporada sin fichero: se sigue */ } }
+    saveHist(); S.loadedAt = Date.now(); persist('atlas_pk_loadedat', S.loadedAt);
+  } catch (e) { S.manual = true; S.busy = false; draw(); return toast('El navegador no deja descargar los datos solo. Usa los enlaces de abajo y arrastra los archivos (se hace una vez).', 7000); }
+  S.busy = false; await compute();
+}
+
+/* ---------- vistas ---------- */
+const TABS = [['hoy', 'Hoy'], ['partidos', 'Todos los partidos'], ['datos', 'Datos'], ['fiabilidad', 'Fiabilidad'], ['seguimiento', 'Mis pronósticos'], ['ajustes', 'Ajustes'], ['ayuda', 'Ayuda']];
+function chrome() {
+  $('#nav').innerHTML = TABS.map(([k, l]) => `<button data-tab="${k}" class="${S.tab === k ? 'on' : ''}">${l}</button>`).join('');
+  const nM = Object.values(S.hist).reduce((s, x) => s + x.length, 0), g = S.R ? S.R.generatedAt : null;
+  $('#chips').innerHTML = `<span class="chip ${nM || EMB ? 'ok' : 'bad'}">Datos: <b>${EMB ? 'automáticos' : nM ? nM + ' partidos' : 'sin cargar'}</b></span><span class="chip ${g && Date.now() - g < 36e5 * 30 ? 'ok' : 'bad'}">Análisis: <b>${g ? 'hace ' + ago(g) : 'pendiente'}</b></span>`;
+}
+const tick = () => { $('#clock').textContent = new Date().toLocaleString('es-ES', { weekday: 'short', day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' }); };
+function draw() { chrome(); ({ hoy: vHoy, partidos: vPartidos, datos: vDatos, fiabilidad: vFiab, seguimiento: vSeg, ajustes: vAjustes, ayuda: vAyuda })[S.tab](); }
+function show(t) { S.tab = t; draw(); window.scrollTo(0, 0); }
+const errBox = () => S.err ? `<div class="note bad"><b>Ha ocurrido un error.</b> ${esc(S.err)}</div>` : '';
+const progBox = () => S.busy ? `<div class="note"><b>Trabajando...</b> <span id="prog"></span><div class="progress" style="margin-top:8px"><div style="width:100%;animation:none"></div></div></div>` : '';
+
+function pickRow(p, fx, label) {
+  const lk = p.relRate != null ? `${pct(p.relRate)} <span class="muted">(${p.relN})</span>` : '<span class="muted">sin datos</span>';
+  return `<tr class="click" data-why="${esc(p.id)}"><td><b>${label}</b></td><td>${esc(fx.home)} - ${esc(fx.away)}</td><td class="muted">${esc(fx.league)}</td><td><b>${esc(p.label)}</b></td><td>${pct(p.p)}</td><td>${lk}</td><td><b>${pct(p.pCons)}</b></td><td class="muted">${p.streakH.k}/${p.streakH.n} · ${p.streakA.k}/${p.streakA.n}</td><td>${nf(p.minOdds, 2)}</td><td><span class="info">Ver por qué</span></td></tr>`;
+}
+const pickHead = `<tr><th>Hora</th><th>Partido</th><th>Liga</th><th>Pronóstico</th><th>${tip('Prob. modelo', TIPS.p)}</th><th>${tip('Fiabilidad histórica', TIPS.rel)}</th><th>${tip('Prob. prudente', TIPS.pc)}</th><th>${tip('Rachas', TIPS.streak)}</th><th>${tip('Cuota mín.', TIPS.odds)}</th><th></th></tr>`;
+function topList() {
+  if (!S.R) return []; const f = S.f, ok = S.R.analyses.filter(x => x.status === 'ok');
+  return P.topPicks(ok.map(x => x.analysis), S.st).filter(p => S.st.fams[p.fam] && (!f.div || p.div === f.div) && (!f.fam || p.fam === f.fam) && (f.minP === '' || p.pCons >= num(f.minP) / 100)).map(p => ({ p, fx: ok.find(x => x.analysis === p.matchRef) }));
+}
+function onboarding() {
+  return `<div class="card"><h3>Para empezar (una sola vez)</h3><p style="margin:0 0 10px">ATLAS AI necesita dos cosas, gratis y sin claves: el <b>calendario</b> de partidos y los <b>resultados históricos</b> de cada liga (con córners y tarjetas) de football-data.co.uk.</p><div class="row"><button class="btn" id="b_auto">Cargar todo automáticamente</button><span class="muted">Si el navegador no lo permite, te guío paso a paso en la pestaña <a href="#" data-tab="datos">Datos</a>.</span></div></div>`;
+}
+function vHoy() {
+  const f = S.f; let h = `<h1>Pronósticos con más probabilidad de acierto</h1><p class="sub">${esc(new Date().toLocaleDateString('es-ES', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }))} · el modelo estudia cada partido (goles, córners, tarjetas...) y propone lo que más probablemente se cumplirá. Pulsa uno para ver por qué.</p>`;
+  h += errBox() + progBox();
+  if (!S.R && !S.busy) { h += Object.keys(S.hist).length || S.fixtures.length ? `<div class="card"><div class="row" style="margin:0"><div style="flex:1">Hay datos cargados pero aún no se ha analizado.</div><button class="btn" id="b_comp">Analizar ahora</button></div></div>` : onboarding(); }
+  else if (S.R) {
+    const ok = S.R.analyses.filter(x => x.status === 'ok'), list = topList(), today = dayKey(Date.now()), tl = list.filter(x => dayKey(x.fx.kickoff) === today), later = list.filter(x => dayKey(x.fx.kickoff) !== today), fal = S.R.analyses.filter(x => x.status !== 'ok');
+    const lgs = [...new Set(ok.map(x => x.div))], avg = list.length ? list.reduce((s, x) => s + x.p.pCons, 0) / list.length : null;
+    h += `<div class="grid g5"><div class="card kpi"><span>Partidos analizados</span><b>${ok.length}</b></div><div class="card kpi"><span>Ligas</span><b>${lgs.length}</b></div><div class="card kpi"><span>Pronósticos recomendados</span><b class="${list.length ? 'pos' : ''}">${list.length}</b></div><div class="card kpi"><span>${tip('Prob. prudente media', TIPS.pc)}</span><b>${avg != null ? pct(avg) : 'n/d'}</b></div><div class="card kpi"><span>Hoy</span><b>${tl.length}</b></div></div>`;
+    h += `<div class="row"><div><label>Liga</label><select id="f_div"><option value="">Todas</option>${lgs.map(d => `<option value="${d}" ${f.div === d ? 'selected' : ''}>${esc(lname(d))}</option>`).join('')}</select></div><div><label>Tipo</label><select id="f_fam"><option value="">Todos</option>${P.FAMS.map(x => `<option value="${x}" ${f.fam === x ? 'selected' : ''}>${esc(P.FAM_NAME[x])}</option>`).join('')}</select></div><div><label>Prob. prudente mín. %</label><input id="f_minp" style="width:90px" value="${esc(f.minP)}" placeholder="${pct(S.st.minP)}"></div></div>`;
+    h += `<h2>Hoy</h2>` + (tl.length ? `<div class="wrap"><table>${pickHead}${tl.map(x => pickRow(x.p, x.fx, hhmm(x.fx.kickoff))).join('')}</table></div>` : `<div class="note ${ok.length ? 'good' : 'warn'}">${ok.length ? '<b>Hoy ningún pronóstico alcanza la probabilidad mínima.</b> Es un resultado válido: no se recomienda por obligación. Baja el umbral en Ajustes si quieres ver más.' : '<b>No hay partidos analizados para hoy.</b> Mira la pestaña Datos: puede faltar el calendario o algún historial.'}</div>`);
+    if (later.length) h += `<h2>Próximos partidos</h2><div class="wrap"><table>${pickHead}${later.slice(0, 150).map(x => pickRow(x.p, x.fx, `${dayLabel(dayKey(x.fx.kickoff))} ${hhmm(x.fx.kickoff)}`)).join('')}</table></div>`;
+    if (fal.length) h += `<div class="note warn"><b>${fal.length} partidos sin analizar:</b> ${fal.slice(0, 6).map(x => esc(x.home + ' - ' + x.away + ' (' + x.reason + ')')).join('; ')}${fal.length > 6 ? '...' : ''}. <a href="#" data-tab="datos">Ver Datos</a>.</div>`;
+  }
+  h += `<div class="note warn" style="margin-top:22px">${esc(DISCLAIMER)}</div>`; $('#main').innerHTML = h;
+  $('#b_auto')?.addEventListener('click', autoLoad); $('#b_comp')?.addEventListener('click', compute);
+  const bind = (id, k, ev = 'input') => { const e = $('#' + id); if (!e) return; e.addEventListener(ev, () => { f[k] = e.value; vHoy(); const n = $('#' + id); if (n.type === 'text') { n.focus(); n.setSelectionRange(n.value.length, n.value.length); } }); };
+  bind('f_div', 'div', 'change'); bind('f_fam', 'fam', 'change'); bind('f_minp', 'minP');
+}
+
+/* ---------- por qué ---------- */
+function whyHTML(p, fx) {
+  const m = fx.analysis, ph = m.profileH, pa = m.profileA, row = (n, a, b) => `<tr><td>${n}</td><td>${a}</td><td>${b}</td></tr>`;
+  let h = `<h1>${esc(fx.home)} - ${esc(fx.away)}</h1><p class="sub">${esc(fx.league)} · ${new Date(fx.kickoff).toLocaleString('es-ES', { dateStyle: 'full', timeStyle: 'short' })}</p>`;
+  h += `<div class="card" style="border-left:3px solid var(--pos)"><h3>${esc(p.label)} · probabilidad prudente ${pct(p.pCons)}</h3>${P.explain(p, m).map(l => `<p style="margin:0 0 8px">${esc(l)}</p>`).join('')}</div>`;
+  h += `<div class="grid g5" style="margin-top:12px"><div class="card kpi"><span>${tip('Prob. modelo', TIPS.p)}</span><b>${pct(p.p)}</b></div><div class="card kpi"><span>${tip('Fiabilidad histórica', TIPS.rel)}</span><b>${p.relRate != null ? pct(p.relRate) : 'n/d'}</b><span class="muted">${p.relN} casos</span></div><div class="card kpi"><span>${tip('Prob. prudente', TIPS.pc)}</span><b class="pos">${pct(p.pCons)}</b></div><div class="card kpi"><span>${tip('Cuota mínima', TIPS.odds)}</span><b>${nf(p.minOdds, 2)}</b></div><div class="card kpi"><span>${tip('Rachas', TIPS.streak)}</span><b>${p.streakH.k}/${p.streakH.n} · ${p.streakA.k}/${p.streakA.n}</b></div></div>`;
+  h += `<h2>Cómo vienen los dos equipos (últimos 10 partidos)</h2><div class="wrap"><table><tr><th></th><th>${esc(fx.home)}</th><th>${esc(fx.away)}</th></tr>${row('Goles totales por partido', nf(ph.goals), nf(pa.goals))}${row('Goles a favor / en contra', `${nf(ph.scored)} / ${nf(ph.conceded)}`, `${nf(pa.scored)} / ${nf(pa.conceded)}`)}${row('Córners totales por partido', nf(ph.corners), nf(pa.corners))}${row('Córners a favor', nf(ph.cornersFor), nf(pa.cornersFor))}${row('Tarjetas amarillas totales', nf(ph.cards), nf(pa.cards))}${row('Ambos marcan (% de partidos)', ph.btts != null ? pct(ph.btts) : 'n/d', pa.btts != null ? pct(pa.btts) : 'n/d')}</table></div>`;
+  const dist = p.fam === 'corners' ? m.dist.corners : p.fam === 'tarjetas' ? m.dist.cards : null;
+  if (dist) { const mx = Math.max(...dist); h += `<h2>Reparto de probabilidad del total de ${p.fam === 'corners' ? 'córners' : 'tarjetas'}</h2><div class="card">${dist.map((v, k) => v < 0.004 && k > 3 ? '' : `<div style="display:flex;align-items:center;gap:8px;margin:2px 0"><span style="width:28px;text-align:right" class="muted">${k}</span><span class="bar ${(p.key.includes('over') ? k > parseFloat(p.key.split('_')[2]) : k < parseFloat(p.key.split('_')[2])) ? 'p' : ''}" style="width:${Math.round(v / mx * 260)}px"></span><span class="muted">${pct(v, 1)}</span></div>`).join('')}<p class="muted" style="margin:8px 0 0">Las barras verdes son los totales con los que se cumple el pronóstico.</p></div>`; }
+  h += `<h2>Otros pronósticos de este partido</h2><div class="wrap"><table><tr><th>Pronóstico</th><th>Prob. modelo</th><th>Fiabilidad hist.</th><th>Prob. prudente</th><th>Estado</th></tr>${m.picks.map(x => `<tr${x.id === p.id ? ' style="background:var(--s2)"' : ''}><td>${esc(x.label)}</td><td>${pct(x.p)}</td><td>${x.relRate != null ? pct(x.relRate) + ' <span class="muted">(' + x.relN + ')</span>' : 'n/d'}</td><td>${x.pCons != null ? pct(x.pCons) : 'n/d'}</td><td>${x.recommended ? '<span class="pos">recomendado</span>' : '<span class="muted">' + esc(x.why.join('; ')) + '</span>'}</td></tr>`).join('')}</table></div>`;
+  h += `<h2>Antes de apostar</h2><div class="card"><ul class="l"><li>Mira alineaciones, lesiones, sanciones y árbitro: el modelo no los conoce.</li><li>Compara con la cuota real de tu casa: si es menor que ${nf(p.minOdds, 2)}, a largo plazo no compensa aunque se acierte mucho.</li><li>Una probabilidad del ${pct(p.pCons)} significa que se falla alrededor de ${Math.round((1 - p.pCons) * 100)} de cada 100 veces. Los fallos llegan, y a veces seguidos.</li></ul></div>`;
+  return h;
+}
+function openModal(html) { const m = $('#modal'); m.innerHTML = `<div><div style="text-align:right"><button class="btn sec sm" data-close>Cerrar</button></div>${html}<div class="note warn">${esc(DISCLAIMER)}</div></div>`; m.style.display = 'block'; m.scrollTop = 0; }
+
+/* ---------- todos los partidos ---------- */
+function vPartidos() {
+  let h = `<h1>Todos los partidos analizados</h1><p class="sub">Para cada partido, sus mejores pronósticos según el modelo.</p>`;
+  if (!S.R || !S.R.analyses.length) return $('#main').innerHTML = h + `<div class="note">Todavía no hay partidos analizados. Ve a <a href="#" data-tab="hoy">Hoy</a>.</div>`;
+  const days = [...new Set(S.R.analyses.map(x => dayKey(x.kickoff)))].sort();
+  for (const d of days) h += `<h2>${esc(dayLabel(d))}</h2><div class="wrap"><table><tr><th>Hora</th><th>Partido</th><th>Liga</th><th>Goles esp.</th><th>Córners esp.</th><th>Tarjetas esp.</th><th>Mejores pronósticos</th></tr>` + S.R.analyses.filter(x => dayKey(x.kickoff) === d).sort((a, b) => a.kickoff - b.kickoff).map(x => {
+    if (x.status !== 'ok') return `<tr><td>${hhmm(x.kickoff)}</td><td>${esc(x.home)} - ${esc(x.away)}</td><td class="muted">${esc(x.league)}</td><td colspan="4" class="neg">Sin analizar: ${esc(x.reason)}</td></tr>`;
+    const m = x.analysis, top = m.picks.filter(p => p.recommended && S.st.fams[p.fam]).slice(0, 3);
+    return `<tr class="${top.length ? 'click' : ''}" ${top.length ? `data-why="${esc(top[0].id)}"` : ''}><td>${hhmm(x.kickoff)}</td><td>${esc(x.home)} - ${esc(x.away)}</td><td class="muted">${esc(x.league)}</td><td>${nf(m.exp.goals[0] + m.exp.goals[1])}</td><td>${m.exp.corners ? nf(m.exp.corners[0] + m.exp.corners[1]) : 'n/d'}</td><td>${m.exp.cards ? nf(m.exp.cards[0] + m.exp.cards[1]) : 'n/d'}</td><td>${top.length ? top.map(p => `${esc(p.label)} <span class="muted">${pct(p.pCons)}</span>`).join('<br>') : '<span class="muted">ninguno supera el umbral</span>'}</td></tr>`; }).join('') + '</table></div>';
+  $('#main').innerHTML = h;
+}
+
+/* ---------- datos ---------- */
+function vDatos() {
+  let h = `<h1>Datos</h1><p class="sub">${EMB ? 'Esta versión se actualiza sola cada día en internet: aquí ves de dónde salen los datos.' : 'Todo se guarda en este navegador. Fuente gratuita y sin claves: football-data.co.uk.'}</p>${errBox()}${progBox()}`;
+  if (EMB) { h += `<div class="card"><ul class="l"><li>Calendario y resultados: football-data.co.uk (gratuito).</li><li>Última actualización: ${new Date(EMB.R.generatedAt).toLocaleString('es-ES')}.</li><li>Ligas con datos: ${EMB.R.leagues.map(l => esc(l.name) + ' (' + l.matches + ')').join(', ') || 'ninguna'}.</li></ul></div>`; return $('#main').innerHTML = h; }
+  h += `<div class="card"><div class="row" style="margin:0"><div style="flex:1"><h3 style="margin:0 0 4px">1. Carga automática</h3><span class="muted">Descarga el calendario y los historiales que haga falta. ${S.loadedAt ? 'Última carga hace ' + ago(S.loadedAt) + '.' : ''}</span></div><button class="btn" id="b_auto" ${S.busy ? 'disabled' : ''}>Cargar automáticamente</button></div></div>`;
+  const nd = needs(), up = upcoming();
+  h += `<div class="card" style="margin-top:12px"><h3>2. O arrastra los archivos tú</h3><p class="muted" style="margin:0 0 10px">Si la carga automática no funciona (el navegador puede bloquearla), baja los archivos con los enlaces de abajo y selecciónalos todos a la vez aquí. Si un enlace se abre como texto, guárdalo con Ctrl+S.</p><input type="file" id="files" accept=".csv,text/csv" multiple></div>`;
+  h += `<div class="card" style="margin-top:12px"><h3>Qué archivos hacen falta</h3><p style="margin:0 0 8px"><b>Calendario:</b> <a target="_blank" rel="noopener" href="https://www.football-data.co.uk/fixtures.csv">fixtures.csv</a> ${S.fixtures.length ? `<span class="pos">cargado (${up.length} partidos próximos en ${new Set(up.map(f => f.div)).size} ligas)</span>` : '<span class="neg">falta</span>'}</p>`;
+  if (!S.fixtures.length) h += '<p class="muted" style="margin:0">Cuando cargues el calendario, aquí aparecerá la lista exacta de historiales que necesitas.</p>';
+  else if (!up.length) h += `<div class="note warn">El calendario no tiene partidos en las próximas ${S.st.horizonH} horas. Solo trae la semana en curso y se actualiza dos veces por semana.</div>`;
+  else { const seasons = P.seasonCodes(Date.now(), 3); h += `<div class="wrap"><table><tr><th>Liga</th><th>Partidos cargados</th>${seasons.map(s => `<th>Temporada ${s.slice(0, 2)}/${s.slice(2)}</th>`).join('')}</tr>` + [...new Set(up.map(f => f.div))].map(d => `<tr><td>${esc(lname(d))}</td><td>${(S.hist[d] || []).length}</td>${seasons.map(s => seasonLoaded(d, s) ? '<td class="pos">cargada</td>' : `<td><a target="_blank" rel="noopener" href="${P.seasonUrl(s, d)}">descargar</a></td>`).join('')}</tr>`).join('') + '</table></div>'; if (!nd.length) h += '<p class="pos" style="margin:8px 0 0">Tienes todo lo necesario.</p>'; }
+  h += `</div>`;
+  const ds = Object.keys(S.hist); if (ds.length) h += `<h2>Historial guardado</h2><div class="wrap"><table><tr><th>Liga</th><th>Partidos</th><th>Con córners</th><th>Con tarjetas</th><th>Último partido</th><th>Validación del modelo</th><th></th></tr>${ds.map(d => { const ms = S.hist[d], b = S.bt[d]; return `<tr><td>${esc(lname(d))}</td><td>${ms.length}</td><td>${ms.filter(m => m.hc != null).length}</td><td>${ms.filter(m => m.hy != null).length}</td><td>${ms.length ? ms[ms.length - 1].d : ''}</td><td>${b ? b.matches + ' partidos validados' : '<span class="muted">pendiente</span>'}</td><td><button class="btn sec sm" data-deldiv="${d}">Quitar</button></td></tr>`; }).join('')}</table></div>`;
+  $('#main').innerHTML = h;
+  $('#b_auto')?.addEventListener('click', autoLoad); $('#files')?.addEventListener('change', e => handleFiles([...e.target.files]));
+}
+
+/* ---------- fiabilidad ---------- */
+function vFiab() {
+  let h = `<h1>Fiabilidad del modelo</h1><p class="sub">La prueba de fuego de un pronosticador: cuando dice «80 %», ¿acierta el 80 %? Se mide con partidos pasados, prediciendo cada bloque de fechas solo con lo anterior (sin ver el futuro).</p>`;
+  const rel = S.R && S.R.rel; if (!rel) return $('#main').innerHTML = h + `<div class="note warn">Aún no hay validación. Se calcula al cargar los datos de una liga (necesita unos 350 partidos, es decir, unas 1-2 temporadas).</div>`;
+  h += `<div class="wrap"><table><tr><th>Tipo de pronóstico</th><th>Cuando el modelo dijo...</th><th>Casos</th><th>Se acertó</th><th>Diferencia</th></tr>`;
+  for (const f of P.FAMS) for (let i = 8; i < 20; i++) { const n = rel[f].n[i]; if (n < 30) continue; const pm = rel[f].ps[i] / n, ob = rel[f].h[i] / n, d = ob - pm; h += `<tr><td>${esc(P.FAM_NAME[f])}</td><td>${pct(pm)}</td><td>${n}</td><td><b>${pct(ob)}</b></td><td class="${Math.abs(d) < .04 ? 'pos' : 'warnc'}">${d >= 0 ? '+' : ''}${nf(d * 100)} pts</td></tr>`; }
+  h += `</table></div><div class="note">Una diferencia cerca de 0 significa que las probabilidades del modelo son honestas. Si el modelo se pasa de optimista en un tramo, la app ya lo tiene en cuenta: usa la probabilidad prudente (la menor entre la del modelo y la acertada en el pasado).</div><div class="note warn">Importante: acertar mucho no es lo mismo que ganar dinero. Con un 85 % de acierto, la cuota justa es 1,18: si tu casa paga menos, pierdes a largo plazo.</div>`;
+  $('#main').innerHTML = h;
+}
+
+/* ---------- seguimiento ---------- */
+function vSeg() {
+  const pf = tracker.performance(), outs = tracker.outcomes(), preds = tracker.preds(); let h = `<h1>Mis pronósticos</h1><p class="sub">Cada pronóstico recomendado se guarda solo y se liquida solo cuando cargas los resultados. Los fallos nunca se borran.</p>`;
+  const src = EMB ? EMB.R.perf : pf, rows = EMB ? EMB.R.preds : preds.slice().reverse().slice(0, 300).map(p => Object.assign({}, p, { outcome: outs[p.id] || null }));
+  h += `<div class="grid g5"><div class="card kpi"><span>Guardados</span><b>${src.saved}</b></div><div class="card kpi"><span>Liquidados</span><b>${src.settled}</b></div>` + (src.settled ? `<div class="card kpi"><span>Aciertos</span><b>${src.hits} de ${src.settled}</b></div><div class="card kpi"><span>Acierto real</span><b class="${src.hitRate >= src.expected - .03 ? 'pos' : 'warnc'}">${pct(src.hitRate)}</b></div><div class="card kpi"><span>${tip('Acierto esperado', 'Media de las probabilidades prudentes con las que se recomendaron.')}</span><b>${pct(src.expected)}</b></div></div>` : `</div><div class="note">Todavía no hay pronósticos liquidados. Aparecerán cuando se jueguen los partidos y cargues los resultados.</div>`);
+  if (src.settled) h += `<div class="wrap" style="margin-top:12px"><table><tr><th>Tipo</th><th>Liquidados</th><th>Aciertos</th><th>Acierto real</th><th>Esperado</th></tr>${Object.entries(src.byFam).map(([f, b]) => `<tr><td>${esc(P.FAM_NAME[f])}</td><td>${b.n}</td><td>${b.hits}</td><td>${pct(b.hits / b.n)}</td><td class="muted">${pct(b.ps / b.n)}</td></tr>`).join('')}</table></div><p class="muted">Con pocos pronósticos estas cifras son muy ruidosas: hacen falta cientos para juzgar.</p>`;
+  h += `<h2>Historial</h2><div class="wrap"><table><tr><th>Fecha</th><th>Partido</th><th>Pronóstico</th><th>Prob. prudente</th><th>Resultado</th></tr>${rows.map(p => { const o = p.outcome; return `<tr><td class="muted">${esc(p.runDate)}</td><td>${esc(p.home)} - ${esc(p.away)}</td><td>${esc(p.label)}</td><td>${pct(p.pCons ?? p.p)}</td><td>${o ? (o.hit ? '<span class="pos">acierto</span>' : '<span class="neg">fallo</span>') + ` <span class="muted">${o.hg}-${o.ag}${o.hc != null ? ' · ' + (o.hc + o.ac) + ' córners' : ''}${o.hy != null ? ' · ' + (o.hy + o.ay) + ' amarillas' : ''}</span>` : '<span class="muted">pendiente</span>'}</td></tr>`; }).join('')}</table></div>`;
+  if (!EMB) h += `<div class="row"><button class="btn sec" id="b_exp">Exportar copia (JSON)</button><label class="btn sec" style="margin:0;display:inline-block">Importar<input type="file" id="b_imp" accept=".json" style="display:none"></label><span class="muted">El historial vive en este navegador: exporta copias de vez en cuando.</span></div>`;
+  $('#main').innerHTML = h + `<div class="note warn" style="margin-top:20px">${esc(DISCLAIMER)}</div>`;
+  $('#b_exp')?.addEventListener('click', () => { const b = new Blob([JSON.stringify({ preds: tracker.preds(), outcomes: tracker.outcomes() }, null, 1)], { type: 'application/json' }), a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'atlas-pronosticos-' + new Date().toLocaleDateString('sv') + '.json'; a.click(); });
+  $('#b_imp')?.addEventListener('change', async e => { try { const d = JSON.parse(await e.target.files[0].text()), cur = tracker.preds(); let n = 0; for (const p of d.preds || []) if (!cur.some(x => x.id === p.id)) { cur.push(p); n++; } LS.setItem('atlas_pk_preds', JSON.stringify(cur)); const o = tracker.outcomes(); Object.entries(d.outcomes || {}).forEach(([k, v]) => { if (!o[k]) o[k] = v; }); LS.setItem('atlas_pk_outcomes', JSON.stringify(o)); toast(n + ' importados.'); vSeg(); } catch (x) { toast('Archivo no válido.'); } });
+}
+
+/* ---------- ajustes y ayuda ---------- */
+function vAjustes() {
+  const st = S.st; let h = `<h1>Ajustes</h1><p class="sub">Los cambios se aplican al guardar y se vuelve a analizar al instante.</p>`;
+  if (EMB) h += `<div class="note">En esta versión automática los filtros de cálculo se fijan al generar la página; aquí solo puedes elegir qué tipos de pronóstico mostrar.</div>`;
+  h += `<div class="card"><div class="row"><div><label>${tip('Probabilidad prudente mínima %', TIPS.pc)}</label><input id="a_minp" style="width:100px" value="${nf(st.minP * 100, 0)}" ${EMB ? 'disabled' : ''}></div><div><label>Pronósticos máx. por partido</label><input id="a_top" style="width:100px" value="${st.topPerMatch}" ${EMB ? 'disabled' : ''}></div><div><label>Partidos mín. de historial</label><input id="a_mg" style="width:100px" value="${st.minGames}" ${EMB ? 'disabled' : ''}></div><div><label>Horizonte</label><select id="a_hor" ${EMB ? 'disabled' : ''}><option value="24" ${st.horizonH === 24 ? 'selected' : ''}>24 horas</option><option value="48" ${st.horizonH === 48 ? 'selected' : ''}>48 horas</option><option value="96" ${st.horizonH === 96 ? 'selected' : ''}>4 días</option></select></div></div>
+  <label>Tipos de pronóstico a mostrar</label><div style="columns:2 220px">${P.FAMS.map(f => `<label style="color:var(--tx);font-size:14px;display:flex;gap:6px"><input type="checkbox" class="a_fam" value="${f}" ${st.fams[f] ? 'checked' : ''}> ${esc(P.FAM_NAME[f])}</label>`).join('')}</div></div>
+  <div class="row"><button class="btn" id="a_save">Guardar</button><button class="btn sec" id="a_def">Restaurar por defecto</button></div><p class="muted">Subir la probabilidad mínima da menos pronósticos pero más seguros (y con cuotas más bajas).</p>`;
+  $('#main').innerHTML = h;
+  $('#a_save').addEventListener('click', () => { const g = id => $('#' + id) ? num($('#' + id).value) : NaN, fams = Object.fromEntries($$('.a_fam').map(x => [x.value, x.checked]));
+    if (!EMB) { const minP = g('a_minp') / 100, top = g('a_top'), mg = g('a_mg'); if (!(minP > 0.3 && minP < 1) || !(top >= 1) || !(mg >= 0)) return toast('Revisa los valores: la probabilidad debe estar entre 30 y 99.'); Object.assign(st, { minP, topPerMatch: Math.round(top), minGames: Math.round(mg), horizonH: +$('#a_hor').value }); }
+    st.fams = fams; persist('atlas_pk_settings', st); toast('Ajustes guardados.'); if (!EMB && (S.fixtures.length)) compute(); else draw(); });
+  $('#a_def').addEventListener('click', () => { S.st = Object.assign({}, DEF, { fams: Object.assign({}, DEF.fams) }); persist('atlas_pk_settings', S.st); toast('Restaurado.'); vAjustes(); });
+}
+function vAyuda() {
+  $('#main').innerHTML = `<h1>Ayuda y glosario</h1><p class="sub">Qué hace esta aplicación y cómo leerla.</p>
+<div class="card"><h3>Cómo funciona</h3><ol class="l"><li><b>Estudia cada partido:</b> con los resultados y estadísticas pasadas de los dos equipos (goles, córners, tarjetas), da más peso a lo reciente y distingue casa y fuera.</li><li><b>Calcula probabilidades</b> de muchos pronósticos: ganador, doble oportunidad, goles, ambos marcan, córners y tarjetas.</li><li><b>Las contrasta con el pasado:</b> «cuando dije 80 %, ¿cuántas veces acerté?». Si el modelo es demasiado optimista, usa la cifra más baja.</li><li><b>Recomienda</b> solo los que superan tu umbral de probabilidad prudente (70 % por defecto), ordenados de más a menos probable.</li><li><b>Tú decides:</b> «Ver por qué» te enseña los números. Nada se apuesta desde aquí.</li></ol></div>
+<h2>Glosario</h2><dl><dt>Probabilidad del modelo</dt><dd>${TIPS.p}</dd><dt>Fiabilidad histórica</dt><dd>${TIPS.rel}</dd><dt>Probabilidad prudente</dt><dd>${TIPS.pc}</dd><dt>Rachas</dt><dd>${TIPS.streak}</dd><dt>Cuota mínima</dt><dd>${TIPS.odds}</dd></dl>
+<h2>Límites (léelos)</h2><div class="card"><ul class="l"><li><b>Acertar mucho no es ganar dinero.</b> Los pronósticos más probables tienen cuotas bajas y la casa cobra un margen. La app te da la cuota mínima para que compense; si tu casa paga menos, no te interesa.</li><li><b>Nada es seguro:</b> un 85 % falla 15 de cada 100 veces, a veces seguidas.</li><li><b>El modelo no conoce</b> alineaciones, lesiones, sanciones, árbitro, clima ni motivación.</li><li><b>Córners y tarjetas</b> solo hay datos en las ligas principales de football-data.co.uk (sobre todo Europa); en otras ligas solo se analizan goles y resultados, si hay datos.</li><li><b>Datos gratuitos:</b> el calendario se actualiza solo dos veces por semana y los resultados con algo de retraso.</li></ul></div><div class="note warn">${esc(DISCLAIMER)}</div>`;
+}
+
+document.addEventListener('click', e => {
+  const t = e.target.closest('[data-tab]'); if (t) { e.preventDefault(); return show(t.dataset.tab); }
+  const w = e.target.closest('[data-why]'); if (w && S.R) { const id = w.dataset.why; for (const fx of S.R.analyses) if (fx.status === 'ok') { const p = fx.analysis.picks.find(x => x.id === id); if (p) { try { openModal(whyHTML(p, fx)); } catch (x) { console.error(x); toast('No se pudo abrir el detalle.'); } return; } } return; }
+  const dd = e.target.closest('[data-deldiv]'); if (dd) { delete S.hist[dd.dataset.deldiv]; delete S.bt[dd.dataset.deldiv]; saveHist(); persist('atlas_pk_bt', S.bt); S.R = null; draw(); return; }
+  if (e.target.closest('[data-close]') || e.target.id === 'modal') $('#modal').style.display = 'none';
+});
+document.addEventListener('keydown', e => { if (e.key === 'Escape') $('#modal').style.display = 'none'; });
+tick(); setInterval(tick, 30000);
+if (!EMB) loadHist(); draw(); if (!EMB && S.fixtures.length && Object.keys(S.hist).length) compute();
+})();
+
+</script>
+</body>
+</html>
