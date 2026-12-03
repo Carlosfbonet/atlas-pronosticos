@@ -763,5 +763,50 @@
   "pCons": 0.7046803561845394,
   "matchT": 20789,
   "kickoff": 1796240700000
+ },
+ {
+  "id": "2026-12-03|E0|Tottenham|Fulham|g_under_3.5",
+  "createdAt": "2026-12-03T08:53:32.837Z",
+  "runDate": "2026-12-03",
+  "div": "E0",
+  "home": "Tottenham",
+  "away": "Fulham",
+  "key": "g_under_3.5",
+  "fam": "goles",
+  "label": "Goles: menos de 3,5",
+  "p": 0.77543929419198,
+  "pCons": 0.7676646911702504,
+  "matchT": 20790,
+  "kickoff": 1796328000000
+ },
+ {
+  "id": "2026-12-03|E0|Tottenham|Fulham|c_over_7.5",
+  "createdAt": "2026-12-03T08:53:32.837Z",
+  "runDate": "2026-12-03",
+  "div": "E0",
+  "home": "Tottenham",
+  "away": "Fulham",
+  "key": "c_over_7.5",
+  "fam": "corners",
+  "label": "Córners: más de 7,5",
+  "p": 0.8645994776902204,
+  "pCons": 0.7520566883593143,
+  "matchT": 20790,
+  "kickoff": 1796328000000
+ },
+ {
+  "id": "2026-12-03|E0|Tottenham|Fulham|y_over_2.5",
+  "createdAt": "2026-12-03T08:53:32.838Z",
+  "runDate": "2026-12-03",
+  "div": "E0",
+  "home": "Tottenham",
+  "away": "Fulham",
+  "key": "y_over_2.5",
+  "fam": "tarjetas",
+  "label": "Tarjetas: más de 2,5",
+  "p": 0.7550815343588831,
+  "pCons": 0.7055390685939674,
+  "matchT": 20790,
+  "kickoff": 1796328000000
  }
 ]
