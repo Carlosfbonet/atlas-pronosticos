@@ -1,1 +1,542 @@
-{}
+{
+ "2026-12-02|E0|Liverpool|Sunderland|dc_1x": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 10,
+  "ac": 2,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-04T15:48:32.172Z"
+ },
+ "2026-12-02|SC0|Dundee|Celtic|dc_x2": {
+  "hit": true,
+  "hg": 1,
+  "ag": 3,
+  "hc": 1,
+  "ac": 8,
+  "hy": 0,
+  "ay": 1,
+  "at": "2026-12-04T15:48:32.174Z"
+ },
+ "2026-12-02|SC0|Hearts|Aberdeen|dc_1x": {
+  "hit": true,
+  "hg": 4,
+  "ag": 1,
+  "hc": 9,
+  "ac": 4,
+  "hy": 2,
+  "ay": 4,
+  "at": "2026-12-04T15:48:32.174Z"
+ },
+ "2026-12-02|SC0|Rangers|Dundee United|dc_1x": {
+  "hit": true,
+  "hg": 3,
+  "ag": 0,
+  "hc": 4,
+  "ac": 2,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-04T15:48:32.175Z"
+ },
+ "2026-12-02|SC0|Rangers|Dundee United|dc_12": {
+  "hit": true,
+  "hg": 3,
+  "ag": 0,
+  "hc": 4,
+  "ac": 2,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-04T15:48:32.175Z"
+ },
+ "2026-12-02|SC0|Dundee|Celtic|dc_12": {
+  "hit": true,
+  "hg": 1,
+  "ag": 3,
+  "hc": 1,
+  "ac": 8,
+  "hy": 0,
+  "ay": 1,
+  "at": "2026-12-04T15:48:32.176Z"
+ },
+ "2026-12-02|SP1|Barcelona|Ath Madrid|dc_1x": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 5,
+  "ac": 7,
+  "hy": 3,
+  "ay": 1,
+  "at": "2026-12-04T15:48:32.177Z"
+ },
+ "2026-12-02|SP1|Barcelona|Ath Madrid|dc_12": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 5,
+  "ac": 7,
+  "hy": 3,
+  "ay": 1,
+  "at": "2026-12-04T15:48:32.177Z"
+ },
+ "2026-12-02|SC0|Hearts|Aberdeen|dc_12": {
+  "hit": true,
+  "hg": 4,
+  "ag": 1,
+  "hc": 9,
+  "ac": 4,
+  "hy": 2,
+  "ay": 4,
+  "at": "2026-12-04T15:48:32.178Z"
+ },
+ "2026-12-02|SP1|Sociedad|Real Madrid|dc_x2": {
+  "hit": true,
+  "hg": 0,
+  "ag": 4,
+  "hc": 4,
+  "ac": 12,
+  "hy": 3,
+  "ay": 1,
+  "at": "2026-12-04T15:48:32.179Z"
+ },
+ "2026-12-02|E0|Chelsea|Crystal Palace|dc_1x": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 12,
+  "ac": 1,
+  "hy": 1,
+  "ay": 4,
+  "at": "2026-12-04T15:48:32.179Z"
+ },
+ "2026-12-02|E0|Man City|Leeds|dc_1x": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 5,
+  "ac": 5,
+  "hy": 0,
+  "ay": 0,
+  "at": "2026-12-04T15:48:32.179Z"
+ },
+ "2026-12-02|E0|Chelsea|Crystal Palace|g_over_1.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 12,
+  "ac": 1,
+  "hy": 1,
+  "ay": 4,
+  "at": "2026-12-04T15:48:32.179Z"
+ },
+ "2026-12-02|E0|Hull|Nott'm Forest|g_under_3.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 8,
+  "ac": 2,
+  "hy": 3,
+  "ay": 1,
+  "at": "2026-12-04T15:48:32.179Z"
+ },
+ "2026-12-02|E0|Newcastle|Man United|g_over_1.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 4,
+  "ac": 3,
+  "hy": 3,
+  "ay": 3,
+  "at": "2026-12-04T15:48:32.179Z"
+ },
+ "2026-12-02|SC0|Hearts|Aberdeen|g_over_1.5": {
+  "hit": true,
+  "hg": 4,
+  "ag": 1,
+  "hc": 9,
+  "ac": 4,
+  "hy": 2,
+  "ay": 4,
+  "at": "2026-12-04T15:48:32.180Z"
+ },
+ "2026-12-02|SC0|Rangers|Dundee United|g_over_1.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 0,
+  "hc": 4,
+  "ac": 2,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-04T15:48:32.180Z"
+ },
+ "2026-12-02|SC0|St Johnstone|St Mirren|y_under_5.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 4,
+  "hc": 6,
+  "ac": 3,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-04T15:48:32.181Z"
+ },
+ "2026-12-02|E0|Man City|Leeds|y_under_5.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 5,
+  "ac": 5,
+  "hy": 0,
+  "ay": 0,
+  "at": "2026-12-04T15:48:32.181Z"
+ },
+ "2026-12-02|SC0|Dundee|Celtic|y_under_5.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 3,
+  "hc": 1,
+  "ac": 8,
+  "hy": 0,
+  "ay": 1,
+  "at": "2026-12-04T15:48:32.182Z"
+ },
+ "2026-12-02|E0|Chelsea|Crystal Palace|y_over_2.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 12,
+  "ac": 1,
+  "hy": 1,
+  "ay": 4,
+  "at": "2026-12-04T15:48:32.182Z"
+ },
+ "2026-12-02|E0|Bournemouth|Brighton|y_over_2.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 0,
+  "hc": 1,
+  "ac": 7,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-04T15:48:32.182Z"
+ },
+ "2026-12-02|E0|Brentford|Arsenal|y_under_5.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 3,
+  "ac": 3,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-04T15:48:32.182Z"
+ },
+ "2026-12-02|E0|Newcastle|Man United|y_over_2.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 4,
+  "ac": 3,
+  "hy": 3,
+  "ay": 3,
+  "at": "2026-12-04T15:48:32.182Z"
+ },
+ "2026-12-02|SC0|Falkirk|Motherwell|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 4,
+  "ac": 7,
+  "hy": 1,
+  "ay": 4,
+  "at": "2026-12-04T15:48:32.183Z"
+ },
+ "2026-12-02|SC0|Kilmarnock|Hibernian|y_under_5.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 2,
+  "hc": 3,
+  "ac": 6,
+  "hy": 0,
+  "ay": 2,
+  "at": "2026-12-04T15:48:32.184Z"
+ },
+ "2026-12-02|SC0|St Johnstone|St Mirren|y_under_4.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 4,
+  "hc": 6,
+  "ac": 3,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-04T15:48:32.185Z"
+ },
+ "2026-12-02|SP1|Sociedad|Real Madrid|y_over_2.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 4,
+  "hc": 4,
+  "ac": 12,
+  "hy": 3,
+  "ay": 1,
+  "at": "2026-12-04T15:48:32.186Z"
+ },
+ "2026-12-02|SP1|Barcelona|Ath Madrid|y_under_5.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 5,
+  "ac": 7,
+  "hy": 3,
+  "ay": 1,
+  "at": "2026-12-04T15:48:32.187Z"
+ },
+ "2026-12-02|E0|Man City|Leeds|g_over_1.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 5,
+  "ac": 5,
+  "hy": 0,
+  "ay": 0,
+  "at": "2026-12-04T15:48:32.188Z"
+ },
+ "2026-12-02|E0|Bournemouth|Brighton|g_over_1.5": {
+  "hit": false,
+  "hg": 0,
+  "ag": 0,
+  "hc": 1,
+  "ac": 7,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-04T15:48:32.188Z"
+ },
+ "2026-12-02|E0|Tottenham|Fulham|g_under_3.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 5,
+  "ac": 1,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-04T15:48:32.188Z"
+ },
+ "2026-12-02|SC0|Kilmarnock|Hibernian|g_over_1.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 2,
+  "hc": 3,
+  "ac": 6,
+  "hy": 0,
+  "ay": 2,
+  "at": "2026-12-04T15:48:32.189Z"
+ },
+ "2026-12-02|E0|Brentford|Arsenal|g_under_3.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 3,
+  "ac": 3,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-04T15:48:32.189Z"
+ },
+ "2026-12-02|E0|Aston Villa|Everton|g_under_3.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 9,
+  "ac": 6,
+  "hy": 3,
+  "ay": 4,
+  "at": "2026-12-04T15:48:32.189Z"
+ },
+ "2026-12-02|SP1|Sociedad|Real Madrid|g_over_1.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 4,
+  "hc": 4,
+  "ac": 12,
+  "hy": 3,
+  "ay": 1,
+  "at": "2026-12-04T15:48:32.190Z"
+ },
+ "2026-12-02|E0|Tottenham|Fulham|c_over_7.5": {
+  "hit": false,
+  "hg": 1,
+  "ag": 1,
+  "hc": 5,
+  "ac": 1,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-04T15:48:32.191Z"
+ },
+ "2026-12-02|E0|Liverpool|Sunderland|g_over_1.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 10,
+  "ac": 2,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-04T15:48:32.191Z"
+ },
+ "2026-12-02|E0|Newcastle|Man United|c_over_7.5": {
+  "hit": false,
+  "hg": 2,
+  "ag": 1,
+  "hc": 4,
+  "ac": 3,
+  "hy": 3,
+  "ay": 3,
+  "at": "2026-12-04T15:48:32.191Z"
+ },
+ "2026-12-02|SC0|Kilmarnock|Hibernian|c_over_7.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 2,
+  "hc": 3,
+  "ac": 6,
+  "hy": 0,
+  "ay": 2,
+  "at": "2026-12-04T15:48:32.192Z"
+ },
+ "2026-12-02|SC0|St Johnstone|St Mirren|c_over_7.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 4,
+  "hc": 6,
+  "ac": 3,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-04T15:48:32.193Z"
+ },
+ "2026-12-02|E0|Liverpool|Sunderland|dc_12": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 10,
+  "ac": 2,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-04T15:48:32.193Z"
+ },
+ "2026-12-02|SC0|Falkirk|Motherwell|y_under_5.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 4,
+  "ac": 7,
+  "hy": 1,
+  "ay": 4,
+  "at": "2026-12-04T15:48:32.194Z"
+ },
+ "2026-12-02|E0|Hull|Nott'm Forest|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 8,
+  "ac": 2,
+  "hy": 3,
+  "ay": 1,
+  "at": "2026-12-04T15:48:32.194Z"
+ },
+ "2026-12-02|E0|Hull|Nott'm Forest|y_under_5.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 8,
+  "ac": 2,
+  "hy": 3,
+  "ay": 1,
+  "at": "2026-12-04T15:48:32.194Z"
+ },
+ "2026-12-02|E0|Aston Villa|Everton|y_over_2.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 9,
+  "ac": 6,
+  "hy": 3,
+  "ay": 4,
+  "at": "2026-12-04T15:48:32.195Z"
+ },
+ "2026-12-02|E0|Aston Villa|Everton|y_under_5.5": {
+  "hit": false,
+  "hg": 2,
+  "ag": 1,
+  "hc": 9,
+  "ac": 6,
+  "hy": 3,
+  "ay": 4,
+  "at": "2026-12-04T15:48:32.195Z"
+ },
+ "2026-12-02|E0|Tottenham|Fulham|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 5,
+  "ac": 1,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-04T15:48:32.195Z"
+ },
+ "2026-12-02|E0|Brentford|Arsenal|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 3,
+  "ac": 3,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-04T15:48:32.195Z"
+ },
+ "2026-12-02|E0|Bournemouth|Brighton|c_over_7.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 0,
+  "hc": 1,
+  "ac": 7,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-04T15:48:32.195Z"
+ },
+ "2026-12-02|SC0|Falkirk|Motherwell|c_under_11.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 4,
+  "ac": 7,
+  "hy": 1,
+  "ay": 4,
+  "at": "2026-12-04T15:48:32.196Z"
+ },
+ "2026-12-03|E0|Tottenham|Fulham|g_under_3.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 5,
+  "ac": 1,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-04T15:48:32.196Z"
+ },
+ "2026-12-03|E0|Tottenham|Fulham|c_over_7.5": {
+  "hit": false,
+  "hg": 1,
+  "ag": 1,
+  "hc": 5,
+  "ac": 1,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-04T15:48:32.196Z"
+ },
+ "2026-12-03|E0|Tottenham|Fulham|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 5,
+  "ac": 1,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-04T15:48:32.196Z"
+ }
+}
