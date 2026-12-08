@@ -538,5 +538,6815 @@
   "hy": 1,
   "ay": 2,
   "at": "2026-12-04T15:48:32.196Z"
+ },
+ "2026-12-04|D1|Bayern Munich|Paderborn|dc_1x": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 7,
+  "ac": 4,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.645Z"
+ },
+ "2026-12-04|I2|Modena|Arezzo|dc_1x": {
+  "hit": true,
+  "hg": 3,
+  "ag": 0,
+  "hc": 7,
+  "ac": 3,
+  "hy": 4,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.645Z"
+ },
+ "2026-12-04|N1|Willem II|Feyenoord|dc_x2": {
+  "hit": false,
+  "hg": 1,
+  "ag": 0,
+  "hc": 2,
+  "ac": 7,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.645Z"
+ },
+ "2026-12-04|P1|Sp Lisbon|Maritimo|dc_12": {
+  "hit": true,
+  "hg": 3,
+  "ag": 2,
+  "hc": 6,
+  "ac": 5,
+  "hy": 1,
+  "ay": 6,
+  "at": "2026-12-08T19:26:42.646Z"
+ },
+ "2026-12-04|SC0|Celtic|St Johnstone|dc_1x": {
+  "hit": true,
+  "hg": 5,
+  "ag": 1,
+  "hc": 12,
+  "ac": 2,
+  "hy": 0,
+  "ay": 0,
+  "at": "2026-12-08T19:26:42.646Z"
+ },
+ "2026-12-04|SC2|Ross County|East Fife|dc_12": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 10,
+  "ac": 3,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.646Z"
+ },
+ "2026-12-04|SP1|Barcelona|Celta|dc_1x": {
+  "hit": true,
+  "hg": 4,
+  "ag": 1,
+  "hc": 2,
+  "ac": 3,
+  "hy": 1,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.647Z"
+ },
+ "2026-12-04|T1|Galatasaray|Rizespor|dc_1x": {
+  "hit": true,
+  "hg": 3,
+  "ag": 2,
+  "hc": 7,
+  "ac": 5,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.647Z"
+ },
+ "2026-12-04|P1|Sp Lisbon|Maritimo|dc_1x": {
+  "hit": true,
+  "hg": 3,
+  "ag": 2,
+  "hc": 6,
+  "ac": 5,
+  "hy": 1,
+  "ay": 6,
+  "at": "2026-12-08T19:26:42.647Z"
+ },
+ "2026-12-04|SC2|Ross County|East Fife|dc_1x": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 10,
+  "ac": 3,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.648Z"
+ },
+ "2026-12-04|D1|Bayern Munich|Paderborn|y_under_5.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 7,
+  "ac": 4,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.648Z"
+ },
+ "2026-12-04|D1|Schalke 04|Dortmund|y_under_5.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 1,
+  "hc": 2,
+  "ac": 4,
+  "hy": 3,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.648Z"
+ },
+ "2026-12-04|E0|Man United|Coventry|y_under_5.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 1,
+  "hc": 4,
+  "ac": 5,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.648Z"
+ },
+ "2026-12-04|N1|Willem II|Feyenoord|y_under_5.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 2,
+  "ac": 7,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.649Z"
+ },
+ "2026-12-04|N1|Go Ahead Eagles|Twente|y_under_5.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 2,
+  "hc": 7,
+  "ac": 4,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.649Z"
+ },
+ "2026-12-04|SC2|Airdrie Utd|Peterhead|y_over_2.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 0,
+  "hc": 4,
+  "ac": 5,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.649Z"
+ },
+ "2026-12-04|D1|Bayern Munich|Paderborn|y_under_4.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 7,
+  "ac": 4,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.649Z"
+ },
+ "2026-12-04|EC|Gateshead|Hornchurch|y_under_5.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 2,
+  "hc": 7,
+  "ac": 0,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.649Z"
+ },
+ "2026-12-04|EC|Southend|Harrogate|y_under_5.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 4,
+  "ac": 6,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.649Z"
+ },
+ "2026-12-04|F1|Toulouse|Paris SG|y_under_5.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 2,
+  "hc": 5,
+  "ac": 8,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.650Z"
+ },
+ "2026-12-04|F1|Monaco|Angers|y_under_5.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 9,
+  "ac": 1,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.650Z"
+ },
+ "2026-12-04|F2|Dijon|Sochaux|y_under_5.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 0,
+  "hc": 11,
+  "ac": 0,
+  "hy": 0,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.650Z"
+ },
+ "2026-12-04|G1|Asteras Tripolis|Kifisia|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 4,
+  "hc": 5,
+  "ac": 4,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.650Z"
+ },
+ "2026-12-04|I1|Napoli|Lecce|y_under_5.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 1,
+  "hc": 12,
+  "ac": 3,
+  "hy": 0,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.651Z"
+ },
+ "2026-12-04|N1|Telstar|Groningen|y_under_5.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 3,
+  "ac": 5,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.651Z"
+ },
+ "2026-12-04|N1|Willem II|Feyenoord|y_under_4.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 2,
+  "ac": 7,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.651Z"
+ },
+ "2026-12-04|N1|For Sittard|Zwolle|y_under_5.5": {
+  "hit": false,
+  "hg": 0,
+  "ag": 0,
+  "hc": 6,
+  "ac": 8,
+  "hy": 4,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.651Z"
+ },
+ "2026-12-04|N1|Heerenveen|Cambuur|y_under_5.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 8,
+  "ac": 9,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.651Z"
+ },
+ "2026-12-04|SC0|Celtic|St Johnstone|y_under_5.5": {
+  "hit": true,
+  "hg": 5,
+  "ag": 1,
+  "hc": 12,
+  "ac": 2,
+  "hy": 0,
+  "ay": 0,
+  "at": "2026-12-08T19:26:42.651Z"
+ },
+ "2026-12-04|SP1|Alaves|Espanol|y_over_2.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 2,
+  "hc": 9,
+  "ac": 7,
+  "hy": 4,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.651Z"
+ },
+ "2026-12-04|SP2|Sociedad B|Leganes|y_over_2.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 5,
+  "ac": 4,
+  "hy": 4,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.651Z"
+ },
+ "2026-12-04|SP2|Andorra|Oviedo|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 7,
+  "ac": 8,
+  "hy": 1,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.651Z"
+ },
+ "2026-12-04|SP2|Celta B|Mallorca|y_over_2.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 1,
+  "hc": 2,
+  "ac": 7,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.651Z"
+ },
+ "2026-12-04|SP2|Castellon|Almeria|y_over_2.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 5,
+  "ac": 4,
+  "hy": 5,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.651Z"
+ },
+ "2026-12-04|D1|Leverkusen|M'gladbach|dc_1x": {
+  "hit": true,
+  "hg": 3,
+  "ag": 1,
+  "hc": 14,
+  "ac": 2,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.651Z"
+ },
+ "2026-12-04|D1|Schalke 04|Dortmund|dc_x2": {
+  "hit": true,
+  "hg": 0,
+  "ag": 1,
+  "hc": 2,
+  "ac": 4,
+  "hy": 3,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.651Z"
+ },
+ "2026-12-04|E0|Leeds|Ipswich|dc_1x": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 3,
+  "ac": 2,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.651Z"
+ },
+ "2026-12-04|F1|Lens|Le Havre|dc_1x": {
+  "hit": false,
+  "hg": 0,
+  "ag": 1,
+  "hc": 9,
+  "ac": 4,
+  "hy": 3,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.651Z"
+ },
+ "2026-12-04|F1|Monaco|Angers|dc_1x": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 9,
+  "ac": 1,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.652Z"
+ },
+ "2026-12-04|G1|Panathinaikos|Aris|dc_1x": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 7,
+  "ac": 5,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.652Z"
+ },
+ "2026-12-04|I1|Monza|Como|dc_x2": {
+  "hit": false,
+  "hg": 2,
+  "ag": 0,
+  "hc": 1,
+  "ac": 5,
+  "hy": 1,
+  "ay": 0,
+  "at": "2026-12-08T19:26:42.652Z"
+ },
+ "2026-12-04|I1|Napoli|Lecce|dc_1x": {
+  "hit": false,
+  "hg": 0,
+  "ag": 1,
+  "hc": 12,
+  "ac": 3,
+  "hy": 0,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.652Z"
+ },
+ "2026-12-04|P1|Nacional|Benfica|dc_x2": {
+  "hit": true,
+  "hg": 0,
+  "ag": 4,
+  "hc": 2,
+  "ac": 4,
+  "hy": 4,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.652Z"
+ },
+ "2026-12-04|SC0|Celtic|St Johnstone|dc_12": {
+  "hit": true,
+  "hg": 5,
+  "ag": 1,
+  "hc": 12,
+  "ac": 2,
+  "hy": 0,
+  "ay": 0,
+  "at": "2026-12-08T19:26:42.652Z"
+ },
+ "2026-12-04|SP1|Barcelona|Celta|dc_12": {
+  "hit": true,
+  "hg": 4,
+  "ag": 1,
+  "hc": 2,
+  "ac": 3,
+  "hy": 1,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.652Z"
+ },
+ "2026-12-04|T1|Amedspor|Alanyaspor|dc_1x": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 9,
+  "ac": 2,
+  "hy": 6,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.652Z"
+ },
+ "2026-12-04|D2|Wolfsburg|Magdeburg|g_over_1.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 3,
+  "hc": 6,
+  "ac": 7,
+  "hy": 5,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.652Z"
+ },
+ "2026-12-04|I1|Frosinone|Inter|g_over_1.5": {
+  "hit": true,
+  "hg": 4,
+  "ag": 4,
+  "hc": 5,
+  "ac": 7,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.652Z"
+ },
+ "2026-12-04|N1|AZ Alkmaar|PSV Eindhoven|g_over_1.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 2,
+  "hc": 6,
+  "ac": 5,
+  "hy": 6,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.652Z"
+ },
+ "2026-12-04|N1|Heerenveen|Cambuur|g_over_1.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 8,
+  "ac": 9,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.653Z"
+ },
+ "2026-12-04|P1|Sp Lisbon|Maritimo|g_over_1.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 2,
+  "hc": 6,
+  "ac": 5,
+  "hy": 1,
+  "ay": 6,
+  "at": "2026-12-08T19:26:42.653Z"
+ },
+ "2026-12-04|SC2|Ross County|East Fife|g_over_1.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 10,
+  "ac": 3,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.653Z"
+ },
+ "2026-12-04|SP1|Barcelona|Celta|g_over_1.5": {
+  "hit": true,
+  "hg": 4,
+  "ag": 1,
+  "hc": 2,
+  "ac": 3,
+  "hy": 1,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.653Z"
+ },
+ "2026-12-04|SP2|Sabadell|Eibar|g_under_3.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 0,
+  "hc": 10,
+  "ac": 3,
+  "hy": 0,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.653Z"
+ },
+ "2026-12-04|T1|Erzurumspor|Kocaelispor|g_under_3.5": {
+  "hit": false,
+  "hg": 2,
+  "ag": 2,
+  "hc": 5,
+  "ac": 6,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.653Z"
+ },
+ "2026-12-04|D1|Freiburg|Hoffenheim|y_under_5.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 3,
+  "ac": 5,
+  "hy": 3,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.653Z"
+ },
+ "2026-12-04|D1|Leverkusen|M'gladbach|y_over_2.5": {
+  "hit": false,
+  "hg": 3,
+  "ag": 1,
+  "hc": 14,
+  "ac": 2,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.653Z"
+ },
+ "2026-12-04|D1|Schalke 04|Dortmund|y_under_4.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 1,
+  "hc": 2,
+  "ac": 4,
+  "hy": 3,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.653Z"
+ },
+ "2026-12-04|D2|Karlsruhe|Holstein Kiel|y_over_2.5": {
+  "hit": false,
+  "hg": 0,
+  "ag": 1,
+  "hc": 6,
+  "ac": 4,
+  "hy": 0,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.653Z"
+ },
+ "2026-12-04|D2|Nurnberg|Bochum|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 3,
+  "hc": 8,
+  "ac": 2,
+  "hy": 5,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.653Z"
+ },
+ "2026-12-04|E0|Man United|Coventry|y_under_4.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 1,
+  "hc": 4,
+  "ac": 5,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.653Z"
+ },
+ "2026-12-04|E0|Everton|Fulham|y_under_5.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 2,
+  "hc": 11,
+  "ac": 5,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.653Z"
+ },
+ "2026-12-04|E1|Bolton|Blackburn|y_under_5.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 1,
+  "hc": 6,
+  "ac": 4,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.653Z"
+ },
+ "2026-12-04|E1|Bristol City|Swansea|y_under_5.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 4,
+  "hc": 4,
+  "ac": 7,
+  "hy": 4,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.653Z"
+ },
+ "2026-12-04|E1|Norwich|Wrexham|y_under_5.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 3,
+  "ac": 3,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.653Z"
+ },
+ "2026-12-04|E1|Wolves|Southampton|y_over_2.5": {
+  "hit": true,
+  "hg": 4,
+  "ag": 1,
+  "hc": 6,
+  "ac": 6,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.653Z"
+ },
+ "2026-12-04|EC|Yeovil|Hartlepool|y_under_5.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 3,
+  "hc": 10,
+  "ac": 5,
+  "hy": 0,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.653Z"
+ },
+ "2026-12-04|F1|Toulouse|Paris SG|y_under_4.5": {
+  "hit": false,
+  "hg": 0,
+  "ag": 2,
+  "hc": 5,
+  "ac": 8,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.653Z"
+ },
+ "2026-12-04|F1|Strasbourg|Lorient|y_under_5.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 2,
+  "hc": 10,
+  "ac": 3,
+  "hy": 0,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.654Z"
+ },
+ "2026-12-04|F2|Clermont|Metz|y_under_5.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 3,
+  "hc": 3,
+  "ac": 4,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.654Z"
+ },
+ "2026-12-04|F2|Dijon|Sochaux|y_under_4.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 0,
+  "hc": 11,
+  "ac": 0,
+  "hy": 0,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.654Z"
+ },
+ "2026-12-04|F2|Montpellier|Nantes|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 10,
+  "ac": 1,
+  "hy": 3,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.654Z"
+ },
+ "2026-12-04|G1|Kalamata|Levadeiakos|y_over_2.5": {
+  "hit": false,
+  "hg": 3,
+  "ag": 1,
+  "hc": 2,
+  "ac": 9,
+  "hy": 0,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.654Z"
+ },
+ "2026-12-04|G1|Panathinaikos|Aris|y_over_2.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 7,
+  "ac": 5,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.654Z"
+ },
+ "2026-12-04|I1|Frosinone|Inter|y_under_5.5": {
+  "hit": true,
+  "hg": 4,
+  "ag": 4,
+  "hc": 5,
+  "ac": 7,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.654Z"
+ },
+ "2026-12-04|I1|Genoa|Torino|y_under_5.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 2,
+  "hc": 5,
+  "ac": 2,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.654Z"
+ },
+ "2026-12-04|I2|Mantova|Ascoli|y_over_2.5": {
+  "hit": false,
+  "hg": 2,
+  "ag": 2,
+  "hc": 8,
+  "ac": 4,
+  "hy": 2,
+  "ay": 0,
+  "at": "2026-12-08T19:26:42.654Z"
+ },
+ "2026-12-04|N1|AZ Alkmaar|PSV Eindhoven|y_under_5.5": {
+  "hit": false,
+  "hg": 1,
+  "ag": 2,
+  "hc": 6,
+  "ac": 5,
+  "hy": 6,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.654Z"
+ },
+ "2026-12-04|N1|Go Ahead Eagles|Twente|y_under_4.5": {
+  "hit": false,
+  "hg": 3,
+  "ag": 2,
+  "hc": 7,
+  "ac": 4,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.654Z"
+ },
+ "2026-12-04|P1|Santa Clara|Porto|y_over_2.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 2,
+  "hc": 5,
+  "ac": 12,
+  "hy": 4,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.654Z"
+ },
+ "2026-12-04|P1|Sp Braga|Arouca|y_over_2.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 2,
+  "hc": 7,
+  "ac": 3,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.654Z"
+ },
+ "2026-12-04|SC2|Airdrie Utd|Peterhead|y_over_3.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 0,
+  "hc": 4,
+  "ac": 5,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.654Z"
+ },
+ "2026-12-04|SC2|Alloa|Cove Rangers|y_under_5.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 3,
+  "hc": 4,
+  "ac": 2,
+  "hy": 0,
+  "ay": 0,
+  "at": "2026-12-08T19:26:42.654Z"
+ },
+ "2026-12-04|SC2|Queen of Sth|Montrose|y_over_2.5": {
+  "hit": false,
+  "hg": 1,
+  "ag": 1,
+  "hc": 8,
+  "ac": 3,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.654Z"
+ },
+ "2026-12-04|SC3|Kelty Hearts|Spartans|y_over_2.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 6,
+  "ac": 10,
+  "hy": 0,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.655Z"
+ },
+ "2026-12-04|SC3|Stirling|Edinburgh City|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 2,
+  "hc": 3,
+  "ac": 4,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.655Z"
+ },
+ "2026-12-04|SP1|Santander|La Coruna|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 2,
+  "hc": 7,
+  "ac": 11,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.655Z"
+ },
+ "2026-12-04|SP2|Sabadell|Eibar|y_over_2.5": {
+  "hit": false,
+  "hg": 0,
+  "ag": 0,
+  "hc": 10,
+  "ac": 3,
+  "hy": 0,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.655Z"
+ },
+ "2026-12-04|SP2|Tenerife|Eldense|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 5,
+  "ac": 5,
+  "hy": 5,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.655Z"
+ },
+ "2026-12-04|T1|Konyaspor|Gaziantep|y_over_2.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 3,
+  "ac": 8,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.655Z"
+ },
+ "2026-12-04|T1|Amedspor|Alanyaspor|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 9,
+  "ac": 2,
+  "hy": 6,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.655Z"
+ },
+ "2026-12-04|T1|Erzurumspor|Kocaelispor|y_under_5.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 2,
+  "hc": 5,
+  "ac": 6,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.655Z"
+ },
+ "2026-12-04|D1|Leverkusen|M'gladbach|dc_12": {
+  "hit": true,
+  "hg": 3,
+  "ag": 1,
+  "hc": 14,
+  "ac": 2,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.655Z"
+ },
+ "2026-12-04|D1|RB Leipzig|Mainz|dc_1x": {
+  "hit": false,
+  "hg": 1,
+  "ag": 3,
+  "hc": 6,
+  "ac": 6,
+  "hy": 0,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.655Z"
+ },
+ "2026-12-04|D1|RB Leipzig|Mainz|dc_12": {
+  "hit": true,
+  "hg": 1,
+  "ag": 3,
+  "hc": 6,
+  "ac": 6,
+  "hy": 0,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.655Z"
+ },
+ "2026-12-04|D2|Kaiserslautern|Greuther Furth|dc_1x": {
+  "hit": true,
+  "hg": 3,
+  "ag": 2,
+  "hc": 10,
+  "ac": 6,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.655Z"
+ },
+ "2026-12-04|D2|Wolfsburg|Magdeburg|dc_1x": {
+  "hit": false,
+  "hg": 0,
+  "ag": 3,
+  "hc": 6,
+  "ac": 7,
+  "hy": 5,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.655Z"
+ },
+ "2026-12-04|D2|Wolfsburg|Magdeburg|dc_12": {
+  "hit": true,
+  "hg": 0,
+  "ag": 3,
+  "hc": 6,
+  "ac": 7,
+  "hy": 5,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.655Z"
+ },
+ "2026-12-04|E0|Aston Villa|Crystal Palace|dc_1x": {
+  "hit": true,
+  "hg": 3,
+  "ag": 3,
+  "hc": 12,
+  "ac": 0,
+  "hy": 1,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.655Z"
+ },
+ "2026-12-04|E1|Middlesbrough|Derby|dc_1x": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 4,
+  "ac": 0,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.655Z"
+ },
+ "2026-12-04|E1|Burnley|Preston|dc_1x": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 5,
+  "ac": 5,
+  "hy": 2,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.655Z"
+ },
+ "2026-12-04|E3|Walsall|Crawley Town|dc_1x": {
+  "hit": false,
+  "hg": 0,
+  "ag": 2,
+  "hc": 16,
+  "ac": 8,
+  "hy": 0,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.656Z"
+ },
+ "2026-12-04|EC|Worthing|Boston Utd|dc_1x": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 5,
+  "ac": 7,
+  "hy": 7,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.656Z"
+ },
+ "2026-12-04|EC|Worthing|Boston Utd|dc_12": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 5,
+  "ac": 7,
+  "hy": 7,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.656Z"
+ },
+ "2026-12-04|F1|Lille|Auxerre|dc_1x": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 9,
+  "ac": 3,
+  "hy": 2,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.656Z"
+ },
+ "2026-12-04|F1|Lens|Le Havre|dc_12": {
+  "hit": true,
+  "hg": 0,
+  "ag": 1,
+  "hc": 9,
+  "ac": 4,
+  "hy": 3,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.656Z"
+ },
+ "2026-12-04|F1|Monaco|Angers|dc_12": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 9,
+  "ac": 1,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.656Z"
+ },
+ "2026-12-04|F1|Troyes|Lyon|dc_x2": {
+  "hit": true,
+  "hg": 1,
+  "ag": 2,
+  "hc": 7,
+  "ac": 1,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.656Z"
+ },
+ "2026-12-04|F2|Dijon|Sochaux|dc_1x": {
+  "hit": true,
+  "hg": 0,
+  "ag": 0,
+  "hc": 11,
+  "ac": 0,
+  "hy": 0,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.656Z"
+ },
+ "2026-12-04|F2|Montpellier|Nantes|dc_1x": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 10,
+  "ac": 1,
+  "hy": 3,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.656Z"
+ },
+ "2026-12-04|F2|St Etienne|Nancy|dc_1x": {
+  "hit": true,
+  "hg": 0,
+  "ag": 0,
+  "hc": 5,
+  "ac": 2,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.656Z"
+ },
+ "2026-12-04|I1|Monza|Como|dc_12": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 1,
+  "ac": 5,
+  "hy": 1,
+  "ay": 0,
+  "at": "2026-12-08T19:26:42.656Z"
+ },
+ "2026-12-04|I1|Frosinone|Inter|dc_12": {
+  "hit": false,
+  "hg": 4,
+  "ag": 4,
+  "hc": 5,
+  "ac": 7,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.656Z"
+ },
+ "2026-12-04|I2|Pisa|Sampdoria|dc_1x": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 13,
+  "ac": 6,
+  "hy": 4,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.656Z"
+ },
+ "2026-12-04|N1|Ajax|Utrecht|dc_1x": {
+  "hit": true,
+  "hg": 4,
+  "ag": 0,
+  "hc": 11,
+  "ac": 3,
+  "hy": 1,
+  "ay": 0,
+  "at": "2026-12-08T19:26:42.657Z"
+ },
+ "2026-12-04|N1|Ajax|Utrecht|dc_12": {
+  "hit": true,
+  "hg": 4,
+  "ag": 0,
+  "hc": 11,
+  "ac": 3,
+  "hy": 1,
+  "ay": 0,
+  "at": "2026-12-08T19:26:42.657Z"
+ },
+ "2026-12-04|P1|Nacional|Benfica|dc_12": {
+  "hit": true,
+  "hg": 0,
+  "ag": 4,
+  "hc": 2,
+  "ac": 4,
+  "hy": 4,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.657Z"
+ },
+ "2026-12-04|P1|Santa Clara|Porto|dc_x2": {
+  "hit": true,
+  "hg": 2,
+  "ag": 2,
+  "hc": 5,
+  "ac": 12,
+  "hy": 4,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.657Z"
+ },
+ "2026-12-04|P1|Sp Braga|Arouca|dc_1x": {
+  "hit": true,
+  "hg": 3,
+  "ag": 2,
+  "hc": 7,
+  "ac": 3,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.657Z"
+ },
+ "2026-12-04|SC0|Motherwell|Kilmarnock|dc_1x": {
+  "hit": false,
+  "hg": 0,
+  "ag": 1,
+  "hc": 5,
+  "ac": 1,
+  "hy": 3,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.657Z"
+ },
+ "2026-12-04|SC0|St Mirren|Hearts|dc_x2": {
+  "hit": true,
+  "hg": 0,
+  "ag": 5,
+  "hc": 4,
+  "ac": 5,
+  "hy": 4,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.657Z"
+ },
+ "2026-12-04|SC1|Livingston|Raith Rvs|dc_1x": {
+  "hit": true,
+  "hg": 3,
+  "ag": 1,
+  "hc": 4,
+  "ac": 1,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.657Z"
+ },
+ "2026-12-04|SP1|Villarreal|Sociedad|dc_1x": {
+  "hit": true,
+  "hg": 3,
+  "ag": 1,
+  "hc": 8,
+  "ac": 6,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.657Z"
+ },
+ "2026-12-04|SP1|Villarreal|Sociedad|dc_12": {
+  "hit": true,
+  "hg": 3,
+  "ag": 1,
+  "hc": 8,
+  "ac": 6,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.657Z"
+ },
+ "2026-12-04|T1|Galatasaray|Rizespor|dc_12": {
+  "hit": true,
+  "hg": 3,
+  "ag": 2,
+  "hc": 7,
+  "ac": 5,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.657Z"
+ },
+ "2026-12-04|T1|Amedspor|Alanyaspor|dc_12": {
+  "hit": false,
+  "hg": 1,
+  "ag": 1,
+  "hc": 9,
+  "ac": 2,
+  "hy": 6,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.657Z"
+ },
+ "2026-12-04|T1|Besiktas|Samsunspor|dc_1x": {
+  "hit": true,
+  "hg": 6,
+  "ag": 2,
+  "hc": 11,
+  "ac": 2,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.657Z"
+ },
+ "2026-12-04|D1|RB Leipzig|Mainz|y_under_5.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 3,
+  "hc": 6,
+  "ac": 6,
+  "hy": 0,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.657Z"
+ },
+ "2026-12-04|D1|Union Berlin|Hamburg|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 2,
+  "hc": 3,
+  "ac": 4,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.657Z"
+ },
+ "2026-12-04|D1|Ein Frankfurt|Werder Bremen|y_under_5.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 13,
+  "ac": 1,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.657Z"
+ },
+ "2026-12-04|D2|Bielefeld|Dresden|y_under_5.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 0,
+  "hc": 8,
+  "ac": 1,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.657Z"
+ },
+ "2026-12-04|D2|Cottbus|Osnabruck|y_under_5.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 5,
+  "ac": 9,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.658Z"
+ },
+ "2026-12-04|D2|Hannover|Hertha|y_over_2.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 3,
+  "hc": 6,
+  "ac": 2,
+  "hy": 4,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.658Z"
+ },
+ "2026-12-04|D2|Darmstadt|Braunschweig|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 2,
+  "ac": 7,
+  "hy": 4,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.658Z"
+ },
+ "2026-12-04|E0|Chelsea|Liverpool|y_over_2.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 0,
+  "hc": 7,
+  "ac": 3,
+  "hy": 4,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.658Z"
+ },
+ "2026-12-04|E0|Bournemouth|Hull|y_over_2.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 2,
+  "hc": 13,
+  "ac": 2,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.658Z"
+ },
+ "2026-12-04|E0|Leeds|Ipswich|y_under_5.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 3,
+  "ac": 2,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.658Z"
+ },
+ "2026-12-04|E0|Brentford|Man City|y_under_5.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 7,
+  "ac": 4,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.658Z"
+ },
+ "2026-12-04|E0|Newcastle|Sunderland|y_over_2.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 1,
+  "hc": 16,
+  "ac": 0,
+  "hy": 3,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.658Z"
+ },
+ "2026-12-04|E1|Sheffield United|West Ham|y_under_5.5": {
+  "hit": false,
+  "hg": 1,
+  "ag": 1,
+  "hc": 1,
+  "ac": 7,
+  "hy": 2,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.658Z"
+ },
+ "2026-12-04|E1|Middlesbrough|Derby|y_under_5.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 4,
+  "ac": 0,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.658Z"
+ },
+ "2026-12-04|E1|Watford|Millwall|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 2,
+  "hc": 5,
+  "ac": 3,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.658Z"
+ },
+ "2026-12-04|E1|Charlton|Birmingham|y_under_5.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 6,
+  "ac": 3,
+  "hy": 3,
+  "ay": 0,
+  "at": "2026-12-08T19:26:42.658Z"
+ },
+ "2026-12-04|E1|Portsmouth|West Brom|y_under_5.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 2,
+  "hc": 6,
+  "ac": 5,
+  "hy": 5,
+  "ay": 0,
+  "at": "2026-12-08T19:26:42.658Z"
+ },
+ "2026-12-04|E1|Stoke|QPR|y_under_5.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 4,
+  "ac": 6,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.658Z"
+ },
+ "2026-12-04|E1|Burnley|Preston|y_under_5.5": {
+  "hit": false,
+  "hg": 1,
+  "ag": 1,
+  "hc": 5,
+  "ac": 5,
+  "hy": 2,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.658Z"
+ },
+ "2026-12-04|E2|Peterboro|Oxford|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 2,
+  "ac": 3,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.658Z"
+ },
+ "2026-12-04|E3|Tranmere|Salford|y_under_5.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 10,
+  "ac": 6,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.659Z"
+ },
+ "2026-12-04|E3|Walsall|Crawley Town|y_over_2.5": {
+  "hit": false,
+  "hg": 0,
+  "ag": 2,
+  "hc": 16,
+  "ac": 8,
+  "hy": 0,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.659Z"
+ },
+ "2026-12-04|EC|Solihull|Eastleigh|y_under_5.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 4,
+  "ac": 3,
+  "hy": 0,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.659Z"
+ },
+ "2026-12-04|EC|Tamworth|Altrincham|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 3,
+  "ac": 3,
+  "hy": 4,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.659Z"
+ },
+ "2026-12-04|EC|Worthing|Boston Utd|y_over_2.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 5,
+  "ac": 7,
+  "hy": 7,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.659Z"
+ },
+ "2026-12-04|F1|Lens|Le Havre|y_under_5.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 1,
+  "hc": 9,
+  "ac": 4,
+  "hy": 3,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.659Z"
+ },
+ "2026-12-04|F1|Paris FC|Le Mans|y_over_2.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 0,
+  "hc": 5,
+  "ac": 1,
+  "hy": 5,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.659Z"
+ },
+ "2026-12-04|F1|Troyes|Lyon|y_under_5.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 2,
+  "hc": 7,
+  "ac": 1,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.659Z"
+ },
+ "2026-12-04|F2|Annecy|Laval|y_under_5.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 3,
+  "hc": 3,
+  "ac": 5,
+  "hy": 3,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.659Z"
+ },
+ "2026-12-04|F2|Boulogne|Pau FC|y_over_2.5": {
+  "hit": true,
+  "hg": 4,
+  "ag": 3,
+  "hc": 3,
+  "ac": 2,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.659Z"
+ },
+ "2026-12-04|F2|Grenoble|Guingamp|y_under_5.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 2,
+  "hc": 5,
+  "ac": 6,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.659Z"
+ },
+ "2026-12-04|F2|Dunkerque|Red Star|y_under_5.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 2,
+  "hc": 1,
+  "ac": 5,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.659Z"
+ },
+ "2026-12-04|G1|Asteras Tripolis|Kifisia|y_over_3.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 4,
+  "hc": 5,
+  "ac": 4,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.659Z"
+ },
+ "2026-12-04|I1|Napoli|Lecce|y_under_4.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 1,
+  "hc": 12,
+  "ac": 3,
+  "hy": 0,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.660Z"
+ },
+ "2026-12-04|I1|Lazio|Atalanta|y_under_5.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 2,
+  "hc": 8,
+  "ac": 3,
+  "hy": 1,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.660Z"
+ },
+ "2026-12-04|I2|Modena|Arezzo|y_under_5.5": {
+  "hit": false,
+  "hg": 3,
+  "ag": 0,
+  "hc": 7,
+  "ac": 3,
+  "hy": 4,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.660Z"
+ },
+ "2026-12-04|I2|Padova|Vicenza|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 4,
+  "ac": 5,
+  "hy": 3,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.660Z"
+ },
+ "2026-12-04|I2|Juve Stabia|Benevento|y_over_2.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 5,
+  "ac": 3,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.660Z"
+ },
+ "2026-12-04|I2|Cremonese|Catanzaro|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 3,
+  "ac": 6,
+  "hy": 1,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.660Z"
+ },
+ "2026-12-04|N1|Telstar|Groningen|y_under_4.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 3,
+  "ac": 5,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.660Z"
+ },
+ "2026-12-04|N1|For Sittard|Zwolle|y_under_4.5": {
+  "hit": false,
+  "hg": 0,
+  "ag": 0,
+  "hc": 6,
+  "ac": 8,
+  "hy": 4,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.660Z"
+ },
+ "2026-12-04|N1|Heerenveen|Cambuur|y_under_4.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 8,
+  "ac": 9,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.660Z"
+ },
+ "2026-12-04|N1|Ajax|Utrecht|y_under_5.5": {
+  "hit": true,
+  "hg": 4,
+  "ag": 0,
+  "hc": 11,
+  "ac": 3,
+  "hy": 1,
+  "ay": 0,
+  "at": "2026-12-08T19:26:42.660Z"
+ },
+ "2026-12-04|P1|Nacional|Benfica|y_over_2.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 4,
+  "hc": 2,
+  "ac": 4,
+  "hy": 4,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.660Z"
+ },
+ "2026-12-04|P1|Estrela|Gil Vicente|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 1,
+  "ac": 7,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.660Z"
+ },
+ "2026-12-04|SC0|Dundee|Falkirk|y_under_5.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 6,
+  "ac": 6,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.660Z"
+ },
+ "2026-12-04|SC1|Morton|Inverness C|y_under_5.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 2,
+  "hc": 4,
+  "ac": 7,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.660Z"
+ },
+ "2026-12-04|SC1|Queens Park|Arbroath|y_under_5.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 3,
+  "hc": 4,
+  "ac": 6,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.660Z"
+ },
+ "2026-12-04|SC1|Stenhousemuir|Ayr|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 2,
+  "ac": 5,
+  "hy": 7,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.661Z"
+ },
+ "2026-12-04|SC3|Dumbarton|Stranraer|y_under_5.5": {
+  "hit": false,
+  "hg": 0,
+  "ag": 2,
+  "hc": 3,
+  "ac": 5,
+  "hy": 3,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.661Z"
+ },
+ "2026-12-04|SC3|Forfar|Clyde|y_under_5.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 4,
+  "hc": 6,
+  "ac": 10,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.661Z"
+ },
+ "2026-12-04|SP1|Vallecano|Levante|y_over_2.5": {
+  "hit": false,
+  "hg": 2,
+  "ag": 1,
+  "hc": 10,
+  "ac": 6,
+  "hy": 2,
+  "ay": 0,
+  "at": "2026-12-08T19:26:42.661Z"
+ },
+ "2026-12-04|SP1|Villarreal|Sociedad|y_over_2.5": {
+  "hit": false,
+  "hg": 3,
+  "ag": 1,
+  "hc": 8,
+  "ac": 6,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.661Z"
+ },
+ "2026-12-04|SP1|Osasuna|Elche|y_over_2.5": {
+  "hit": false,
+  "hg": 2,
+  "ag": 0,
+  "hc": 1,
+  "ac": 11,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.661Z"
+ },
+ "2026-12-04|SP1|Ath Bilbao|Real Madrid|y_under_5.5": {
+  "hit": false,
+  "hg": 1,
+  "ag": 1,
+  "hc": 8,
+  "ac": 4,
+  "hy": 6,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.661Z"
+ },
+ "2026-12-04|SP2|Sociedad B|Leganes|y_over_3.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 5,
+  "ac": 4,
+  "hy": 4,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.661Z"
+ },
+ "2026-12-04|SP2|Andorra|Oviedo|y_over_3.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 7,
+  "ac": 8,
+  "hy": 1,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.661Z"
+ },
+ "2026-12-04|SP2|Celta B|Mallorca|y_over_3.5": {
+  "hit": false,
+  "hg": 0,
+  "ag": 1,
+  "hc": 2,
+  "ac": 7,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.661Z"
+ },
+ "2026-12-04|T1|Buyuksehyr|Fenerbahce|y_over_2.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 2,
+  "hc": 5,
+  "ac": 9,
+  "hy": 4,
+  "ay": 0,
+  "at": "2026-12-08T19:26:42.661Z"
+ },
+ "2026-12-04|T1|Besiktas|Samsunspor|y_over_2.5": {
+  "hit": true,
+  "hg": 6,
+  "ag": 2,
+  "hc": 11,
+  "ac": 2,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.661Z"
+ },
+ "2026-12-04|D1|Freiburg|Hoffenheim|g_over_1.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 3,
+  "ac": 5,
+  "hy": 3,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.661Z"
+ },
+ "2026-12-04|D1|Ein Frankfurt|Werder Bremen|g_over_1.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 13,
+  "ac": 1,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.661Z"
+ },
+ "2026-12-04|E0|Man United|Coventry|g_over_1.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 1,
+  "hc": 4,
+  "ac": 5,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.661Z"
+ },
+ "2026-12-04|E1|Sheffield United|West Ham|g_over_1.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 1,
+  "ac": 7,
+  "hy": 2,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.661Z"
+ },
+ "2026-12-04|EC|Southend|Harrogate|g_over_1.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 4,
+  "ac": 6,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.661Z"
+ },
+ "2026-12-04|G1|Kalamata|Levadeiakos|g_over_1.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 1,
+  "hc": 2,
+  "ac": 9,
+  "hy": 0,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.662Z"
+ },
+ "2026-12-04|P1|Santa Clara|Porto|g_under_3.5": {
+  "hit": false,
+  "hg": 2,
+  "ag": 2,
+  "hc": 5,
+  "ac": 12,
+  "hy": 4,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.662Z"
+ },
+ "2026-12-04|SC1|Partick|Dunfermline|g_under_3.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 1,
+  "ac": 2,
+  "hy": 5,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.662Z"
+ },
+ "2026-12-04|SC3|Stirling|Edinburgh City|g_over_1.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 2,
+  "hc": 3,
+  "ac": 4,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.662Z"
+ },
+ "2026-12-04|SP1|Santander|La Coruna|g_over_1.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 2,
+  "hc": 7,
+  "ac": 11,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.662Z"
+ },
+ "2026-12-04|T1|Galatasaray|Rizespor|g_over_1.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 2,
+  "hc": 7,
+  "ac": 5,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.662Z"
+ },
+ "2026-12-04|T1|Buyuksehyr|Fenerbahce|g_over_1.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 2,
+  "hc": 5,
+  "ac": 9,
+  "hy": 4,
+  "ay": 0,
+  "at": "2026-12-08T19:26:42.662Z"
+ },
+ "2026-12-04|D1|Augsburg|FC Koln|g_over_1.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 7,
+  "ac": 2,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.662Z"
+ },
+ "2026-12-04|D2|Bielefeld|Dresden|g_over_1.5": {
+  "hit": false,
+  "hg": 0,
+  "ag": 0,
+  "hc": 8,
+  "ac": 1,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.662Z"
+ },
+ "2026-12-04|D2|St Pauli|Heidenheim|g_over_1.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 12,
+  "ac": 7,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.662Z"
+ },
+ "2026-12-04|E0|Chelsea|Liverpool|g_over_1.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 0,
+  "hc": 7,
+  "ac": 3,
+  "hy": 4,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.662Z"
+ },
+ "2026-12-04|E0|Aston Villa|Crystal Palace|g_over_1.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 3,
+  "hc": 12,
+  "ac": 0,
+  "hy": 1,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.662Z"
+ },
+ "2026-12-04|E0|Leeds|Ipswich|g_over_1.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 3,
+  "ac": 2,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.662Z"
+ },
+ "2026-12-04|E0|Brentford|Man City|g_over_1.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 7,
+  "ac": 4,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.663Z"
+ },
+ "2026-12-04|E0|Everton|Fulham|g_under_3.5": {
+  "hit": false,
+  "hg": 2,
+  "ag": 2,
+  "hc": 11,
+  "ac": 5,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.663Z"
+ },
+ "2026-12-04|E1|Charlton|Birmingham|g_under_3.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 6,
+  "ac": 3,
+  "hy": 3,
+  "ay": 0,
+  "at": "2026-12-08T19:26:42.663Z"
+ },
+ "2026-12-04|E1|Norwich|Wrexham|g_over_1.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 3,
+  "ac": 3,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.663Z"
+ },
+ "2026-12-04|E1|Portsmouth|West Brom|g_under_3.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 2,
+  "hc": 6,
+  "ac": 5,
+  "hy": 5,
+  "ay": 0,
+  "at": "2026-12-08T19:26:42.663Z"
+ },
+ "2026-12-04|E2|Peterboro|Oxford|g_over_1.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 2,
+  "ac": 3,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.663Z"
+ },
+ "2026-12-04|EC|Wealdstone|Woking|g_over_1.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 9,
+  "ac": 0,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.663Z"
+ },
+ "2026-12-04|EC|Aldershot|Forest Green|g_over_1.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 5,
+  "hc": 5,
+  "ac": 10,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.663Z"
+ },
+ "2026-12-04|EC|Solihull|Eastleigh|g_over_1.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 4,
+  "ac": 3,
+  "hy": 0,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.663Z"
+ },
+ "2026-12-04|EC|Tamworth|Altrincham|g_over_1.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 3,
+  "ac": 3,
+  "hy": 4,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.663Z"
+ },
+ "2026-12-04|F1|Paris FC|Le Mans|g_over_1.5": {
+  "hit": false,
+  "hg": 0,
+  "ag": 0,
+  "hc": 5,
+  "ac": 1,
+  "hy": 5,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.663Z"
+ },
+ "2026-12-04|F2|Montpellier|Nantes|g_under_3.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 10,
+  "ac": 1,
+  "hy": 3,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.663Z"
+ },
+ "2026-12-04|I1|Monza|Como|g_over_1.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 1,
+  "ac": 5,
+  "hy": 1,
+  "ay": 0,
+  "at": "2026-12-08T19:26:42.663Z"
+ },
+ "2026-12-04|I2|Cremonese|Catanzaro|g_over_1.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 3,
+  "ac": 6,
+  "hy": 1,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.663Z"
+ },
+ "2026-12-04|N1|Telstar|Groningen|g_over_1.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 3,
+  "ac": 5,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.663Z"
+ },
+ "2026-12-04|N1|Sparta Rotterdam|Nijmegen|g_over_1.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 3,
+  "hc": 3,
+  "ac": 5,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.663Z"
+ },
+ "2026-12-04|N1|Go Ahead Eagles|Twente|g_over_1.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 2,
+  "hc": 7,
+  "ac": 4,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.663Z"
+ },
+ "2026-12-04|SC1|Morton|Inverness C|g_over_1.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 2,
+  "hc": 4,
+  "ac": 7,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.664Z"
+ },
+ "2026-12-04|SC1|Queens Park|Arbroath|g_under_3.5": {
+  "hit": false,
+  "hg": 1,
+  "ag": 3,
+  "hc": 4,
+  "ac": 6,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.664Z"
+ },
+ "2026-12-04|SC2|Queen of Sth|Montrose|g_over_1.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 8,
+  "ac": 3,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.664Z"
+ },
+ "2026-12-04|SC3|Elgin|Annan Athletic|g_over_1.5": {
+  "hit": false,
+  "hg": 1,
+  "ag": 0,
+  "hc": 4,
+  "ac": 3,
+  "hy": 2,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.664Z"
+ },
+ "2026-12-04|SP1|Alaves|Espanol|g_under_3.5": {
+  "hit": false,
+  "hg": 2,
+  "ag": 2,
+  "hc": 9,
+  "ac": 7,
+  "hy": 4,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.664Z"
+ },
+ "2026-12-04|SP2|Sabadell|Eibar|g_under_2.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 0,
+  "hc": 10,
+  "ac": 3,
+  "hy": 0,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.664Z"
+ },
+ "2026-12-04|SP2|Castellon|Almeria|g_over_1.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 5,
+  "ac": 4,
+  "hy": 5,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.664Z"
+ },
+ "2026-12-04|T1|Erzurumspor|Kocaelispor|g_under_2.5": {
+  "hit": false,
+  "hg": 2,
+  "ag": 2,
+  "hc": 5,
+  "ac": 6,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.664Z"
+ },
+ "2026-12-04|T1|Besiktas|Samsunspor|g_over_1.5": {
+  "hit": true,
+  "hg": 6,
+  "ag": 2,
+  "hc": 11,
+  "ac": 2,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.664Z"
+ },
+ "2026-12-04|D2|Cottbus|Osnabruck|c_over_7.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 5,
+  "ac": 9,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.664Z"
+ },
+ "2026-12-04|D2|St Pauli|Heidenheim|c_over_7.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 12,
+  "ac": 7,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.664Z"
+ },
+ "2026-12-04|E1|Cardiff|Lincoln|c_over_7.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 2,
+  "hc": 2,
+  "ac": 9,
+  "hy": 4,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.664Z"
+ },
+ "2026-12-04|E3|Walsall|Crawley Town|c_over_7.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 2,
+  "hc": 16,
+  "ac": 8,
+  "hy": 0,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.664Z"
+ },
+ "2026-12-04|EC|Aldershot|Forest Green|c_over_7.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 5,
+  "hc": 5,
+  "ac": 10,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.665Z"
+ },
+ "2026-12-04|SP1|Santander|La Coruna|c_over_8.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 2,
+  "hc": 7,
+  "ac": 11,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.665Z"
+ },
+ "2026-12-04|D1|Union Berlin|Hamburg|g_under_3.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 2,
+  "hc": 3,
+  "ac": 4,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.665Z"
+ },
+ "2026-12-04|D2|Kaiserslautern|Greuther Furth|g_over_1.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 2,
+  "hc": 10,
+  "ac": 6,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.665Z"
+ },
+ "2026-12-04|D2|Karlsruhe|Holstein Kiel|g_over_1.5": {
+  "hit": false,
+  "hg": 0,
+  "ag": 1,
+  "hc": 6,
+  "ac": 4,
+  "hy": 0,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.665Z"
+ },
+ "2026-12-04|D2|Nurnberg|Bochum|g_over_1.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 3,
+  "hc": 8,
+  "ac": 2,
+  "hy": 5,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.665Z"
+ },
+ "2026-12-04|D2|Darmstadt|Braunschweig|g_over_1.5": {
+  "hit": false,
+  "hg": 1,
+  "ag": 0,
+  "hc": 2,
+  "ac": 7,
+  "hy": 4,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.665Z"
+ },
+ "2026-12-04|E0|Bournemouth|Hull|g_under_3.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 2,
+  "hc": 13,
+  "ac": 2,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.665Z"
+ },
+ "2026-12-04|E1|Bolton|Blackburn|g_over_1.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 1,
+  "hc": 6,
+  "ac": 4,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.665Z"
+ },
+ "2026-12-04|E1|Bristol City|Swansea|g_under_3.5": {
+  "hit": false,
+  "hg": 2,
+  "ag": 4,
+  "hc": 4,
+  "ac": 7,
+  "hy": 4,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.665Z"
+ },
+ "2026-12-04|E1|Middlesbrough|Derby|g_over_1.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 4,
+  "ac": 0,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.665Z"
+ },
+ "2026-12-04|E1|Watford|Millwall|g_under_3.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 2,
+  "hc": 5,
+  "ac": 3,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.665Z"
+ },
+ "2026-12-04|E1|Cardiff|Lincoln|g_over_1.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 2,
+  "hc": 2,
+  "ac": 9,
+  "hy": 4,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.665Z"
+ },
+ "2026-12-04|E1|Wolves|Southampton|g_over_1.5": {
+  "hit": true,
+  "hg": 4,
+  "ag": 1,
+  "hc": 6,
+  "ac": 6,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.665Z"
+ },
+ "2026-12-04|E1|Burnley|Preston|g_over_1.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 5,
+  "ac": 5,
+  "hy": 2,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.665Z"
+ },
+ "2026-12-04|F1|Toulouse|Paris SG|g_over_1.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 2,
+  "hc": 5,
+  "ac": 8,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.665Z"
+ },
+ "2026-12-04|F1|Lille|Auxerre|g_under_3.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 9,
+  "ac": 3,
+  "hy": 2,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.665Z"
+ },
+ "2026-12-04|F1|Strasbourg|Lorient|g_over_1.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 2,
+  "hc": 10,
+  "ac": 3,
+  "hy": 0,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.665Z"
+ },
+ "2026-12-04|F2|Boulogne|Pau FC|g_under_3.5": {
+  "hit": false,
+  "hg": 4,
+  "ag": 3,
+  "hc": 3,
+  "ac": 2,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.666Z"
+ },
+ "2026-12-04|F2|Clermont|Metz|g_over_1.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 3,
+  "hc": 3,
+  "ac": 4,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.666Z"
+ },
+ "2026-12-04|F2|Dunkerque|Red Star|g_over_1.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 2,
+  "hc": 1,
+  "ac": 5,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.666Z"
+ },
+ "2026-12-04|G1|Asteras Tripolis|Kifisia|g_under_3.5": {
+  "hit": false,
+  "hg": 1,
+  "ag": 4,
+  "hc": 5,
+  "ac": 4,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.666Z"
+ },
+ "2026-12-04|G1|Panathinaikos|Aris|g_under_3.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 7,
+  "ac": 5,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.666Z"
+ },
+ "2026-12-04|I1|Genoa|Torino|g_under_3.5": {
+  "hit": false,
+  "hg": 2,
+  "ag": 2,
+  "hc": 5,
+  "ac": 2,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.666Z"
+ },
+ "2026-12-04|I1|Lazio|Atalanta|g_over_1.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 2,
+  "hc": 8,
+  "ac": 3,
+  "hy": 1,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.666Z"
+ },
+ "2026-12-04|I2|Cesena|Carrarese|g_under_3.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 2,
+  "hc": 7,
+  "ac": 4,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.666Z"
+ },
+ "2026-12-04|I2|Padova|Vicenza|g_over_1.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 4,
+  "ac": 5,
+  "hy": 3,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.666Z"
+ },
+ "2026-12-04|I2|Juve Stabia|Benevento|g_under_3.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 5,
+  "ac": 3,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.666Z"
+ },
+ "2026-12-04|I2|Avellino|Sudtirol|g_under_3.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 3,
+  "ac": 2,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.666Z"
+ },
+ "2026-12-04|N1|For Sittard|Zwolle|g_over_1.5": {
+  "hit": false,
+  "hg": 0,
+  "ag": 0,
+  "hc": 6,
+  "ac": 8,
+  "hy": 4,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.666Z"
+ },
+ "2026-12-04|P1|Estrela|Gil Vicente|g_under_3.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 1,
+  "ac": 7,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.666Z"
+ },
+ "2026-12-04|P1|Rio Ave|Casa Pia|g_under_3.5": {
+  "hit": false,
+  "hg": 2,
+  "ag": 2,
+  "hc": 0,
+  "ac": 4,
+  "hy": 4,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.666Z"
+ },
+ "2026-12-04|SC0|Dundee|Falkirk|g_over_1.5": {
+  "hit": false,
+  "hg": 1,
+  "ag": 0,
+  "hc": 6,
+  "ac": 6,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.666Z"
+ },
+ "2026-12-04|SC0|Motherwell|Kilmarnock|g_over_1.5": {
+  "hit": false,
+  "hg": 0,
+  "ag": 1,
+  "hc": 5,
+  "ac": 1,
+  "hy": 3,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.666Z"
+ },
+ "2026-12-04|SC0|St Mirren|Hearts|g_over_1.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 5,
+  "hc": 4,
+  "ac": 5,
+  "hy": 4,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.666Z"
+ },
+ "2026-12-04|SC1|Livingston|Raith Rvs|g_under_3.5": {
+  "hit": false,
+  "hg": 3,
+  "ag": 1,
+  "hc": 4,
+  "ac": 1,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.667Z"
+ },
+ "2026-12-04|SC1|Stenhousemuir|Ayr|g_under_3.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 2,
+  "ac": 5,
+  "hy": 7,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.667Z"
+ },
+ "2026-12-04|SC2|Airdrie Utd|Peterhead|g_under_3.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 0,
+  "hc": 4,
+  "ac": 5,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.667Z"
+ },
+ "2026-12-04|SC2|Hamilton|East Kilbride|g_over_1.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 3,
+  "ac": 7,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.667Z"
+ },
+ "2026-12-04|SC3|Dumbarton|Stranraer|g_under_3.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 2,
+  "hc": 3,
+  "ac": 5,
+  "hy": 3,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.667Z"
+ },
+ "2026-12-04|SC3|Forfar|Clyde|g_over_1.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 4,
+  "hc": 6,
+  "ac": 10,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.667Z"
+ },
+ "2026-12-04|SC3|Kelty Hearts|Spartans|g_over_1.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 6,
+  "ac": 10,
+  "hy": 0,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.667Z"
+ },
+ "2026-12-04|SP2|Andorra|Oviedo|g_over_1.5": {
+  "hit": false,
+  "hg": 1,
+  "ag": 0,
+  "hc": 7,
+  "ac": 8,
+  "hy": 1,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.667Z"
+ },
+ "2026-12-04|SP2|Tenerife|Eldense|g_under_3.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 5,
+  "ac": 5,
+  "hy": 5,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.667Z"
+ },
+ "2026-12-04|SP2|Celta B|Mallorca|g_under_3.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 1,
+  "hc": 2,
+  "ac": 7,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.667Z"
+ },
+ "2026-12-04|T1|Konyaspor|Gaziantep|g_under_3.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 3,
+  "ac": 8,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.667Z"
+ },
+ "2026-12-04|T1|Genclerbirligi|Eyupspor|g_under_3.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 0,
+  "hc": 10,
+  "ac": 4,
+  "hy": 4,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.667Z"
+ },
+ "2026-12-04|SP1|Ath Bilbao|Real Madrid|g_over_1.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 8,
+  "ac": 4,
+  "hy": 6,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.667Z"
+ },
+ "2026-12-04|SP2|Sociedad B|Leganes|g_under_3.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 5,
+  "ac": 4,
+  "hy": 4,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.667Z"
+ },
+ "2026-12-04|E1|Stoke|QPR|g_under_3.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 4,
+  "ac": 6,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.667Z"
+ },
+ "2026-12-04|D2|Cottbus|Osnabruck|g_over_1.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 5,
+  "ac": 9,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.667Z"
+ },
+ "2026-12-04|D1|Freiburg|Hoffenheim|dc_1x": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 3,
+  "ac": 5,
+  "hy": 3,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.668Z"
+ },
+ "2026-12-04|D1|Ein Frankfurt|Werder Bremen|dc_12": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 13,
+  "ac": 1,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.668Z"
+ },
+ "2026-12-04|D2|Bielefeld|Dresden|dc_12": {
+  "hit": false,
+  "hg": 0,
+  "ag": 0,
+  "hc": 8,
+  "ac": 1,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.668Z"
+ },
+ "2026-12-04|D2|Kaiserslautern|Greuther Furth|dc_12": {
+  "hit": true,
+  "hg": 3,
+  "ag": 2,
+  "hc": 10,
+  "ac": 6,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.668Z"
+ },
+ "2026-12-04|D2|Nurnberg|Bochum|dc_1x": {
+  "hit": false,
+  "hg": 1,
+  "ag": 3,
+  "hc": 8,
+  "ac": 2,
+  "hy": 5,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.668Z"
+ },
+ "2026-12-04|D2|Darmstadt|Braunschweig|dc_1x": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 2,
+  "ac": 7,
+  "hy": 4,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.668Z"
+ },
+ "2026-12-04|E0|Aston Villa|Crystal Palace|dc_12": {
+  "hit": false,
+  "hg": 3,
+  "ag": 3,
+  "hc": 12,
+  "ac": 0,
+  "hy": 1,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.668Z"
+ },
+ "2026-12-04|E0|Newcastle|Sunderland|dc_1x": {
+  "hit": false,
+  "hg": 0,
+  "ag": 1,
+  "hc": 16,
+  "ac": 0,
+  "hy": 3,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.668Z"
+ },
+ "2026-12-04|E1|Sheffield United|West Ham|dc_12": {
+  "hit": false,
+  "hg": 1,
+  "ag": 1,
+  "hc": 1,
+  "ac": 7,
+  "hy": 2,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.668Z"
+ },
+ "2026-12-04|E1|Cardiff|Lincoln|dc_1x": {
+  "hit": true,
+  "hg": 3,
+  "ag": 2,
+  "hc": 2,
+  "ac": 9,
+  "hy": 4,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.668Z"
+ },
+ "2026-12-04|E1|Norwich|Wrexham|dc_12": {
+  "hit": false,
+  "hg": 1,
+  "ag": 1,
+  "hc": 3,
+  "ac": 3,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.668Z"
+ },
+ "2026-12-04|E2|Peterboro|Oxford|dc_x2": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 2,
+  "ac": 3,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.668Z"
+ },
+ "2026-12-04|EC|Wealdstone|Woking|dc_12": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 9,
+  "ac": 0,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.668Z"
+ },
+ "2026-12-04|EC|Aldershot|Forest Green|dc_12": {
+  "hit": true,
+  "hg": 2,
+  "ag": 5,
+  "hc": 5,
+  "ac": 10,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.668Z"
+ },
+ "2026-12-04|EC|Solihull|Eastleigh|dc_12": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 4,
+  "ac": 3,
+  "hy": 0,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.668Z"
+ },
+ "2026-12-04|EC|Southend|Harrogate|dc_12": {
+  "hit": false,
+  "hg": 1,
+  "ag": 1,
+  "hc": 4,
+  "ac": 6,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.668Z"
+ },
+ "2026-12-04|EC|Tamworth|Altrincham|dc_12": {
+  "hit": false,
+  "hg": 1,
+  "ag": 1,
+  "hc": 3,
+  "ac": 3,
+  "hy": 4,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.668Z"
+ },
+ "2026-12-04|F1|Paris FC|Le Mans|dc_1x": {
+  "hit": true,
+  "hg": 0,
+  "ag": 0,
+  "hc": 5,
+  "ac": 1,
+  "hy": 5,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.669Z"
+ },
+ "2026-12-04|F2|Annecy|Laval|dc_1x": {
+  "hit": true,
+  "hg": 3,
+  "ag": 3,
+  "hc": 3,
+  "ac": 5,
+  "hy": 3,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.669Z"
+ },
+ "2026-12-04|F2|Annecy|Laval|dc_12": {
+  "hit": false,
+  "hg": 3,
+  "ag": 3,
+  "hc": 3,
+  "ac": 5,
+  "hy": 3,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.669Z"
+ },
+ "2026-12-04|F2|Clermont|Metz|dc_12": {
+  "hit": true,
+  "hg": 0,
+  "ag": 3,
+  "hc": 3,
+  "ac": 4,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.669Z"
+ },
+ "2026-12-04|F2|Dunkerque|Red Star|dc_12": {
+  "hit": true,
+  "hg": 3,
+  "ag": 2,
+  "hc": 1,
+  "ac": 5,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.669Z"
+ },
+ "2026-12-04|F2|St Etienne|Nancy|dc_12": {
+  "hit": false,
+  "hg": 0,
+  "ag": 0,
+  "hc": 5,
+  "ac": 2,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.669Z"
+ },
+ "2026-12-04|I1|Bologna|Roma|dc_x2": {
+  "hit": false,
+  "hg": 1,
+  "ag": 0,
+  "hc": 3,
+  "ac": 10,
+  "hy": 1,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.669Z"
+ },
+ "2026-12-04|I1|Bologna|Roma|dc_12": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 3,
+  "ac": 10,
+  "hy": 1,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.669Z"
+ },
+ "2026-12-04|I2|Modena|Arezzo|dc_12": {
+  "hit": true,
+  "hg": 3,
+  "ag": 0,
+  "hc": 7,
+  "ac": 3,
+  "hy": 4,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.669Z"
+ },
+ "2026-12-04|I2|Padova|Vicenza|dc_1x": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 4,
+  "ac": 5,
+  "hy": 3,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.669Z"
+ },
+ "2026-12-04|I2|Avellino|Sudtirol|dc_1x": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 3,
+  "ac": 2,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.669Z"
+ },
+ "2026-12-04|N1|Sparta Rotterdam|Nijmegen|dc_12": {
+  "hit": true,
+  "hg": 0,
+  "ag": 3,
+  "hc": 3,
+  "ac": 5,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.669Z"
+ },
+ "2026-12-04|N1|AZ Alkmaar|PSV Eindhoven|dc_x2": {
+  "hit": true,
+  "hg": 1,
+  "ag": 2,
+  "hc": 6,
+  "ac": 5,
+  "hy": 6,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.669Z"
+ },
+ "2026-12-04|P1|Sp Braga|Arouca|dc_12": {
+  "hit": true,
+  "hg": 3,
+  "ag": 2,
+  "hc": 7,
+  "ac": 3,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.669Z"
+ },
+ "2026-12-04|SC0|Dundee|Falkirk|dc_12": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 6,
+  "ac": 6,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.669Z"
+ },
+ "2026-12-04|SC0|Motherwell|Kilmarnock|dc_12": {
+  "hit": true,
+  "hg": 0,
+  "ag": 1,
+  "hc": 5,
+  "ac": 1,
+  "hy": 3,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.669Z"
+ },
+ "2026-12-04|SC0|St Mirren|Hearts|dc_12": {
+  "hit": true,
+  "hg": 0,
+  "ag": 5,
+  "hc": 4,
+  "ac": 5,
+  "hy": 4,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.670Z"
+ },
+ "2026-12-04|SC1|Partick|Dunfermline|dc_1x": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 1,
+  "ac": 2,
+  "hy": 5,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.670Z"
+ },
+ "2026-12-04|SC1|Stenhousemuir|Ayr|dc_1x": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 2,
+  "ac": 5,
+  "hy": 7,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.670Z"
+ },
+ "2026-12-04|SC2|Queen of Sth|Montrose|dc_12": {
+  "hit": false,
+  "hg": 1,
+  "ag": 1,
+  "hc": 8,
+  "ac": 3,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.670Z"
+ },
+ "2026-12-04|SC3|Dumbarton|Stranraer|dc_x2": {
+  "hit": true,
+  "hg": 0,
+  "ag": 2,
+  "hc": 3,
+  "ac": 5,
+  "hy": 3,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.670Z"
+ },
+ "2026-12-04|SC3|Elgin|Annan Athletic|dc_1x": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 4,
+  "ac": 3,
+  "hy": 2,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.670Z"
+ },
+ "2026-12-04|SC3|Elgin|Annan Athletic|dc_12": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 4,
+  "ac": 3,
+  "hy": 2,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.670Z"
+ },
+ "2026-12-04|SC3|Stirling|Edinburgh City|dc_12": {
+  "hit": true,
+  "hg": 1,
+  "ag": 2,
+  "hc": 3,
+  "ac": 4,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.670Z"
+ },
+ "2026-12-04|SP1|Ath Bilbao|Real Madrid|dc_x2": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 8,
+  "ac": 4,
+  "hy": 6,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.670Z"
+ },
+ "2026-12-04|SP2|Castellon|Almeria|dc_12": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 5,
+  "ac": 4,
+  "hy": 5,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.670Z"
+ },
+ "2026-12-04|T1|Buyuksehyr|Fenerbahce|dc_12": {
+  "hit": false,
+  "hg": 2,
+  "ag": 2,
+  "hc": 5,
+  "ac": 9,
+  "hy": 4,
+  "ay": 0,
+  "at": "2026-12-08T19:26:42.670Z"
+ },
+ "2026-12-04|T1|Genclerbirligi|Eyupspor|dc_1x": {
+  "hit": true,
+  "hg": 0,
+  "ag": 0,
+  "hc": 10,
+  "ac": 4,
+  "hy": 4,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.671Z"
+ },
+ "2026-12-04|D1|Augsburg|FC Koln|dc_12": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 7,
+  "ac": 2,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.671Z"
+ },
+ "2026-12-04|E0|Newcastle|Sunderland|g_under_3.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 1,
+  "hc": 16,
+  "ac": 0,
+  "hy": 3,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.671Z"
+ },
+ "2026-12-04|T1|Konyaspor|Gaziantep|dc_1x": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 3,
+  "ac": 8,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.671Z"
+ },
+ "2026-12-04|F1|Troyes|Lyon|dc_12": {
+  "hit": true,
+  "hg": 1,
+  "ag": 2,
+  "hc": 7,
+  "ac": 1,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.671Z"
+ },
+ "2026-12-04|EC|Gateshead|Hornchurch|g_under_3.5": {
+  "hit": false,
+  "hg": 3,
+  "ag": 2,
+  "hc": 7,
+  "ac": 0,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.671Z"
+ },
+ "2026-12-04|D2|Hannover|Hertha|c_over_7.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 3,
+  "hc": 6,
+  "ac": 2,
+  "hy": 4,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.671Z"
+ },
+ "2026-12-04|F1|Strasbourg|Lorient|c_under_11.5": {
+  "hit": false,
+  "hg": 0,
+  "ag": 2,
+  "hc": 10,
+  "ac": 3,
+  "hy": 0,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.671Z"
+ },
+ "2026-12-04|SC0|Aberdeen|Dundee United|c_over_7.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 2,
+  "hc": 8,
+  "ac": 9,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.671Z"
+ },
+ "2026-12-04|SC1|Livingston|Raith Rvs|c_under_11.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 1,
+  "hc": 4,
+  "ac": 1,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.671Z"
+ },
+ "2026-12-04|SP1|Osasuna|Elche|c_under_11.5": {
+  "hit": false,
+  "hg": 2,
+  "ag": 0,
+  "hc": 1,
+  "ac": 11,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.671Z"
+ },
+ "2026-12-04|F2|Grenoble|Guingamp|g_under_3.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 2,
+  "hc": 5,
+  "ac": 6,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.671Z"
+ },
+ "2026-12-04|SC2|Alloa|Cove Rangers|g_under_3.5": {
+  "hit": false,
+  "hg": 1,
+  "ag": 3,
+  "hc": 4,
+  "ac": 2,
+  "hy": 0,
+  "ay": 0,
+  "at": "2026-12-08T19:26:42.671Z"
+ },
+ "2026-12-04|E0|Nott'm Forest|Brighton|g_under_3.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 0,
+  "hc": 5,
+  "ac": 4,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.671Z"
+ },
+ "2026-12-04|SC0|Aberdeen|Dundee United|g_over_1.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 2,
+  "hc": 8,
+  "ac": 9,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.671Z"
+ },
+ "2026-12-04|SP1|Vallecano|Levante|g_under_3.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 10,
+  "ac": 6,
+  "hy": 2,
+  "ay": 0,
+  "at": "2026-12-08T19:26:42.672Z"
+ },
+ "2026-12-04|E0|Chelsea|Liverpool|dc_12": {
+  "hit": true,
+  "hg": 3,
+  "ag": 0,
+  "hc": 7,
+  "ac": 3,
+  "hy": 4,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.672Z"
+ },
+ "2026-12-04|D1|Augsburg|FC Koln|y_over_2.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 7,
+  "ac": 2,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.672Z"
+ },
+ "2026-12-04|D2|St Pauli|Heidenheim|y_over_2.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 12,
+  "ac": 7,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.672Z"
+ },
+ "2026-12-04|E0|Nott'm Forest|Brighton|y_over_2.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 0,
+  "hc": 5,
+  "ac": 4,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.672Z"
+ },
+ "2026-12-04|E0|Nott'm Forest|Brighton|y_under_5.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 0,
+  "hc": 5,
+  "ac": 4,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.672Z"
+ },
+ "2026-12-04|E0|Everton|Fulham|y_under_4.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 2,
+  "hc": 11,
+  "ac": 5,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.672Z"
+ },
+ "2026-12-04|E1|Bolton|Blackburn|y_under_4.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 1,
+  "hc": 6,
+  "ac": 4,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.672Z"
+ },
+ "2026-12-04|EC|Wealdstone|Woking|y_over_2.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 9,
+  "ac": 0,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.672Z"
+ },
+ "2026-12-04|EC|Gateshead|Hornchurch|y_under_4.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 2,
+  "hc": 7,
+  "ac": 0,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.672Z"
+ },
+ "2026-12-04|F1|Lille|Auxerre|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 9,
+  "ac": 3,
+  "hy": 2,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.672Z"
+ },
+ "2026-12-04|F2|St Etienne|Nancy|y_over_2.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 0,
+  "hc": 5,
+  "ac": 2,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.672Z"
+ },
+ "2026-12-04|G1|Kalamata|Levadeiakos|y_over_3.5": {
+  "hit": false,
+  "hg": 3,
+  "ag": 1,
+  "hc": 2,
+  "ac": 9,
+  "hy": 0,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.672Z"
+ },
+ "2026-12-04|I1|Bologna|Roma|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 3,
+  "ac": 10,
+  "hy": 1,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.672Z"
+ },
+ "2026-12-04|I2|Pisa|Sampdoria|y_over_2.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 13,
+  "ac": 6,
+  "hy": 4,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.672Z"
+ },
+ "2026-12-04|I2|Pisa|Sampdoria|y_under_5.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 13,
+  "ac": 6,
+  "hy": 4,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.672Z"
+ },
+ "2026-12-04|I2|Cesena|Carrarese|y_over_2.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 2,
+  "hc": 7,
+  "ac": 4,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.672Z"
+ },
+ "2026-12-04|I2|Cesena|Carrarese|y_under_5.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 2,
+  "hc": 7,
+  "ac": 4,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.672Z"
+ },
+ "2026-12-04|I2|Avellino|Sudtirol|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 3,
+  "ac": 2,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.672Z"
+ },
+ "2026-12-04|N1|Sparta Rotterdam|Nijmegen|y_over_2.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 3,
+  "hc": 3,
+  "ac": 5,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.673Z"
+ },
+ "2026-12-04|P1|Rio Ave|Casa Pia|y_over_2.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 2,
+  "hc": 0,
+  "ac": 4,
+  "hy": 4,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.673Z"
+ },
+ "2026-12-04|SC0|Aberdeen|Dundee United|y_over_2.5": {
+  "hit": false,
+  "hg": 1,
+  "ag": 2,
+  "hc": 8,
+  "ac": 9,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.673Z"
+ },
+ "2026-12-04|SC1|Partick|Dunfermline|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 1,
+  "ac": 2,
+  "hy": 5,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.673Z"
+ },
+ "2026-12-04|SC2|Alloa|Cove Rangers|y_under_4.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 3,
+  "hc": 4,
+  "ac": 2,
+  "hy": 0,
+  "ay": 0,
+  "at": "2026-12-08T19:26:42.673Z"
+ },
+ "2026-12-04|SC2|Hamilton|East Kilbride|y_over_2.5": {
+  "hit": false,
+  "hg": 1,
+  "ag": 1,
+  "hc": 3,
+  "ac": 7,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.673Z"
+ },
+ "2026-12-04|SC2|Hamilton|East Kilbride|y_under_5.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 3,
+  "ac": 7,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.673Z"
+ },
+ "2026-12-04|SP1|Alaves|Espanol|y_over_3.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 2,
+  "hc": 9,
+  "ac": 7,
+  "hy": 4,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.673Z"
+ },
+ "2026-12-04|T1|Genclerbirligi|Eyupspor|y_under_5.5": {
+  "hit": false,
+  "hg": 0,
+  "ag": 0,
+  "hc": 10,
+  "ac": 4,
+  "hy": 4,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.673Z"
+ },
+ "2026-12-04|E0|Bournemouth|Hull|c_over_7.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 2,
+  "hc": 13,
+  "ac": 2,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.673Z"
+ },
+ "2026-12-04|E0|Brentford|Man City|c_over_7.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 7,
+  "ac": 4,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.673Z"
+ },
+ "2026-12-04|E1|Watford|Millwall|c_over_7.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 2,
+  "hc": 5,
+  "ac": 3,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.673Z"
+ },
+ "2026-12-04|E1|Wolves|Southampton|c_over_7.5": {
+  "hit": true,
+  "hg": 4,
+  "ag": 1,
+  "hc": 6,
+  "ac": 6,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.673Z"
+ },
+ "2026-12-04|EC|Yeovil|Hartlepool|c_over_7.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 3,
+  "hc": 10,
+  "ac": 5,
+  "hy": 0,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.673Z"
+ },
+ "2026-12-04|F2|Boulogne|Pau FC|c_under_11.5": {
+  "hit": true,
+  "hg": 4,
+  "ag": 3,
+  "hc": 3,
+  "ac": 2,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.673Z"
+ },
+ "2026-12-04|I1|Genoa|Torino|c_under_11.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 2,
+  "hc": 5,
+  "ac": 2,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.673Z"
+ },
+ "2026-12-04|I2|Cremonese|Catanzaro|c_under_11.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 3,
+  "ac": 6,
+  "hy": 1,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.673Z"
+ },
+ "2026-12-04|P1|Estrela|Gil Vicente|c_under_11.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 1,
+  "ac": 7,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.673Z"
+ },
+ "2026-12-04|P1|Rio Ave|Casa Pia|c_over_7.5": {
+  "hit": false,
+  "hg": 2,
+  "ag": 2,
+  "hc": 0,
+  "ac": 4,
+  "hy": 4,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.673Z"
+ },
+ "2026-12-04|SC3|Kelty Hearts|Spartans|c_under_11.5": {
+  "hit": false,
+  "hg": 2,
+  "ag": 1,
+  "hc": 6,
+  "ac": 10,
+  "hy": 0,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.674Z"
+ },
+ "2026-12-04|SP1|Vallecano|Levante|c_over_7.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 10,
+  "ac": 6,
+  "hy": 2,
+  "ay": 0,
+  "at": "2026-12-08T19:26:42.674Z"
+ },
+ "2026-12-04|SP1|Osasuna|Elche|c_under_10.5": {
+  "hit": false,
+  "hg": 2,
+  "ag": 0,
+  "hc": 1,
+  "ac": 11,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.674Z"
+ },
+ "2026-12-04|D2|Karlsruhe|Holstein Kiel|dc_12": {
+  "hit": true,
+  "hg": 0,
+  "ag": 1,
+  "hc": 6,
+  "ac": 4,
+  "hy": 0,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.674Z"
+ },
+ "2026-12-04|D2|Hannover|Hertha|dc_12": {
+  "hit": false,
+  "hg": 3,
+  "ag": 3,
+  "hc": 6,
+  "ac": 2,
+  "hy": 4,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.674Z"
+ },
+ "2026-12-04|E1|Bristol City|Swansea|dc_12": {
+  "hit": true,
+  "hg": 2,
+  "ag": 4,
+  "hc": 4,
+  "ac": 7,
+  "hy": 4,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.674Z"
+ },
+ "2026-12-04|E1|Charlton|Birmingham|dc_x2": {
+  "hit": false,
+  "hg": 2,
+  "ag": 1,
+  "hc": 6,
+  "ac": 3,
+  "hy": 3,
+  "ay": 0,
+  "at": "2026-12-08T19:26:42.674Z"
+ },
+ "2026-12-04|E1|Stoke|QPR|dc_12": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 4,
+  "ac": 6,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.674Z"
+ },
+ "2026-12-04|E3|Tranmere|Salford|dc_12": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 10,
+  "ac": 6,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.674Z"
+ },
+ "2026-12-04|EC|Yeovil|Hartlepool|dc_1x": {
+  "hit": false,
+  "hg": 0,
+  "ag": 3,
+  "hc": 10,
+  "ac": 5,
+  "hy": 0,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.674Z"
+ },
+ "2026-12-04|F2|Grenoble|Guingamp|dc_12": {
+  "hit": true,
+  "hg": 1,
+  "ag": 2,
+  "hc": 5,
+  "ac": 6,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.674Z"
+ },
+ "2026-12-04|I1|Lazio|Atalanta|dc_12": {
+  "hit": false,
+  "hg": 2,
+  "ag": 2,
+  "hc": 8,
+  "ac": 3,
+  "hy": 1,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.674Z"
+ },
+ "2026-12-04|I2|Mantova|Ascoli|dc_12": {
+  "hit": false,
+  "hg": 2,
+  "ag": 2,
+  "hc": 8,
+  "ac": 4,
+  "hy": 2,
+  "ay": 0,
+  "at": "2026-12-08T19:26:42.674Z"
+ },
+ "2026-12-04|SC1|Morton|Inverness C|dc_12": {
+  "hit": true,
+  "hg": 1,
+  "ag": 2,
+  "hc": 4,
+  "ac": 7,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.674Z"
+ },
+ "2026-12-04|SC3|Forfar|Clyde|dc_12": {
+  "hit": true,
+  "hg": 1,
+  "ag": 4,
+  "hc": 6,
+  "ac": 10,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.675Z"
+ },
+ "2026-12-04|SP2|Tenerife|Eldense|dc_12": {
+  "hit": false,
+  "hg": 1,
+  "ag": 1,
+  "hc": 5,
+  "ac": 5,
+  "hy": 5,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.675Z"
+ },
+ "2026-12-04|D1|Union Berlin|Hamburg|dc_12": {
+  "hit": true,
+  "hg": 1,
+  "ag": 2,
+  "hc": 3,
+  "ac": 4,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.675Z"
+ },
+ "2026-12-04|E3|Tranmere|Salford|dc_x2": {
+  "hit": false,
+  "hg": 2,
+  "ag": 1,
+  "hc": 10,
+  "ac": 6,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.675Z"
+ },
+ "2026-12-04|E1|Portsmouth|West Brom|c_over_7.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 2,
+  "hc": 6,
+  "ac": 5,
+  "hy": 5,
+  "ay": 0,
+  "at": "2026-12-08T19:26:42.675Z"
+ },
+ "2026-12-04|I2|Mantova|Ascoli|c_over_7.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 2,
+  "hc": 8,
+  "ac": 4,
+  "hy": 2,
+  "ay": 0,
+  "at": "2026-12-08T19:26:42.675Z"
+ },
+ "2026-12-04|I2|Juve Stabia|Benevento|c_over_7.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 5,
+  "ac": 3,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.675Z"
+ },
+ "2026-12-04|SC1|Queens Park|Arbroath|c_under_11.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 3,
+  "hc": 4,
+  "ac": 6,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.675Z"
+ },
+ "2026-12-05|SP1|Barcelona|Celta|dc_1x": {
+  "hit": true,
+  "hg": 4,
+  "ag": 1,
+  "hc": 2,
+  "ac": 3,
+  "hy": 1,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.675Z"
+ },
+ "2026-12-05|G1|PAOK|Volos NFC|dc_1x": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 7,
+  "ac": 2,
+  "hy": 3,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.675Z"
+ },
+ "2026-12-05|D1|Schalke 04|Dortmund|y_under_5.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 1,
+  "hc": 2,
+  "ac": 4,
+  "hy": 3,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.675Z"
+ },
+ "2026-12-05|N1|Go Ahead Eagles|Twente|y_under_5.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 2,
+  "hc": 7,
+  "ac": 4,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.675Z"
+ },
+ "2026-12-05|F1|Monaco|Angers|y_under_5.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 9,
+  "ac": 1,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.675Z"
+ },
+ "2026-12-05|G1|Asteras Tripolis|Kifisia|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 4,
+  "hc": 5,
+  "ac": 4,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.675Z"
+ },
+ "2026-12-05|I1|Napoli|Lecce|y_under_5.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 1,
+  "hc": 12,
+  "ac": 3,
+  "hy": 0,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.675Z"
+ },
+ "2026-12-05|I1|Juventus|Udinese|y_under_5.5": {
+  "hit": true,
+  "hg": 4,
+  "ag": 0,
+  "hc": 10,
+  "ac": 0,
+  "hy": 0,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.676Z"
+ },
+ "2026-12-05|N1|For Sittard|Zwolle|y_under_5.5": {
+  "hit": false,
+  "hg": 0,
+  "ag": 0,
+  "hc": 6,
+  "ac": 8,
+  "hy": 4,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.676Z"
+ },
+ "2026-12-05|N1|Heerenveen|Cambuur|y_under_5.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 8,
+  "ac": 9,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.676Z"
+ },
+ "2026-12-05|SP2|Andorra|Oviedo|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 7,
+  "ac": 8,
+  "hy": 1,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.676Z"
+ },
+ "2026-12-05|SP2|Celta B|Mallorca|y_over_2.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 1,
+  "hc": 2,
+  "ac": 7,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.676Z"
+ },
+ "2026-12-05|SP2|Castellon|Almeria|y_over_2.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 5,
+  "ac": 4,
+  "hy": 5,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.676Z"
+ },
+ "2026-12-05|SP2|Girona|Valladolid|y_over_2.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 8,
+  "ac": 10,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.676Z"
+ },
+ "2026-12-05|D1|Schalke 04|Dortmund|dc_x2": {
+  "hit": true,
+  "hg": 0,
+  "ag": 1,
+  "hc": 2,
+  "ac": 4,
+  "hy": 3,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.676Z"
+ },
+ "2026-12-05|F1|Lens|Le Havre|dc_1x": {
+  "hit": false,
+  "hg": 0,
+  "ag": 1,
+  "hc": 9,
+  "ac": 4,
+  "hy": 3,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.676Z"
+ },
+ "2026-12-05|F1|Monaco|Angers|dc_1x": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 9,
+  "ac": 1,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.676Z"
+ },
+ "2026-12-05|G1|Panathinaikos|Aris|dc_1x": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 7,
+  "ac": 5,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.676Z"
+ },
+ "2026-12-05|G1|PAOK|Volos NFC|dc_12": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 7,
+  "ac": 2,
+  "hy": 3,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.676Z"
+ },
+ "2026-12-05|I1|Napoli|Lecce|dc_1x": {
+  "hit": false,
+  "hg": 0,
+  "ag": 1,
+  "hc": 12,
+  "ac": 3,
+  "hy": 0,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.676Z"
+ },
+ "2026-12-05|I1|Milan|Parma|dc_1x": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 11,
+  "ac": 0,
+  "hy": 0,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.676Z"
+ },
+ "2026-12-05|SP1|Barcelona|Celta|dc_12": {
+  "hit": true,
+  "hg": 4,
+  "ag": 1,
+  "hc": 2,
+  "ac": 3,
+  "hy": 1,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.676Z"
+ },
+ "2026-12-05|T1|Trabzonspor|Corum|dc_1x": {
+  "hit": true,
+  "hg": 3,
+  "ag": 0,
+  "hc": 3,
+  "ac": 3,
+  "hy": 0,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.677Z"
+ },
+ "2026-12-05|D2|Wolfsburg|Magdeburg|g_over_1.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 3,
+  "hc": 6,
+  "ac": 7,
+  "hy": 5,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.677Z"
+ },
+ "2026-12-05|I1|Frosinone|Inter|g_over_1.5": {
+  "hit": true,
+  "hg": 4,
+  "ag": 4,
+  "hc": 5,
+  "ac": 7,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.677Z"
+ },
+ "2026-12-05|N1|AZ Alkmaar|PSV Eindhoven|g_over_1.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 2,
+  "hc": 6,
+  "ac": 5,
+  "hy": 6,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.677Z"
+ },
+ "2026-12-05|N1|Heerenveen|Cambuur|g_over_1.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 8,
+  "ac": 9,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.677Z"
+ },
+ "2026-12-05|SP1|Barcelona|Celta|g_over_1.5": {
+  "hit": true,
+  "hg": 4,
+  "ag": 1,
+  "hc": 2,
+  "ac": 3,
+  "hy": 1,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.677Z"
+ },
+ "2026-12-05|SP1|Getafe|Valencia|g_under_3.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 3,
+  "hc": 6,
+  "ac": 1,
+  "hy": 4,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.677Z"
+ },
+ "2026-12-05|T1|Erzurumspor|Kocaelispor|g_under_3.5": {
+  "hit": false,
+  "hg": 2,
+  "ag": 2,
+  "hc": 5,
+  "ac": 6,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.677Z"
+ },
+ "2026-12-05|T1|Trabzonspor|Corum|g_over_1.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 0,
+  "hc": 3,
+  "ac": 3,
+  "hy": 0,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.677Z"
+ },
+ "2026-12-05|D1|Schalke 04|Dortmund|y_under_4.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 1,
+  "hc": 2,
+  "ac": 4,
+  "hy": 3,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.677Z"
+ },
+ "2026-12-05|E0|Everton|Fulham|y_under_5.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 2,
+  "hc": 11,
+  "ac": 5,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.677Z"
+ },
+ "2026-12-05|F1|Strasbourg|Lorient|y_under_5.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 2,
+  "hc": 10,
+  "ac": 3,
+  "hy": 0,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.677Z"
+ },
+ "2026-12-05|G1|Kalamata|Levadeiakos|y_over_2.5": {
+  "hit": false,
+  "hg": 3,
+  "ag": 1,
+  "hc": 2,
+  "ac": 9,
+  "hy": 0,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.677Z"
+ },
+ "2026-12-05|G1|Panathinaikos|Aris|y_over_2.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 7,
+  "ac": 5,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.677Z"
+ },
+ "2026-12-05|G1|OFI Crete|Iraklis|y_over_2.5": {
+  "hit": false,
+  "hg": 2,
+  "ag": 0,
+  "hc": 3,
+  "ac": 5,
+  "hy": 0,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.677Z"
+ },
+ "2026-12-05|G1|PAOK|Volos NFC|y_over_2.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 7,
+  "ac": 2,
+  "hy": 3,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.678Z"
+ },
+ "2026-12-05|I1|Frosinone|Inter|y_under_5.5": {
+  "hit": true,
+  "hg": 4,
+  "ag": 4,
+  "hc": 5,
+  "ac": 7,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.678Z"
+ },
+ "2026-12-05|I1|Genoa|Torino|y_under_5.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 2,
+  "hc": 5,
+  "ac": 2,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.678Z"
+ },
+ "2026-12-05|I1|Milan|Parma|y_under_5.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 11,
+  "ac": 0,
+  "hy": 0,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.678Z"
+ },
+ "2026-12-05|N1|AZ Alkmaar|PSV Eindhoven|y_under_5.5": {
+  "hit": false,
+  "hg": 1,
+  "ag": 2,
+  "hc": 6,
+  "ac": 5,
+  "hy": 6,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.678Z"
+ },
+ "2026-12-05|N1|Go Ahead Eagles|Twente|y_under_4.5": {
+  "hit": false,
+  "hg": 3,
+  "ag": 2,
+  "hc": 7,
+  "ac": 4,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.678Z"
+ },
+ "2026-12-05|P1|Santa Clara|Porto|y_over_2.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 2,
+  "hc": 5,
+  "ac": 12,
+  "hy": 4,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.678Z"
+ },
+ "2026-12-05|P1|Sp Braga|Arouca|y_over_2.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 2,
+  "hc": 7,
+  "ac": 3,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.678Z"
+ },
+ "2026-12-05|P1|Famalicao|Academico Viseu|y_over_2.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 1,
+  "hc": 4,
+  "ac": 2,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.678Z"
+ },
+ "2026-12-05|SP1|Getafe|Valencia|y_over_2.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 3,
+  "hc": 6,
+  "ac": 1,
+  "hy": 4,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.678Z"
+ },
+ "2026-12-05|SP2|Tenerife|Eldense|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 5,
+  "ac": 5,
+  "hy": 5,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.678Z"
+ },
+ "2026-12-05|SP2|Sp Gijon|Granada|y_over_2.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 0,
+  "hc": 9,
+  "ac": 2,
+  "hy": 1,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.678Z"
+ },
+ "2026-12-05|SP2|Girona|Valladolid|y_over_3.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 8,
+  "ac": 10,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.678Z"
+ },
+ "2026-12-05|SP2|Burgos|Cadiz|y_over_2.5": {
+  "hit": true,
+  "hg": 4,
+  "ag": 3,
+  "hc": 6,
+  "ac": 3,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.678Z"
+ },
+ "2026-12-05|T1|Erzurumspor|Kocaelispor|y_under_5.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 2,
+  "hc": 5,
+  "ac": 6,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.678Z"
+ },
+ "2026-12-05|D2|Wolfsburg|Magdeburg|dc_1x": {
+  "hit": false,
+  "hg": 0,
+  "ag": 3,
+  "hc": 6,
+  "ac": 7,
+  "hy": 5,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.678Z"
+ },
+ "2026-12-05|D2|Wolfsburg|Magdeburg|dc_12": {
+  "hit": true,
+  "hg": 0,
+  "ag": 3,
+  "hc": 6,
+  "ac": 7,
+  "hy": 5,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.678Z"
+ },
+ "2026-12-05|E0|Tottenham|Arsenal|dc_x2": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 3,
+  "ac": 3,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.679Z"
+ },
+ "2026-12-05|E1|Burnley|Preston|dc_1x": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 5,
+  "ac": 5,
+  "hy": 2,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.679Z"
+ },
+ "2026-12-05|F1|Lens|Le Havre|dc_12": {
+  "hit": true,
+  "hg": 0,
+  "ag": 1,
+  "hc": 9,
+  "ac": 4,
+  "hy": 3,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.679Z"
+ },
+ "2026-12-05|F1|Monaco|Angers|dc_12": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 9,
+  "ac": 1,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.679Z"
+ },
+ "2026-12-05|F1|Troyes|Lyon|dc_x2": {
+  "hit": true,
+  "hg": 1,
+  "ag": 2,
+  "hc": 7,
+  "ac": 1,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.679Z"
+ },
+ "2026-12-05|F2|St Etienne|Nancy|dc_1x": {
+  "hit": true,
+  "hg": 0,
+  "ag": 0,
+  "hc": 5,
+  "ac": 2,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.679Z"
+ },
+ "2026-12-05|I1|Frosinone|Inter|dc_12": {
+  "hit": false,
+  "hg": 4,
+  "ag": 4,
+  "hc": 5,
+  "ac": 7,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.679Z"
+ },
+ "2026-12-05|I1|Juventus|Udinese|dc_1x": {
+  "hit": true,
+  "hg": 4,
+  "ag": 0,
+  "hc": 10,
+  "ac": 0,
+  "hy": 0,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.679Z"
+ },
+ "2026-12-05|N1|Ajax|Utrecht|dc_1x": {
+  "hit": true,
+  "hg": 4,
+  "ag": 0,
+  "hc": 11,
+  "ac": 3,
+  "hy": 1,
+  "ay": 0,
+  "at": "2026-12-08T19:26:42.679Z"
+ },
+ "2026-12-05|N1|Ajax|Utrecht|dc_12": {
+  "hit": true,
+  "hg": 4,
+  "ag": 0,
+  "hc": 11,
+  "ac": 3,
+  "hy": 1,
+  "ay": 0,
+  "at": "2026-12-08T19:26:42.679Z"
+ },
+ "2026-12-05|P1|Santa Clara|Porto|dc_x2": {
+  "hit": true,
+  "hg": 2,
+  "ag": 2,
+  "hc": 5,
+  "ac": 12,
+  "hy": 4,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.679Z"
+ },
+ "2026-12-05|P1|Sp Braga|Arouca|dc_1x": {
+  "hit": true,
+  "hg": 3,
+  "ag": 2,
+  "hc": 7,
+  "ac": 3,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.679Z"
+ },
+ "2026-12-05|SC0|St Mirren|Hearts|dc_x2": {
+  "hit": true,
+  "hg": 0,
+  "ag": 5,
+  "hc": 4,
+  "ac": 5,
+  "hy": 4,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.679Z"
+ },
+ "2026-12-05|SP1|Villarreal|Sociedad|dc_1x": {
+  "hit": true,
+  "hg": 3,
+  "ag": 1,
+  "hc": 8,
+  "ac": 6,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.679Z"
+ },
+ "2026-12-05|SP1|Villarreal|Sociedad|dc_12": {
+  "hit": true,
+  "hg": 3,
+  "ag": 1,
+  "hc": 8,
+  "ac": 6,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.679Z"
+ },
+ "2026-12-05|SP1|Ath Madrid|Betis|dc_1x": {
+  "hit": false,
+  "hg": 5,
+  "ag": 6,
+  "hc": 8,
+  "ac": 3,
+  "hy": 0,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.679Z"
+ },
+ "2026-12-05|SP2|Girona|Valladolid|dc_1x": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 8,
+  "ac": 10,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.679Z"
+ },
+ "2026-12-05|T1|Besiktas|Samsunspor|dc_1x": {
+  "hit": true,
+  "hg": 6,
+  "ag": 2,
+  "hc": 11,
+  "ac": 2,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.680Z"
+ },
+ "2026-12-05|T1|Trabzonspor|Corum|dc_12": {
+  "hit": true,
+  "hg": 3,
+  "ag": 0,
+  "hc": 3,
+  "ac": 3,
+  "hy": 0,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.680Z"
+ },
+ "2026-12-05|D1|Ein Frankfurt|Werder Bremen|y_under_5.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 13,
+  "ac": 1,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.680Z"
+ },
+ "2026-12-05|D1|Elversberg|Stuttgart|y_under_5.5": {
+  "hit": true,
+  "hg": 5,
+  "ag": 2,
+  "hc": 6,
+  "ac": 7,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.680Z"
+ },
+ "2026-12-05|D2|Hannover|Hertha|y_over_2.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 3,
+  "hc": 6,
+  "ac": 2,
+  "hy": 4,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.680Z"
+ },
+ "2026-12-05|D2|Darmstadt|Braunschweig|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 2,
+  "ac": 7,
+  "hy": 4,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.680Z"
+ },
+ "2026-12-05|E0|Brentford|Man City|y_under_5.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 7,
+  "ac": 4,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.680Z"
+ },
+ "2026-12-05|E0|Newcastle|Sunderland|y_over_2.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 1,
+  "hc": 16,
+  "ac": 0,
+  "hy": 3,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.680Z"
+ },
+ "2026-12-05|E1|Burnley|Preston|y_under_5.5": {
+  "hit": false,
+  "hg": 1,
+  "ag": 1,
+  "hc": 5,
+  "ac": 5,
+  "hy": 2,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.680Z"
+ },
+ "2026-12-05|F1|Lens|Le Havre|y_under_5.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 1,
+  "hc": 9,
+  "ac": 4,
+  "hy": 3,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.680Z"
+ },
+ "2026-12-05|F1|Paris FC|Le Mans|y_over_2.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 0,
+  "hc": 5,
+  "ac": 1,
+  "hy": 5,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.680Z"
+ },
+ "2026-12-05|F1|Troyes|Lyon|y_under_5.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 2,
+  "hc": 7,
+  "ac": 1,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.680Z"
+ },
+ "2026-12-05|F1|Rennes|Brest|y_under_5.5": {
+  "hit": true,
+  "hg": 4,
+  "ag": 3,
+  "hc": 4,
+  "ac": 3,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.680Z"
+ },
+ "2026-12-05|G1|Asteras Tripolis|Kifisia|y_over_3.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 4,
+  "hc": 5,
+  "ac": 4,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.680Z"
+ },
+ "2026-12-05|I1|Napoli|Lecce|y_under_4.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 1,
+  "hc": 12,
+  "ac": 3,
+  "hy": 0,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.681Z"
+ },
+ "2026-12-05|I1|Lazio|Atalanta|y_under_5.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 2,
+  "hc": 8,
+  "ac": 3,
+  "hy": 1,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.681Z"
+ },
+ "2026-12-05|I2|Juve Stabia|Benevento|y_over_2.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 5,
+  "ac": 3,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.681Z"
+ },
+ "2026-12-05|I2|Cremonese|Catanzaro|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 3,
+  "ac": 6,
+  "hy": 1,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.681Z"
+ },
+ "2026-12-05|I2|Verona|Palermo|y_under_5.5": {
+  "hit": false,
+  "hg": 2,
+  "ag": 2,
+  "hc": 4,
+  "ac": 2,
+  "hy": 3,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.681Z"
+ },
+ "2026-12-05|N1|For Sittard|Zwolle|y_under_4.5": {
+  "hit": false,
+  "hg": 0,
+  "ag": 0,
+  "hc": 6,
+  "ac": 8,
+  "hy": 4,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.681Z"
+ },
+ "2026-12-05|N1|Heerenveen|Cambuur|y_under_4.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 8,
+  "ac": 9,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.681Z"
+ },
+ "2026-12-05|N1|Ajax|Utrecht|y_under_5.5": {
+  "hit": true,
+  "hg": 4,
+  "ag": 0,
+  "hc": 11,
+  "ac": 3,
+  "hy": 1,
+  "ay": 0,
+  "at": "2026-12-08T19:26:42.681Z"
+ },
+ "2026-12-05|P1|Estrela|Gil Vicente|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 1,
+  "ac": 7,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.681Z"
+ },
+ "2026-12-05|P1|Estoril|Guimaraes|y_over_2.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 0,
+  "hc": 5,
+  "ac": 7,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.681Z"
+ },
+ "2026-12-05|SP1|Villarreal|Sociedad|y_over_2.5": {
+  "hit": false,
+  "hg": 3,
+  "ag": 1,
+  "hc": 8,
+  "ac": 6,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.681Z"
+ },
+ "2026-12-05|SP1|Osasuna|Elche|y_over_2.5": {
+  "hit": false,
+  "hg": 2,
+  "ag": 0,
+  "hc": 1,
+  "ac": 11,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.681Z"
+ },
+ "2026-12-05|SP1|Ath Bilbao|Real Madrid|y_under_5.5": {
+  "hit": false,
+  "hg": 1,
+  "ag": 1,
+  "hc": 8,
+  "ac": 4,
+  "hy": 6,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.681Z"
+ },
+ "2026-12-05|SP1|Ath Madrid|Betis|y_under_5.5": {
+  "hit": true,
+  "hg": 5,
+  "ag": 6,
+  "hc": 8,
+  "ac": 3,
+  "hy": 0,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.681Z"
+ },
+ "2026-12-05|SP2|Andorra|Oviedo|y_over_3.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 7,
+  "ac": 8,
+  "hy": 1,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.681Z"
+ },
+ "2026-12-05|SP2|Celta B|Mallorca|y_over_3.5": {
+  "hit": false,
+  "hg": 0,
+  "ag": 1,
+  "hc": 2,
+  "ac": 7,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.681Z"
+ },
+ "2026-12-05|SP2|Ceuta|Albacete|y_over_2.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 0,
+  "hc": 5,
+  "ac": 2,
+  "hy": 3,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.681Z"
+ },
+ "2026-12-05|T1|Besiktas|Samsunspor|y_over_2.5": {
+  "hit": true,
+  "hg": 6,
+  "ag": 2,
+  "hc": 11,
+  "ac": 2,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.681Z"
+ },
+ "2026-12-05|D1|Ein Frankfurt|Werder Bremen|g_over_1.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 13,
+  "ac": 1,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.681Z"
+ },
+ "2026-12-05|D1|Elversberg|Stuttgart|g_over_1.5": {
+  "hit": true,
+  "hg": 5,
+  "ag": 2,
+  "hc": 6,
+  "ac": 7,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.681Z"
+ },
+ "2026-12-05|F1|Rennes|Brest|g_over_1.5": {
+  "hit": true,
+  "hg": 4,
+  "ag": 3,
+  "hc": 4,
+  "ac": 3,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.682Z"
+ },
+ "2026-12-05|F1|Marseille|Nice|g_over_1.5": {
+  "hit": false,
+  "hg": 1,
+  "ag": 0,
+  "hc": 4,
+  "ac": 7,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.682Z"
+ },
+ "2026-12-05|G1|Kalamata|Levadeiakos|g_over_1.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 1,
+  "hc": 2,
+  "ac": 9,
+  "hy": 0,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.682Z"
+ },
+ "2026-12-05|P1|Santa Clara|Porto|g_under_3.5": {
+  "hit": false,
+  "hg": 2,
+  "ag": 2,
+  "hc": 5,
+  "ac": 12,
+  "hy": 4,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.682Z"
+ },
+ "2026-12-05|D2|St Pauli|Heidenheim|g_over_1.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 12,
+  "ac": 7,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.682Z"
+ },
+ "2026-12-05|E0|Brentford|Man City|g_over_1.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 7,
+  "ac": 4,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.682Z"
+ },
+ "2026-12-05|E0|Everton|Fulham|g_under_3.5": {
+  "hit": false,
+  "hg": 2,
+  "ag": 2,
+  "hc": 11,
+  "ac": 5,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.682Z"
+ },
+ "2026-12-05|F1|Paris FC|Le Mans|g_over_1.5": {
+  "hit": false,
+  "hg": 0,
+  "ag": 0,
+  "hc": 5,
+  "ac": 1,
+  "hy": 5,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.682Z"
+ },
+ "2026-12-05|G1|OFI Crete|Iraklis|g_over_1.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 3,
+  "ac": 5,
+  "hy": 0,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.682Z"
+ },
+ "2026-12-05|I2|Cremonese|Catanzaro|g_over_1.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 3,
+  "ac": 6,
+  "hy": 1,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.682Z"
+ },
+ "2026-12-05|I2|Verona|Palermo|g_over_1.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 2,
+  "hc": 4,
+  "ac": 2,
+  "hy": 3,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.682Z"
+ },
+ "2026-12-05|N1|Sparta Rotterdam|Nijmegen|g_over_1.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 3,
+  "hc": 3,
+  "ac": 5,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.682Z"
+ },
+ "2026-12-05|N1|Go Ahead Eagles|Twente|g_over_1.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 2,
+  "hc": 7,
+  "ac": 4,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.682Z"
+ },
+ "2026-12-05|P1|Famalicao|Academico Viseu|g_under_3.5": {
+  "hit": false,
+  "hg": 3,
+  "ag": 1,
+  "hc": 4,
+  "ac": 2,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.683Z"
+ },
+ "2026-12-05|SP2|Castellon|Almeria|g_over_1.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 5,
+  "ac": 4,
+  "hy": 5,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.683Z"
+ },
+ "2026-12-05|SP2|Burgos|Cadiz|g_under_3.5": {
+  "hit": false,
+  "hg": 4,
+  "ag": 3,
+  "hc": 6,
+  "ac": 3,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.683Z"
+ },
+ "2026-12-05|T1|Erzurumspor|Kocaelispor|g_under_2.5": {
+  "hit": false,
+  "hg": 2,
+  "ag": 2,
+  "hc": 5,
+  "ac": 6,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.683Z"
+ },
+ "2026-12-05|T1|Besiktas|Samsunspor|g_over_1.5": {
+  "hit": true,
+  "hg": 6,
+  "ag": 2,
+  "hc": 11,
+  "ac": 2,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.683Z"
+ },
+ "2026-12-05|D1|Elversberg|Stuttgart|c_over_7.5": {
+  "hit": true,
+  "hg": 5,
+  "ag": 2,
+  "hc": 6,
+  "ac": 7,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.683Z"
+ },
+ "2026-12-05|D2|St Pauli|Heidenheim|c_over_7.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 12,
+  "ac": 7,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.683Z"
+ },
+ "2026-12-05|G1|OFI Crete|Iraklis|c_under_10.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 3,
+  "ac": 5,
+  "hy": 0,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.683Z"
+ },
+ "2026-12-05|D2|Darmstadt|Braunschweig|g_over_1.5": {
+  "hit": false,
+  "hg": 1,
+  "ag": 0,
+  "hc": 2,
+  "ac": 7,
+  "hy": 4,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.683Z"
+ },
+ "2026-12-05|E0|Tottenham|Arsenal|g_under_3.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 3,
+  "ac": 3,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.683Z"
+ },
+ "2026-12-05|E1|Burnley|Preston|g_over_1.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 5,
+  "ac": 5,
+  "hy": 2,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.683Z"
+ },
+ "2026-12-05|F1|Strasbourg|Lorient|g_over_1.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 2,
+  "hc": 10,
+  "ac": 3,
+  "hy": 0,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.683Z"
+ },
+ "2026-12-05|G1|Asteras Tripolis|Kifisia|g_under_3.5": {
+  "hit": false,
+  "hg": 1,
+  "ag": 4,
+  "hc": 5,
+  "ac": 4,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.683Z"
+ },
+ "2026-12-05|G1|Panathinaikos|Aris|g_under_3.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 7,
+  "ac": 5,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.683Z"
+ },
+ "2026-12-05|I1|Genoa|Torino|g_under_3.5": {
+  "hit": false,
+  "hg": 2,
+  "ag": 2,
+  "hc": 5,
+  "ac": 2,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.683Z"
+ },
+ "2026-12-05|I1|Lazio|Atalanta|g_over_1.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 2,
+  "hc": 8,
+  "ac": 3,
+  "hy": 1,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.684Z"
+ },
+ "2026-12-05|I2|Juve Stabia|Benevento|g_under_3.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 5,
+  "ac": 3,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.684Z"
+ },
+ "2026-12-05|I2|Avellino|Sudtirol|g_under_3.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 3,
+  "ac": 2,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.684Z"
+ },
+ "2026-12-05|I2|Virtus Entella|Empoli|g_under_3.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 7,
+  "ac": 1,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.684Z"
+ },
+ "2026-12-05|N1|For Sittard|Zwolle|g_over_1.5": {
+  "hit": false,
+  "hg": 0,
+  "ag": 0,
+  "hc": 6,
+  "ac": 8,
+  "hy": 4,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.684Z"
+ },
+ "2026-12-05|P1|Estrela|Gil Vicente|g_under_3.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 1,
+  "ac": 7,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.684Z"
+ },
+ "2026-12-05|P1|Rio Ave|Casa Pia|g_under_3.5": {
+  "hit": false,
+  "hg": 2,
+  "ag": 2,
+  "hc": 0,
+  "ac": 4,
+  "hy": 4,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.684Z"
+ },
+ "2026-12-05|P1|Estoril|Guimaraes|g_over_1.5": {
+  "hit": false,
+  "hg": 0,
+  "ag": 0,
+  "hc": 5,
+  "ac": 7,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.684Z"
+ },
+ "2026-12-05|SC0|St Mirren|Hearts|g_over_1.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 5,
+  "hc": 4,
+  "ac": 5,
+  "hy": 4,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.684Z"
+ },
+ "2026-12-05|SP1|Ath Madrid|Betis|g_over_1.5": {
+  "hit": true,
+  "hg": 5,
+  "ag": 6,
+  "hc": 8,
+  "ac": 3,
+  "hy": 0,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.684Z"
+ },
+ "2026-12-05|SP2|Andorra|Oviedo|g_over_1.5": {
+  "hit": false,
+  "hg": 1,
+  "ag": 0,
+  "hc": 7,
+  "ac": 8,
+  "hy": 1,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.684Z"
+ },
+ "2026-12-05|SP2|Tenerife|Eldense|g_under_3.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 5,
+  "ac": 5,
+  "hy": 5,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.684Z"
+ },
+ "2026-12-05|SP2|Celta B|Mallorca|g_under_3.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 1,
+  "hc": 2,
+  "ac": 7,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.684Z"
+ },
+ "2026-12-05|SP2|Ceuta|Albacete|g_over_1.5": {
+  "hit": false,
+  "hg": 0,
+  "ag": 0,
+  "hc": 5,
+  "ac": 2,
+  "hy": 3,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.684Z"
+ },
+ "2026-12-05|T1|Genclerbirligi|Eyupspor|g_under_3.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 0,
+  "hc": 10,
+  "ac": 4,
+  "hy": 4,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.684Z"
+ },
+ "2026-12-05|SP1|Getafe|Valencia|g_under_2.5": {
+  "hit": false,
+  "hg": 0,
+  "ag": 3,
+  "hc": 6,
+  "ac": 1,
+  "hy": 4,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.684Z"
+ },
+ "2026-12-05|SP1|Ath Bilbao|Real Madrid|g_over_1.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 8,
+  "ac": 4,
+  "hy": 6,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.684Z"
+ },
+ "2026-12-05|D1|Ein Frankfurt|Werder Bremen|dc_12": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 13,
+  "ac": 1,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.684Z"
+ },
+ "2026-12-05|D2|Darmstadt|Braunschweig|dc_1x": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 2,
+  "ac": 7,
+  "hy": 4,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.684Z"
+ },
+ "2026-12-05|E0|Newcastle|Sunderland|dc_1x": {
+  "hit": false,
+  "hg": 0,
+  "ag": 1,
+  "hc": 16,
+  "ac": 0,
+  "hy": 3,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.684Z"
+ },
+ "2026-12-05|F1|Paris FC|Le Mans|dc_1x": {
+  "hit": true,
+  "hg": 0,
+  "ag": 0,
+  "hc": 5,
+  "ac": 1,
+  "hy": 5,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.684Z"
+ },
+ "2026-12-05|F1|Rennes|Brest|dc_12": {
+  "hit": true,
+  "hg": 4,
+  "ag": 3,
+  "hc": 4,
+  "ac": 3,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.685Z"
+ },
+ "2026-12-05|F1|Marseille|Nice|dc_1x": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 4,
+  "ac": 7,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.685Z"
+ },
+ "2026-12-05|F1|Marseille|Nice|dc_12": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 4,
+  "ac": 7,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.685Z"
+ },
+ "2026-12-05|F2|St Etienne|Nancy|dc_12": {
+  "hit": false,
+  "hg": 0,
+  "ag": 0,
+  "hc": 5,
+  "ac": 2,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.685Z"
+ },
+ "2026-12-05|I1|Juventus|Udinese|dc_12": {
+  "hit": true,
+  "hg": 4,
+  "ag": 0,
+  "hc": 10,
+  "ac": 0,
+  "hy": 0,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.685Z"
+ },
+ "2026-12-05|I1|Milan|Parma|dc_12": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 11,
+  "ac": 0,
+  "hy": 0,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.685Z"
+ },
+ "2026-12-05|I2|Avellino|Sudtirol|dc_1x": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 3,
+  "ac": 2,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.685Z"
+ },
+ "2026-12-05|N1|Sparta Rotterdam|Nijmegen|dc_12": {
+  "hit": true,
+  "hg": 0,
+  "ag": 3,
+  "hc": 3,
+  "ac": 5,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.685Z"
+ },
+ "2026-12-05|N1|AZ Alkmaar|PSV Eindhoven|dc_x2": {
+  "hit": true,
+  "hg": 1,
+  "ag": 2,
+  "hc": 6,
+  "ac": 5,
+  "hy": 6,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.685Z"
+ },
+ "2026-12-05|P1|Sp Braga|Arouca|dc_12": {
+  "hit": true,
+  "hg": 3,
+  "ag": 2,
+  "hc": 7,
+  "ac": 3,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.685Z"
+ },
+ "2026-12-05|SC0|St Mirren|Hearts|dc_12": {
+  "hit": true,
+  "hg": 0,
+  "ag": 5,
+  "hc": 4,
+  "ac": 5,
+  "hy": 4,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.685Z"
+ },
+ "2026-12-05|SP1|Ath Bilbao|Real Madrid|dc_x2": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 8,
+  "ac": 4,
+  "hy": 6,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.685Z"
+ },
+ "2026-12-05|SP2|Castellon|Almeria|dc_12": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 5,
+  "ac": 4,
+  "hy": 5,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.685Z"
+ },
+ "2026-12-05|SP2|Burgos|Cadiz|dc_1x": {
+  "hit": true,
+  "hg": 4,
+  "ag": 3,
+  "hc": 6,
+  "ac": 3,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.685Z"
+ },
+ "2026-12-05|T1|Genclerbirligi|Eyupspor|dc_1x": {
+  "hit": true,
+  "hg": 0,
+  "ag": 0,
+  "hc": 10,
+  "ac": 4,
+  "hy": 4,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.685Z"
+ },
+ "2026-12-05|P1|Estoril|Guimaraes|dc_12": {
+  "hit": false,
+  "hg": 0,
+  "ag": 0,
+  "hc": 5,
+  "ac": 7,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.685Z"
+ },
+ "2026-12-05|E0|Newcastle|Sunderland|g_under_3.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 1,
+  "hc": 16,
+  "ac": 0,
+  "hy": 3,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.685Z"
+ },
+ "2026-12-05|F1|Troyes|Lyon|dc_12": {
+  "hit": true,
+  "hg": 1,
+  "ag": 2,
+  "hc": 7,
+  "ac": 1,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.686Z"
+ },
+ "2026-12-05|D2|Hannover|Hertha|c_over_7.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 3,
+  "hc": 6,
+  "ac": 2,
+  "hy": 4,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.686Z"
+ },
+ "2026-12-05|F1|Strasbourg|Lorient|c_under_11.5": {
+  "hit": false,
+  "hg": 0,
+  "ag": 2,
+  "hc": 10,
+  "ac": 3,
+  "hy": 0,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.686Z"
+ },
+ "2026-12-05|SP1|Osasuna|Elche|c_under_11.5": {
+  "hit": false,
+  "hg": 2,
+  "ag": 0,
+  "hc": 1,
+  "ac": 11,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.686Z"
+ },
+ "2026-12-05|E0|Nott'm Forest|Brighton|g_under_3.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 0,
+  "hc": 5,
+  "ac": 4,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.686Z"
+ },
+ "2026-12-05|SP2|Ceuta|Albacete|dc_12": {
+  "hit": false,
+  "hg": 0,
+  "ag": 0,
+  "hc": 5,
+  "ac": 2,
+  "hy": 3,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.686Z"
+ },
+ "2026-12-05|D2|St Pauli|Heidenheim|y_over_2.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 12,
+  "ac": 7,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.686Z"
+ },
+ "2026-12-05|E0|Nott'm Forest|Brighton|y_over_2.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 0,
+  "hc": 5,
+  "ac": 4,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.686Z"
+ },
+ "2026-12-05|E0|Nott'm Forest|Brighton|y_under_5.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 0,
+  "hc": 5,
+  "ac": 4,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.686Z"
+ },
+ "2026-12-05|E0|Everton|Fulham|y_under_4.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 2,
+  "hc": 11,
+  "ac": 5,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.686Z"
+ },
+ "2026-12-05|E0|Tottenham|Arsenal|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 3,
+  "ac": 3,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.686Z"
+ },
+ "2026-12-05|F2|St Etienne|Nancy|y_over_2.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 0,
+  "hc": 5,
+  "ac": 2,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.686Z"
+ },
+ "2026-12-05|G1|Kalamata|Levadeiakos|y_over_3.5": {
+  "hit": false,
+  "hg": 3,
+  "ag": 1,
+  "hc": 2,
+  "ac": 9,
+  "hy": 0,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.686Z"
+ },
+ "2026-12-05|I2|Avellino|Sudtirol|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 3,
+  "ac": 2,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.687Z"
+ },
+ "2026-12-05|I2|Virtus Entella|Empoli|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 7,
+  "ac": 1,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.687Z"
+ },
+ "2026-12-05|I2|Virtus Entella|Empoli|y_under_5.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 7,
+  "ac": 1,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.687Z"
+ },
+ "2026-12-05|N1|Sparta Rotterdam|Nijmegen|y_over_2.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 3,
+  "hc": 3,
+  "ac": 5,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.687Z"
+ },
+ "2026-12-05|P1|Rio Ave|Casa Pia|y_over_2.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 2,
+  "hc": 0,
+  "ac": 4,
+  "hy": 4,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.687Z"
+ },
+ "2026-12-05|T1|Genclerbirligi|Eyupspor|y_under_5.5": {
+  "hit": false,
+  "hg": 0,
+  "ag": 0,
+  "hc": 10,
+  "ac": 4,
+  "hy": 4,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.687Z"
+ },
+ "2026-12-05|E0|Brentford|Man City|c_over_7.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 7,
+  "ac": 4,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.687Z"
+ },
+ "2026-12-05|I1|Genoa|Torino|c_under_11.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 2,
+  "hc": 5,
+  "ac": 2,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.687Z"
+ },
+ "2026-12-05|I2|Cremonese|Catanzaro|c_under_11.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 3,
+  "ac": 6,
+  "hy": 1,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.687Z"
+ },
+ "2026-12-05|I2|Verona|Palermo|c_over_7.5": {
+  "hit": false,
+  "hg": 2,
+  "ag": 2,
+  "hc": 4,
+  "ac": 2,
+  "hy": 3,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.687Z"
+ },
+ "2026-12-05|P1|Estrela|Gil Vicente|c_under_11.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 1,
+  "ac": 7,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.687Z"
+ },
+ "2026-12-05|P1|Rio Ave|Casa Pia|c_over_7.5": {
+  "hit": false,
+  "hg": 2,
+  "ag": 2,
+  "hc": 0,
+  "ac": 4,
+  "hy": 4,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.687Z"
+ },
+ "2026-12-05|P1|Famalicao|Academico Viseu|c_over_7.5": {
+  "hit": false,
+  "hg": 3,
+  "ag": 1,
+  "hc": 4,
+  "ac": 2,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.687Z"
+ },
+ "2026-12-05|SP1|Osasuna|Elche|c_under_10.5": {
+  "hit": false,
+  "hg": 2,
+  "ag": 0,
+  "hc": 1,
+  "ac": 11,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.687Z"
+ },
+ "2026-12-05|D2|Hannover|Hertha|dc_12": {
+  "hit": false,
+  "hg": 3,
+  "ag": 3,
+  "hc": 6,
+  "ac": 2,
+  "hy": 4,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.687Z"
+ },
+ "2026-12-05|I1|Lazio|Atalanta|dc_12": {
+  "hit": false,
+  "hg": 2,
+  "ag": 2,
+  "hc": 8,
+  "ac": 3,
+  "hy": 1,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.687Z"
+ },
+ "2026-12-05|SP2|Tenerife|Eldense|dc_12": {
+  "hit": false,
+  "hg": 1,
+  "ag": 1,
+  "hc": 5,
+  "ac": 5,
+  "hy": 5,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.687Z"
+ },
+ "2026-12-05|SP2|Sp Gijon|Granada|dc_12": {
+  "hit": false,
+  "hg": 0,
+  "ag": 0,
+  "hc": 9,
+  "ac": 2,
+  "hy": 1,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.687Z"
+ },
+ "2026-12-05|I2|Juve Stabia|Benevento|c_over_7.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 5,
+  "ac": 3,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.687Z"
+ },
+ "2026-12-05|SP2|Sp Gijon|Granada|c_under_11.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 0,
+  "hc": 9,
+  "ac": 2,
+  "hy": 1,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.687Z"
+ },
+ "2026-12-06|G1|PAOK|Volos NFC|dc_1x": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 7,
+  "ac": 2,
+  "hy": 3,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.687Z"
+ },
+ "2026-12-06|I1|Juventus|Udinese|y_under_5.5": {
+  "hit": true,
+  "hg": 4,
+  "ag": 0,
+  "hc": 10,
+  "ac": 0,
+  "hy": 0,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.688Z"
+ },
+ "2026-12-06|SP2|Girona|Valladolid|y_over_2.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 8,
+  "ac": 10,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.688Z"
+ },
+ "2026-12-06|G1|PAOK|Volos NFC|dc_12": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 7,
+  "ac": 2,
+  "hy": 3,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.688Z"
+ },
+ "2026-12-06|I1|Milan|Parma|dc_1x": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 11,
+  "ac": 0,
+  "hy": 0,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.688Z"
+ },
+ "2026-12-06|SP1|Sevilla|Malaga|dc_1x": {
+  "hit": true,
+  "hg": 6,
+  "ag": 1,
+  "hc": 5,
+  "ac": 4,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.688Z"
+ },
+ "2026-12-06|SP1|Getafe|Valencia|g_under_3.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 3,
+  "hc": 6,
+  "ac": 1,
+  "hy": 4,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.688Z"
+ },
+ "2026-12-06|F2|Rodez|Reims|y_under_5.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 1,
+  "hc": 6,
+  "ac": 6,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.688Z"
+ },
+ "2026-12-06|G1|PAOK|Volos NFC|y_over_2.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 7,
+  "ac": 2,
+  "hy": 3,
+  "ay": 5,
+  "at": "2026-12-08T19:26:42.688Z"
+ },
+ "2026-12-06|I1|Milan|Parma|y_under_5.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 11,
+  "ac": 0,
+  "hy": 0,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.688Z"
+ },
+ "2026-12-06|P1|Famalicao|Academico Viseu|y_over_2.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 1,
+  "hc": 4,
+  "ac": 2,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.688Z"
+ },
+ "2026-12-06|SP1|Getafe|Valencia|y_over_2.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 3,
+  "hc": 6,
+  "ac": 1,
+  "hy": 4,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.688Z"
+ },
+ "2026-12-06|SP1|Sevilla|Malaga|y_over_2.5": {
+  "hit": true,
+  "hg": 6,
+  "ag": 1,
+  "hc": 5,
+  "ac": 4,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.688Z"
+ },
+ "2026-12-06|SP2|Sp Gijon|Granada|y_over_2.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 0,
+  "hc": 9,
+  "ac": 2,
+  "hy": 1,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.688Z"
+ },
+ "2026-12-06|SP2|Girona|Valladolid|y_over_3.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 8,
+  "ac": 10,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.688Z"
+ },
+ "2026-12-06|SP2|Burgos|Cadiz|y_over_2.5": {
+  "hit": true,
+  "hg": 4,
+  "ag": 3,
+  "hc": 6,
+  "ac": 3,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.688Z"
+ },
+ "2026-12-06|SP2|Cordoba|Las Palmas|y_over_2.5": {
+  "hit": true,
+  "hg": 4,
+  "ag": 1,
+  "hc": 3,
+  "ac": 3,
+  "hy": 0,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.688Z"
+ },
+ "2026-12-06|E0|Tottenham|Arsenal|dc_x2": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 3,
+  "ac": 3,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.688Z"
+ },
+ "2026-12-06|I1|Juventus|Udinese|dc_1x": {
+  "hit": true,
+  "hg": 4,
+  "ag": 0,
+  "hc": 10,
+  "ac": 0,
+  "hy": 0,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.689Z"
+ },
+ "2026-12-06|SP1|Ath Madrid|Betis|dc_1x": {
+  "hit": false,
+  "hg": 5,
+  "ag": 6,
+  "hc": 8,
+  "ac": 3,
+  "hy": 0,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.689Z"
+ },
+ "2026-12-06|SP2|Girona|Valladolid|dc_1x": {
+  "hit": true,
+  "hg": 2,
+  "ag": 0,
+  "hc": 8,
+  "ac": 10,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.689Z"
+ },
+ "2026-12-06|D1|Elversberg|Stuttgart|y_under_5.5": {
+  "hit": true,
+  "hg": 5,
+  "ag": 2,
+  "hc": 6,
+  "ac": 7,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.689Z"
+ },
+ "2026-12-06|G1|Panetolikos|Atromitos|y_over_2.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 4,
+  "ac": 4,
+  "hy": 3,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.689Z"
+ },
+ "2026-12-06|I1|Venezia|Sassuolo|y_under_5.5": {
+  "hit": false,
+  "hg": 2,
+  "ag": 1,
+  "hc": 8,
+  "ac": 3,
+  "hy": 5,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.689Z"
+ },
+ "2026-12-06|I1|Fiorentina|Cagliari|y_under_5.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 1,
+  "hc": 8,
+  "ac": 3,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.689Z"
+ },
+ "2026-12-06|P1|Estoril|Guimaraes|y_over_2.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 0,
+  "hc": 5,
+  "ac": 7,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.689Z"
+ },
+ "2026-12-06|SC0|Hibernian|Rangers|y_under_5.5": {
+  "hit": false,
+  "hg": 1,
+  "ag": 2,
+  "hc": 6,
+  "ac": 6,
+  "hy": 4,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.689Z"
+ },
+ "2026-12-06|SP1|Ath Madrid|Betis|y_under_5.5": {
+  "hit": true,
+  "hg": 5,
+  "ag": 6,
+  "hc": 8,
+  "ac": 3,
+  "hy": 0,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.689Z"
+ },
+ "2026-12-06|SP2|Ceuta|Albacete|y_over_2.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 0,
+  "hc": 5,
+  "ac": 2,
+  "hy": 3,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.689Z"
+ },
+ "2026-12-06|T1|Kasimpasa|Goztep|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 2,
+  "ac": 5,
+  "hy": 3,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.689Z"
+ },
+ "2026-12-06|D1|Elversberg|Stuttgart|g_over_1.5": {
+  "hit": true,
+  "hg": 5,
+  "ag": 2,
+  "hc": 6,
+  "ac": 7,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.689Z"
+ },
+ "2026-12-06|F1|Marseille|Nice|g_over_1.5": {
+  "hit": false,
+  "hg": 1,
+  "ag": 0,
+  "hc": 4,
+  "ac": 7,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.689Z"
+ },
+ "2026-12-06|F2|Rodez|Reims|g_over_1.5": {
+  "hit": false,
+  "hg": 0,
+  "ag": 1,
+  "hc": 6,
+  "ac": 6,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.689Z"
+ },
+ "2026-12-06|G1|Panetolikos|Atromitos|g_under_3.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 4,
+  "ac": 4,
+  "hy": 3,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.690Z"
+ },
+ "2026-12-06|P1|Famalicao|Academico Viseu|g_under_3.5": {
+  "hit": false,
+  "hg": 3,
+  "ag": 1,
+  "hc": 4,
+  "ac": 2,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.690Z"
+ },
+ "2026-12-06|SP1|Sevilla|Malaga|g_over_1.5": {
+  "hit": true,
+  "hg": 6,
+  "ag": 1,
+  "hc": 5,
+  "ac": 4,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.690Z"
+ },
+ "2026-12-06|SP2|Burgos|Cadiz|g_under_3.5": {
+  "hit": false,
+  "hg": 4,
+  "ag": 3,
+  "hc": 6,
+  "ac": 3,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.690Z"
+ },
+ "2026-12-06|SP2|Cordoba|Las Palmas|g_over_1.5": {
+  "hit": true,
+  "hg": 4,
+  "ag": 1,
+  "hc": 3,
+  "ac": 3,
+  "hy": 0,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.690Z"
+ },
+ "2026-12-06|D1|Elversberg|Stuttgart|c_over_7.5": {
+  "hit": true,
+  "hg": 5,
+  "ag": 2,
+  "hc": 6,
+  "ac": 7,
+  "hy": 3,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.690Z"
+ },
+ "2026-12-06|G1|Panetolikos|Atromitos|c_under_11.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 4,
+  "ac": 4,
+  "hy": 3,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.690Z"
+ },
+ "2026-12-06|E0|Tottenham|Arsenal|g_under_3.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 3,
+  "ac": 3,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.690Z"
+ },
+ "2026-12-06|I1|Venezia|Sassuolo|g_under_3.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 8,
+  "ac": 3,
+  "hy": 5,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.690Z"
+ },
+ "2026-12-06|I1|Fiorentina|Cagliari|g_under_3.5": {
+  "hit": false,
+  "hg": 3,
+  "ag": 1,
+  "hc": 8,
+  "ac": 3,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.690Z"
+ },
+ "2026-12-06|I2|Virtus Entella|Empoli|g_under_3.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 7,
+  "ac": 1,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.690Z"
+ },
+ "2026-12-06|P1|Estoril|Guimaraes|g_over_1.5": {
+  "hit": false,
+  "hg": 0,
+  "ag": 0,
+  "hc": 5,
+  "ac": 7,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.690Z"
+ },
+ "2026-12-06|P1|Alverca|Moreirense|g_under_3.5": {
+  "hit": false,
+  "hg": 4,
+  "ag": 2,
+  "hc": 0,
+  "ac": 4,
+  "hy": 3,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.690Z"
+ },
+ "2026-12-06|SC0|Hibernian|Rangers|g_over_1.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 2,
+  "hc": 6,
+  "ac": 6,
+  "hy": 4,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.690Z"
+ },
+ "2026-12-06|SP1|Ath Madrid|Betis|g_over_1.5": {
+  "hit": true,
+  "hg": 5,
+  "ag": 6,
+  "hc": 8,
+  "ac": 3,
+  "hy": 0,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.690Z"
+ },
+ "2026-12-06|SP2|Ceuta|Albacete|g_over_1.5": {
+  "hit": false,
+  "hg": 0,
+  "ag": 0,
+  "hc": 5,
+  "ac": 2,
+  "hy": 3,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.690Z"
+ },
+ "2026-12-06|SP1|Getafe|Valencia|g_under_2.5": {
+  "hit": false,
+  "hg": 0,
+  "ag": 3,
+  "hc": 6,
+  "ac": 1,
+  "hy": 4,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.690Z"
+ },
+ "2026-12-06|F1|Marseille|Nice|dc_1x": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 4,
+  "ac": 7,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.690Z"
+ },
+ "2026-12-06|F1|Marseille|Nice|dc_12": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 4,
+  "ac": 7,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.690Z"
+ },
+ "2026-12-06|F2|Rodez|Reims|dc_12": {
+  "hit": true,
+  "hg": 0,
+  "ag": 1,
+  "hc": 6,
+  "ac": 6,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.691Z"
+ },
+ "2026-12-06|I1|Juventus|Udinese|dc_12": {
+  "hit": true,
+  "hg": 4,
+  "ag": 0,
+  "hc": 10,
+  "ac": 0,
+  "hy": 0,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.691Z"
+ },
+ "2026-12-06|I1|Milan|Parma|dc_12": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 11,
+  "ac": 0,
+  "hy": 0,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.691Z"
+ },
+ "2026-12-06|SC0|Hibernian|Rangers|dc_12": {
+  "hit": true,
+  "hg": 1,
+  "ag": 2,
+  "hc": 6,
+  "ac": 6,
+  "hy": 4,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.691Z"
+ },
+ "2026-12-06|SP2|Burgos|Cadiz|dc_1x": {
+  "hit": true,
+  "hg": 4,
+  "ag": 3,
+  "hc": 6,
+  "ac": 3,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.691Z"
+ },
+ "2026-12-06|SP2|Cordoba|Las Palmas|dc_12": {
+  "hit": true,
+  "hg": 4,
+  "ag": 1,
+  "hc": 3,
+  "ac": 3,
+  "hy": 0,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.691Z"
+ },
+ "2026-12-06|P1|Estoril|Guimaraes|dc_12": {
+  "hit": false,
+  "hg": 0,
+  "ag": 0,
+  "hc": 5,
+  "ac": 7,
+  "hy": 2,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.691Z"
+ },
+ "2026-12-06|T1|Kasimpasa|Goztep|g_over_1.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 2,
+  "ac": 5,
+  "hy": 3,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.691Z"
+ },
+ "2026-12-06|P1|Alverca|Moreirense|c_under_11.5": {
+  "hit": true,
+  "hg": 4,
+  "ag": 2,
+  "hc": 0,
+  "ac": 4,
+  "hy": 3,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.691Z"
+ },
+ "2026-12-06|SP2|Ceuta|Albacete|dc_12": {
+  "hit": false,
+  "hg": 0,
+  "ag": 0,
+  "hc": 5,
+  "ac": 2,
+  "hy": 3,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.691Z"
+ },
+ "2026-12-06|E0|Tottenham|Arsenal|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 3,
+  "ac": 3,
+  "hy": 2,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.691Z"
+ },
+ "2026-12-06|I2|Virtus Entella|Empoli|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 7,
+  "ac": 1,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.691Z"
+ },
+ "2026-12-06|I2|Virtus Entella|Empoli|y_under_5.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 7,
+  "ac": 1,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.691Z"
+ },
+ "2026-12-06|P1|Alverca|Moreirense|y_over_2.5": {
+  "hit": true,
+  "hg": 4,
+  "ag": 2,
+  "hc": 0,
+  "ac": 4,
+  "hy": 3,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.691Z"
+ },
+ "2026-12-06|I1|Venezia|Sassuolo|c_under_11.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 8,
+  "ac": 3,
+  "hy": 5,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.691Z"
+ },
+ "2026-12-06|P1|Famalicao|Academico Viseu|c_over_7.5": {
+  "hit": false,
+  "hg": 3,
+  "ag": 1,
+  "hc": 4,
+  "ac": 2,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-08T19:26:42.691Z"
+ },
+ "2026-12-06|I1|Fiorentina|Cagliari|dc_1x": {
+  "hit": true,
+  "hg": 3,
+  "ag": 1,
+  "hc": 8,
+  "ac": 3,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-08T19:26:42.691Z"
+ },
+ "2026-12-06|SP2|Sp Gijon|Granada|dc_12": {
+  "hit": false,
+  "hg": 0,
+  "ag": 0,
+  "hc": 9,
+  "ac": 2,
+  "hy": 1,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.691Z"
+ },
+ "2026-12-06|T1|Kasimpasa|Goztep|dc_12": {
+  "hit": false,
+  "hg": 1,
+  "ag": 1,
+  "hc": 2,
+  "ac": 5,
+  "hy": 3,
+  "ay": 1,
+  "at": "2026-12-08T19:26:42.692Z"
+ },
+ "2026-12-06|SP2|Sp Gijon|Granada|c_under_11.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 0,
+  "hc": 9,
+  "ac": 2,
+  "hy": 1,
+  "ay": 4,
+  "at": "2026-12-08T19:26:42.692Z"
  }
 }
