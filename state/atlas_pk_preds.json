@@ -12508,5 +12508,50 @@
   "pCons": 0.7046188998010778,
   "matchT": 20796,
   "kickoff": 1796842800000
+ },
+ {
+  "id": "2026-12-09|E2|Leicester|Sheffield Weds|y_under_5.5",
+  "createdAt": "2026-12-09T22:16:18.880Z",
+  "runDate": "2026-12-09",
+  "div": "E2",
+  "home": "Leicester",
+  "away": "Sheffield Weds",
+  "key": "y_under_5.5",
+  "fam": "tarjetas",
+  "label": "Tarjetas: menos de 5,5",
+  "p": 0.8724735033787581,
+  "pCons": 0.8167456833538457,
+  "matchT": 20797,
+  "kickoff": 1796932800000
+ },
+ {
+  "id": "2026-12-09|E2|Leicester|Sheffield Weds|c_over_7.5",
+  "createdAt": "2026-12-09T22:16:18.885Z",
+  "runDate": "2026-12-09",
+  "div": "E2",
+  "home": "Leicester",
+  "away": "Sheffield Weds",
+  "key": "c_over_7.5",
+  "fam": "corners",
+  "label": "Córners: más de 7,5",
+  "p": 0.9154442108518765,
+  "pCons": 0.7619099088962565,
+  "matchT": 20797,
+  "kickoff": 1796932800000
+ },
+ {
+  "id": "2026-12-09|E2|Leicester|Sheffield Weds|g_over_1.5",
+  "createdAt": "2026-12-09T22:16:18.890Z",
+  "runDate": "2026-12-09",
+  "div": "E2",
+  "home": "Leicester",
+  "away": "Sheffield Weds",
+  "key": "g_over_1.5",
+  "fam": "goles",
+  "label": "Goles: más de 1,5",
+  "p": 0.7755613307497032,
+  "pCons": 0.7597641147609793,
+  "matchT": 20797,
+  "kickoff": 1796932800000
  }
 ]
