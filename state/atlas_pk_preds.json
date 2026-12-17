@@ -20518,5 +20518,50 @@
   "pCons": 0.7004813080871848,
   "matchT": 20804,
   "kickoff": 1797537600000
+ },
+ {
+  "id": "2026-12-17|E3|Crewe|Salford|y_under_5.5",
+  "createdAt": "2026-12-17T14:06:39.840Z",
+  "runDate": "2026-12-17",
+  "div": "E3",
+  "home": "Crewe",
+  "away": "Salford",
+  "key": "y_under_5.5",
+  "fam": "tarjetas",
+  "label": "Tarjetas: menos de 5,5",
+  "p": 0.8167041370033467,
+  "pCons": 0.7932608050804154,
+  "matchT": 20804,
+  "kickoff": 1797537600000
+ },
+ {
+  "id": "2026-12-17|E3|Crewe|Salford|dc_12",
+  "createdAt": "2026-12-17T14:06:39.846Z",
+  "runDate": "2026-12-17",
+  "div": "E3",
+  "home": "Crewe",
+  "away": "Salford",
+  "key": "dc_12",
+  "fam": "doble",
+  "label": "Gana alguno (sin empate)",
+  "p": 0.7267314303925341,
+  "pCons": 0.7156340249708804,
+  "matchT": 20804,
+  "kickoff": 1797537600000
+ },
+ {
+  "id": "2026-12-17|E3|Crewe|Salford|g_over_1.5",
+  "createdAt": "2026-12-17T14:06:39.853Z",
+  "runDate": "2026-12-17",
+  "div": "E3",
+  "home": "Crewe",
+  "away": "Salford",
+  "key": "g_over_1.5",
+  "fam": "goles",
+  "label": "Goles: más de 1,5",
+  "p": 0.7284274063902723,
+  "pCons": 0.7004813080871848,
+  "matchT": 20804,
+  "kickoff": 1797537600000
  }
 ]
