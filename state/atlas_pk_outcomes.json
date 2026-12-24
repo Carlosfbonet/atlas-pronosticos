@@ -19288,5 +19288,515 @@
   "hy": 1,
   "ay": 3,
   "at": "2026-12-22T14:53:55.902Z"
+ },
+ "2026-12-22|P1|Sp Lisbon|Estoril|dc_1x": {
+  "hit": true,
+  "hg": 3,
+  "ag": 1,
+  "hc": 6,
+  "ac": 5,
+  "hy": 2,
+  "ay": 5,
+  "at": "2026-12-24T14:45:22.839Z"
+ },
+ "2026-12-22|SC2|Ross County|Montrose|dc_1x": {
+  "hit": true,
+  "hg": 0,
+  "ag": 0,
+  "hc": 10,
+  "ac": 1,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-24T14:45:22.839Z"
+ },
+ "2026-12-22|SC2|Ross County|Montrose|dc_12": {
+  "hit": false,
+  "hg": 0,
+  "ag": 0,
+  "hc": 10,
+  "ac": 1,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-24T14:45:22.839Z"
+ },
+ "2026-12-22|P1|Sp Lisbon|Estoril|dc_12": {
+  "hit": true,
+  "hg": 3,
+  "ag": 1,
+  "hc": 6,
+  "ac": 5,
+  "hy": 2,
+  "ay": 5,
+  "at": "2026-12-24T14:45:22.839Z"
+ },
+ "2026-12-22|SC2|Ross County|Montrose|g_over_1.5": {
+  "hit": false,
+  "hg": 0,
+  "ag": 0,
+  "hc": 10,
+  "ac": 1,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-24T14:45:22.839Z"
+ },
+ "2026-12-22|P1|Sp Lisbon|Estoril|g_over_1.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 1,
+  "hc": 6,
+  "ac": 5,
+  "hy": 2,
+  "ay": 5,
+  "at": "2026-12-24T14:45:22.839Z"
+ },
+ "2026-12-22|SC1|Arbroath|Inverness C|y_under_5.5": {
+  "hit": false,
+  "hg": 0,
+  "ag": 1,
+  "hc": 2,
+  "ac": 9,
+  "hy": 5,
+  "ay": 1,
+  "at": "2026-12-24T14:45:22.840Z"
+ },
+ "2026-12-22|SC2|Alloa|East Fife|dc_1x": {
+  "hit": false,
+  "hg": 0,
+  "ag": 1,
+  "hc": 4,
+  "ac": 4,
+  "hy": 3,
+  "ay": 4,
+  "at": "2026-12-24T14:45:22.840Z"
+ },
+ "2026-12-22|SC3|Stranraer|Annan Athletic|dc_1x": {
+  "hit": false,
+  "hg": 2,
+  "ag": 4,
+  "hc": 8,
+  "ac": 5,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-24T14:45:22.840Z"
+ },
+ "2026-12-22|E2|Mansfield|Leyton Orient|y_under_5.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 7,
+  "ac": 8,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-24T14:45:22.840Z"
+ },
+ "2026-12-22|G1|Olympiakos|AEK|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 4,
+  "ac": 5,
+  "hy": 4,
+  "ay": 5,
+  "at": "2026-12-24T14:45:22.840Z"
+ },
+ "2026-12-22|P1|Sp Braga|Academico Viseu|y_over_2.5": {
+  "hit": false,
+  "hg": 3,
+  "ag": 2,
+  "hc": 10,
+  "ac": 5,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-24T14:45:22.840Z"
+ },
+ "2026-12-22|SC1|Ayr|Morton|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 12,
+  "ac": 0,
+  "hy": 1,
+  "ay": 5,
+  "at": "2026-12-24T14:45:22.840Z"
+ },
+ "2026-12-22|SC2|Alloa|East Fife|y_under_5.5": {
+  "hit": false,
+  "hg": 0,
+  "ag": 1,
+  "hc": 4,
+  "ac": 4,
+  "hy": 3,
+  "ay": 4,
+  "at": "2026-12-24T14:45:22.840Z"
+ },
+ "2026-12-22|SC3|Elgin|Forfar|y_under_5.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 4,
+  "hc": 5,
+  "ac": 1,
+  "hy": 0,
+  "ay": 0,
+  "at": "2026-12-24T14:45:22.840Z"
+ },
+ "2026-12-22|G1|Olympiakos|AEK|g_under_3.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 4,
+  "ac": 5,
+  "hy": 4,
+  "ay": 5,
+  "at": "2026-12-24T14:45:22.840Z"
+ },
+ "2026-12-22|G1|Olympiakos|AEK|dc_1x": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 4,
+  "ac": 5,
+  "hy": 4,
+  "ay": 5,
+  "at": "2026-12-24T14:45:22.840Z"
+ },
+ "2026-12-22|P1|Sp Braga|Academico Viseu|dc_1x": {
+  "hit": true,
+  "hg": 3,
+  "ag": 2,
+  "hc": 10,
+  "ac": 5,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-24T14:45:22.840Z"
+ },
+ "2026-12-22|P1|Sp Braga|Academico Viseu|dc_12": {
+  "hit": true,
+  "hg": 3,
+  "ag": 2,
+  "hc": 10,
+  "ac": 5,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-24T14:45:22.841Z"
+ },
+ "2026-12-22|SC1|Ayr|Morton|dc_1x": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 12,
+  "ac": 0,
+  "hy": 1,
+  "ay": 5,
+  "at": "2026-12-24T14:45:22.841Z"
+ },
+ "2026-12-22|SC1|Ayr|Morton|g_over_1.5": {
+  "hit": false,
+  "hg": 1,
+  "ag": 0,
+  "hc": 12,
+  "ac": 0,
+  "hy": 1,
+  "ay": 5,
+  "at": "2026-12-24T14:45:22.841Z"
+ },
+ "2026-12-22|SC2|Alloa|East Fife|g_under_3.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 1,
+  "hc": 4,
+  "ac": 4,
+  "hy": 3,
+  "ay": 4,
+  "at": "2026-12-24T14:45:22.841Z"
+ },
+ "2026-12-22|SC3|Stranraer|Annan Athletic|g_under_3.5": {
+  "hit": false,
+  "hg": 2,
+  "ag": 4,
+  "hc": 8,
+  "ac": 5,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-24T14:45:22.841Z"
+ },
+ "2026-12-22|SC3|Stranraer|Annan Athletic|dc_12": {
+  "hit": true,
+  "hg": 2,
+  "ag": 4,
+  "hc": 8,
+  "ac": 5,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-24T14:45:22.841Z"
+ },
+ "2026-12-22|SC1|Arbroath|Inverness C|g_over_1.5": {
+  "hit": false,
+  "hg": 0,
+  "ag": 1,
+  "hc": 2,
+  "ac": 9,
+  "hy": 5,
+  "ay": 1,
+  "at": "2026-12-24T14:45:22.841Z"
+ },
+ "2026-12-22|SC3|Elgin|Forfar|dc_1x": {
+  "hit": false,
+  "hg": 0,
+  "ag": 4,
+  "hc": 5,
+  "ac": 1,
+  "hy": 0,
+  "ay": 0,
+  "at": "2026-12-24T14:45:22.841Z"
+ },
+ "2026-12-22|SC3|Elgin|Forfar|g_over_1.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 4,
+  "hc": 5,
+  "ac": 1,
+  "hy": 0,
+  "ay": 0,
+  "at": "2026-12-24T14:45:22.841Z"
+ },
+ "2026-12-22|E2|Mansfield|Leyton Orient|dc_12": {
+  "hit": false,
+  "hg": 1,
+  "ag": 1,
+  "hc": 7,
+  "ac": 8,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-24T14:45:22.841Z"
+ },
+ "2026-12-22|SC1|Arbroath|Inverness C|dc_12": {
+  "hit": true,
+  "hg": 0,
+  "ag": 1,
+  "hc": 2,
+  "ac": 9,
+  "hy": 5,
+  "ay": 1,
+  "at": "2026-12-24T14:45:22.841Z"
+ },
+ "2026-12-22|E2|Mansfield|Leyton Orient|c_under_11.5": {
+  "hit": false,
+  "hg": 1,
+  "ag": 1,
+  "hc": 7,
+  "ac": 8,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-24T14:45:22.841Z"
+ },
+ "2026-12-23|SC2|Ross County|Montrose|dc_1x": {
+  "hit": true,
+  "hg": 0,
+  "ag": 0,
+  "hc": 10,
+  "ac": 1,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-24T14:45:22.841Z"
+ },
+ "2026-12-23|SC2|Ross County|Montrose|dc_12": {
+  "hit": false,
+  "hg": 0,
+  "ag": 0,
+  "hc": 10,
+  "ac": 1,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-24T14:45:22.841Z"
+ },
+ "2026-12-23|SC2|Ross County|Montrose|g_over_1.5": {
+  "hit": false,
+  "hg": 0,
+  "ag": 0,
+  "hc": 10,
+  "ac": 1,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-24T14:45:22.841Z"
+ },
+ "2026-12-23|SC1|Arbroath|Inverness C|y_under_5.5": {
+  "hit": false,
+  "hg": 0,
+  "ag": 1,
+  "hc": 2,
+  "ac": 9,
+  "hy": 5,
+  "ay": 1,
+  "at": "2026-12-24T14:45:22.842Z"
+ },
+ "2026-12-23|SC2|Alloa|East Fife|dc_1x": {
+  "hit": false,
+  "hg": 0,
+  "ag": 1,
+  "hc": 4,
+  "ac": 4,
+  "hy": 3,
+  "ay": 4,
+  "at": "2026-12-24T14:45:22.842Z"
+ },
+ "2026-12-23|SC3|Stranraer|Annan Athletic|dc_1x": {
+  "hit": false,
+  "hg": 2,
+  "ag": 4,
+  "hc": 8,
+  "ac": 5,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-24T14:45:22.842Z"
+ },
+ "2026-12-23|G1|Olympiakos|AEK|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 4,
+  "ac": 5,
+  "hy": 4,
+  "ay": 5,
+  "at": "2026-12-24T14:45:22.842Z"
+ },
+ "2026-12-23|SC1|Ayr|Morton|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 12,
+  "ac": 0,
+  "hy": 1,
+  "ay": 5,
+  "at": "2026-12-24T14:45:22.843Z"
+ },
+ "2026-12-23|SC2|Alloa|East Fife|y_under_5.5": {
+  "hit": false,
+  "hg": 0,
+  "ag": 1,
+  "hc": 4,
+  "ac": 4,
+  "hy": 3,
+  "ay": 4,
+  "at": "2026-12-24T14:45:22.843Z"
+ },
+ "2026-12-23|SC3|Elgin|Forfar|y_under_5.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 4,
+  "hc": 5,
+  "ac": 1,
+  "hy": 0,
+  "ay": 0,
+  "at": "2026-12-24T14:45:22.843Z"
+ },
+ "2026-12-23|G1|Olympiakos|AEK|g_under_3.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 4,
+  "ac": 5,
+  "hy": 4,
+  "ay": 5,
+  "at": "2026-12-24T14:45:22.843Z"
+ },
+ "2026-12-23|G1|Olympiakos|AEK|dc_1x": {
+  "hit": true,
+  "hg": 1,
+  "ag": 1,
+  "hc": 4,
+  "ac": 5,
+  "hy": 4,
+  "ay": 5,
+  "at": "2026-12-24T14:45:22.843Z"
+ },
+ "2026-12-23|SC1|Ayr|Morton|dc_1x": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 12,
+  "ac": 0,
+  "hy": 1,
+  "ay": 5,
+  "at": "2026-12-24T14:45:22.843Z"
+ },
+ "2026-12-23|SC1|Ayr|Morton|g_over_1.5": {
+  "hit": false,
+  "hg": 1,
+  "ag": 0,
+  "hc": 12,
+  "ac": 0,
+  "hy": 1,
+  "ay": 5,
+  "at": "2026-12-24T14:45:22.843Z"
+ },
+ "2026-12-23|SC2|Alloa|East Fife|g_under_3.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 1,
+  "hc": 4,
+  "ac": 4,
+  "hy": 3,
+  "ay": 4,
+  "at": "2026-12-24T14:45:22.843Z"
+ },
+ "2026-12-23|SC3|Stranraer|Annan Athletic|g_under_3.5": {
+  "hit": false,
+  "hg": 2,
+  "ag": 4,
+  "hc": 8,
+  "ac": 5,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-24T14:45:22.843Z"
+ },
+ "2026-12-23|SC3|Stranraer|Annan Athletic|dc_12": {
+  "hit": true,
+  "hg": 2,
+  "ag": 4,
+  "hc": 8,
+  "ac": 5,
+  "hy": 1,
+  "ay": 2,
+  "at": "2026-12-24T14:45:22.843Z"
+ },
+ "2026-12-23|SC1|Arbroath|Inverness C|g_over_1.5": {
+  "hit": false,
+  "hg": 0,
+  "ag": 1,
+  "hc": 2,
+  "ac": 9,
+  "hy": 5,
+  "ay": 1,
+  "at": "2026-12-24T14:45:22.843Z"
+ },
+ "2026-12-23|SC3|Elgin|Forfar|dc_1x": {
+  "hit": false,
+  "hg": 0,
+  "ag": 4,
+  "hc": 5,
+  "ac": 1,
+  "hy": 0,
+  "ay": 0,
+  "at": "2026-12-24T14:45:22.843Z"
+ },
+ "2026-12-23|SC3|Elgin|Forfar|g_over_1.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 4,
+  "hc": 5,
+  "ac": 1,
+  "hy": 0,
+  "ay": 0,
+  "at": "2026-12-24T14:45:22.843Z"
+ },
+ "2026-12-23|SC1|Arbroath|Inverness C|dc_12": {
+  "hit": true,
+  "hg": 0,
+  "ag": 1,
+  "hc": 2,
+  "ac": 9,
+  "hy": 5,
+  "ay": 1,
+  "at": "2026-12-24T14:45:22.843Z"
  }
 }
