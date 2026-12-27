@@ -19798,5 +19798,605 @@
   "hy": 5,
   "ay": 1,
   "at": "2026-12-24T14:45:22.843Z"
+ },
+ "2026-12-25|EC|Harrogate|Halifax|y_under_5.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 3,
+  "hc": 4,
+  "ac": 7,
+  "hy": 0,
+  "ay": 5,
+  "at": "2026-12-27T14:21:58.567Z"
+ },
+ "2026-12-25|EC|Boreham Wood|Wealdstone|dc_1x": {
+  "hit": true,
+  "hg": 2,
+  "ag": 2,
+  "hc": 2,
+  "ac": 1,
+  "hy": 1,
+  "ay": 4,
+  "at": "2026-12-27T14:21:58.569Z"
+ },
+ "2026-12-25|EC|Boreham Wood|Wealdstone|dc_12": {
+  "hit": false,
+  "hg": 2,
+  "ag": 2,
+  "hc": 2,
+  "ac": 1,
+  "hy": 1,
+  "ay": 4,
+  "at": "2026-12-27T14:21:58.569Z"
+ },
+ "2026-12-25|EC|Southend|Hornchurch|dc_1x": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 5,
+  "ac": 7,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-27T14:21:58.569Z"
+ },
+ "2026-12-25|EC|Boreham Wood|Wealdstone|g_over_1.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 2,
+  "hc": 2,
+  "ac": 1,
+  "hy": 1,
+  "ay": 4,
+  "at": "2026-12-27T14:21:58.570Z"
+ },
+ "2026-12-25|EC|Gateshead|Carlisle|y_under_5.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 3,
+  "hc": 7,
+  "ac": 3,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-27T14:21:58.574Z"
+ },
+ "2026-12-25|EC|Gateshead|Carlisle|dc_x2": {
+  "hit": true,
+  "hg": 2,
+  "ag": 3,
+  "hc": 7,
+  "ac": 3,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-27T14:21:58.579Z"
+ },
+ "2026-12-25|EC|Gateshead|Carlisle|dc_12": {
+  "hit": true,
+  "hg": 2,
+  "ag": 3,
+  "hc": 7,
+  "ac": 3,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-27T14:21:58.579Z"
+ },
+ "2026-12-25|EC|Southend|Hornchurch|dc_12": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 5,
+  "ac": 7,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-27T14:21:58.579Z"
+ },
+ "2026-12-25|EC|Aldershot|Woking|y_over_2.5": {
+  "hit": false,
+  "hg": 1,
+  "ag": 2,
+  "hc": 2,
+  "ac": 9,
+  "hy": 0,
+  "ay": 1,
+  "at": "2026-12-27T14:21:58.582Z"
+ },
+ "2026-12-25|EC|Hartlepool|Boston Utd|y_under_5.5": {
+  "hit": false,
+  "hg": 3,
+  "ag": 1,
+  "hc": 7,
+  "ac": 2,
+  "hy": 3,
+  "ay": 4,
+  "at": "2026-12-27T14:21:58.582Z"
+ },
+ "2026-12-25|EC|Kidderminster|Forest Green|y_over_2.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 4,
+  "hc": 3,
+  "ac": 5,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-27T14:21:58.582Z"
+ },
+ "2026-12-25|EC|Scunthorpe|Altrincham|y_over_2.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 3,
+  "hc": 0,
+  "ac": 11,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-27T14:21:58.582Z"
+ },
+ "2026-12-25|EC|Solihull|Tamworth|y_under_5.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 1,
+  "hc": 5,
+  "ac": 4,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-27T14:21:58.582Z"
+ },
+ "2026-12-25|EC|Southend|Hornchurch|y_under_5.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 5,
+  "ac": 7,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-27T14:21:58.582Z"
+ },
+ "2026-12-25|EC|Yeovil|Sutton|y_over_2.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 0,
+  "hc": 9,
+  "ac": 3,
+  "hy": 1,
+  "ay": 5,
+  "at": "2026-12-27T14:21:58.582Z"
+ },
+ "2026-12-25|EC|Eastleigh|Worthing|g_over_1.5": {
+  "hit": false,
+  "hg": 1,
+  "ag": 0,
+  "hc": 5,
+  "ac": 11,
+  "hy": 0,
+  "ay": 4,
+  "at": "2026-12-27T14:21:58.583Z"
+ },
+ "2026-12-25|EC|Aldershot|Woking|g_over_1.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 2,
+  "hc": 2,
+  "ac": 9,
+  "hy": 0,
+  "ay": 1,
+  "at": "2026-12-27T14:21:58.583Z"
+ },
+ "2026-12-25|EC|Harrogate|Halifax|g_over_1.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 3,
+  "hc": 4,
+  "ac": 7,
+  "hy": 0,
+  "ay": 5,
+  "at": "2026-12-27T14:21:58.583Z"
+ },
+ "2026-12-25|EC|Solihull|Tamworth|g_over_1.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 1,
+  "hc": 5,
+  "ac": 4,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-27T14:21:58.583Z"
+ },
+ "2026-12-25|EC|Hartlepool|Boston Utd|c_over_7.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 1,
+  "hc": 7,
+  "ac": 2,
+  "hy": 3,
+  "ay": 4,
+  "at": "2026-12-27T14:21:58.584Z"
+ },
+ "2026-12-25|EC|Aldershot|Woking|dc_12": {
+  "hit": true,
+  "hg": 1,
+  "ag": 2,
+  "hc": 2,
+  "ac": 9,
+  "hy": 0,
+  "ay": 1,
+  "at": "2026-12-27T14:21:58.584Z"
+ },
+ "2026-12-25|EC|Eastleigh|Worthing|dc_12": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 5,
+  "ac": 11,
+  "hy": 0,
+  "ay": 4,
+  "at": "2026-12-27T14:21:58.584Z"
+ },
+ "2026-12-25|EC|Harrogate|Halifax|dc_12": {
+  "hit": true,
+  "hg": 1,
+  "ag": 3,
+  "hc": 4,
+  "ac": 7,
+  "hy": 0,
+  "ay": 5,
+  "at": "2026-12-27T14:21:58.584Z"
+ },
+ "2026-12-25|EC|Scunthorpe|Altrincham|dc_12": {
+  "hit": true,
+  "hg": 0,
+  "ag": 3,
+  "hc": 0,
+  "ac": 11,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-27T14:21:58.584Z"
+ },
+ "2026-12-25|EC|Solihull|Tamworth|dc_12": {
+  "hit": true,
+  "hg": 3,
+  "ag": 1,
+  "hc": 5,
+  "ac": 4,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-27T14:21:58.584Z"
+ },
+ "2026-12-25|EC|Kidderminster|Forest Green|g_under_3.5": {
+  "hit": false,
+  "hg": 0,
+  "ag": 4,
+  "hc": 3,
+  "ac": 5,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-27T14:21:58.586Z"
+ },
+ "2026-12-25|EC|Scunthorpe|Altrincham|g_over_1.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 3,
+  "hc": 0,
+  "ac": 11,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-27T14:21:58.586Z"
+ },
+ "2026-12-25|EC|Hartlepool|Boston Utd|c_over_8.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 1,
+  "hc": 7,
+  "ac": 2,
+  "hy": 3,
+  "ay": 4,
+  "at": "2026-12-27T14:21:58.586Z"
+ },
+ "2026-12-25|EC|Eastleigh|Worthing|y_over_2.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 0,
+  "hc": 5,
+  "ac": 11,
+  "hy": 0,
+  "ay": 4,
+  "at": "2026-12-27T14:21:58.587Z"
+ },
+ "2026-12-25|EC|Kidderminster|Forest Green|c_over_7.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 4,
+  "hc": 3,
+  "ac": 5,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-27T14:21:58.588Z"
+ },
+ "2026-12-25|EC|Yeovil|Sutton|dc_1x": {
+  "hit": true,
+  "hg": 3,
+  "ag": 0,
+  "hc": 9,
+  "ac": 3,
+  "hy": 1,
+  "ay": 5,
+  "at": "2026-12-27T14:21:58.588Z"
+ },
+ "2026-12-25|EC|Yeovil|Sutton|dc_12": {
+  "hit": true,
+  "hg": 3,
+  "ag": 0,
+  "hc": 9,
+  "ac": 3,
+  "hy": 1,
+  "ay": 5,
+  "at": "2026-12-27T14:21:58.588Z"
+ },
+ "2026-12-26|EC|Harrogate|Halifax|y_under_5.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 3,
+  "hc": 4,
+  "ac": 7,
+  "hy": 0,
+  "ay": 5,
+  "at": "2026-12-27T14:21:58.589Z"
+ },
+ "2026-12-26|EC|Boreham Wood|Wealdstone|dc_1x": {
+  "hit": true,
+  "hg": 2,
+  "ag": 2,
+  "hc": 2,
+  "ac": 1,
+  "hy": 1,
+  "ay": 4,
+  "at": "2026-12-27T14:21:58.589Z"
+ },
+ "2026-12-26|EC|Boreham Wood|Wealdstone|dc_12": {
+  "hit": false,
+  "hg": 2,
+  "ag": 2,
+  "hc": 2,
+  "ac": 1,
+  "hy": 1,
+  "ay": 4,
+  "at": "2026-12-27T14:21:58.589Z"
+ },
+ "2026-12-26|EC|Southend|Hornchurch|dc_1x": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 5,
+  "ac": 7,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-27T14:21:58.589Z"
+ },
+ "2026-12-26|EC|Boreham Wood|Wealdstone|g_over_1.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 2,
+  "hc": 2,
+  "ac": 1,
+  "hy": 1,
+  "ay": 4,
+  "at": "2026-12-27T14:21:58.589Z"
+ },
+ "2026-12-26|EC|Gateshead|Carlisle|y_under_5.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 3,
+  "hc": 7,
+  "ac": 3,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-27T14:21:58.590Z"
+ },
+ "2026-12-26|EC|Gateshead|Carlisle|dc_x2": {
+  "hit": true,
+  "hg": 2,
+  "ag": 3,
+  "hc": 7,
+  "ac": 3,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-27T14:21:58.590Z"
+ },
+ "2026-12-26|EC|Gateshead|Carlisle|dc_12": {
+  "hit": true,
+  "hg": 2,
+  "ag": 3,
+  "hc": 7,
+  "ac": 3,
+  "hy": 1,
+  "ay": 3,
+  "at": "2026-12-27T14:21:58.590Z"
+ },
+ "2026-12-26|EC|Southend|Hornchurch|dc_12": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 5,
+  "ac": 7,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-27T14:21:58.590Z"
+ },
+ "2026-12-26|EC|Hartlepool|Boston Utd|y_under_5.5": {
+  "hit": false,
+  "hg": 3,
+  "ag": 1,
+  "hc": 7,
+  "ac": 2,
+  "hy": 3,
+  "ay": 4,
+  "at": "2026-12-27T14:21:58.592Z"
+ },
+ "2026-12-26|EC|Kidderminster|Forest Green|y_over_2.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 4,
+  "hc": 3,
+  "ac": 5,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-27T14:21:58.592Z"
+ },
+ "2026-12-26|EC|Scunthorpe|Altrincham|y_over_2.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 3,
+  "hc": 0,
+  "ac": 11,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-27T14:21:58.592Z"
+ },
+ "2026-12-26|EC|Solihull|Tamworth|y_under_5.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 1,
+  "hc": 5,
+  "ac": 4,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-27T14:21:58.592Z"
+ },
+ "2026-12-26|EC|Southend|Hornchurch|y_under_5.5": {
+  "hit": true,
+  "hg": 2,
+  "ag": 1,
+  "hc": 5,
+  "ac": 7,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-27T14:21:58.592Z"
+ },
+ "2026-12-26|EC|Yeovil|Sutton|y_over_2.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 0,
+  "hc": 9,
+  "ac": 3,
+  "hy": 1,
+  "ay": 5,
+  "at": "2026-12-27T14:21:58.592Z"
+ },
+ "2026-12-26|EC|Harrogate|Halifax|g_over_1.5": {
+  "hit": true,
+  "hg": 1,
+  "ag": 3,
+  "hc": 4,
+  "ac": 7,
+  "hy": 0,
+  "ay": 5,
+  "at": "2026-12-27T14:21:58.594Z"
+ },
+ "2026-12-26|EC|Solihull|Tamworth|g_over_1.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 1,
+  "hc": 5,
+  "ac": 4,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-27T14:21:58.594Z"
+ },
+ "2026-12-26|EC|Hartlepool|Boston Utd|c_over_7.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 1,
+  "hc": 7,
+  "ac": 2,
+  "hy": 3,
+  "ay": 4,
+  "at": "2026-12-27T14:21:58.594Z"
+ },
+ "2026-12-26|EC|Harrogate|Halifax|dc_12": {
+  "hit": true,
+  "hg": 1,
+  "ag": 3,
+  "hc": 4,
+  "ac": 7,
+  "hy": 0,
+  "ay": 5,
+  "at": "2026-12-27T14:21:58.595Z"
+ },
+ "2026-12-26|EC|Scunthorpe|Altrincham|dc_12": {
+  "hit": true,
+  "hg": 0,
+  "ag": 3,
+  "hc": 0,
+  "ac": 11,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-27T14:21:58.595Z"
+ },
+ "2026-12-26|EC|Solihull|Tamworth|dc_12": {
+  "hit": true,
+  "hg": 3,
+  "ag": 1,
+  "hc": 5,
+  "ac": 4,
+  "hy": 1,
+  "ay": 1,
+  "at": "2026-12-27T14:21:58.595Z"
+ },
+ "2026-12-26|EC|Hartlepool|Boston Utd|c_over_8.5": {
+  "hit": true,
+  "hg": 3,
+  "ag": 1,
+  "hc": 7,
+  "ac": 2,
+  "hy": 3,
+  "ay": 4,
+  "at": "2026-12-27T14:21:58.595Z"
+ },
+ "2026-12-26|EC|Kidderminster|Forest Green|g_under_3.5": {
+  "hit": false,
+  "hg": 0,
+  "ag": 4,
+  "hc": 3,
+  "ac": 5,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-27T14:21:58.596Z"
+ },
+ "2026-12-26|EC|Scunthorpe|Altrincham|g_over_1.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 3,
+  "hc": 0,
+  "ac": 11,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-27T14:21:58.596Z"
+ },
+ "2026-12-26|EC|Kidderminster|Forest Green|c_over_7.5": {
+  "hit": true,
+  "hg": 0,
+  "ag": 4,
+  "hc": 3,
+  "ac": 5,
+  "hy": 2,
+  "ay": 2,
+  "at": "2026-12-27T14:21:58.598Z"
+ },
+ "2026-12-26|EC|Yeovil|Sutton|dc_1x": {
+  "hit": true,
+  "hg": 3,
+  "ag": 0,
+  "hc": 9,
+  "ac": 3,
+  "hy": 1,
+  "ay": 5,
+  "at": "2026-12-27T14:21:58.599Z"
+ },
+ "2026-12-26|EC|Yeovil|Sutton|dc_12": {
+  "hit": true,
+  "hg": 3,
+  "ag": 0,
+  "hc": 9,
+  "ac": 3,
+  "hy": 1,
+  "ay": 5,
+  "at": "2026-12-27T14:21:58.599Z"
  }
 }
